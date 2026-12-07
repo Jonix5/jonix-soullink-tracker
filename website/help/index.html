@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.help.title">Help center – Jonix Soullink Tracker</title>
+<meta name="description" content="Help for the Jonix Soullink Tracker desktop app: installation, room & partner, links and graveyard, auto-tracking with mGBA, OBS overlay, shortcuts, troubleshooting and privacy – with full-text search." data-i18n-attr="content:meta.help.desc">
+<link rel="canonical" href="https://jonix-soullinktracker.com/help/">
+<meta name="theme-color" content="#0f0e1a">
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jonix Soullink Tracker">
+<meta property="og:title" content="Help center – Jonix Soullink Tracker">
+<meta property="og:description" content="Help for the Jonix Soullink Tracker desktop app: installation, room & partner, links and graveyard, auto-tracking with mGBA, OBS overlay, shortcuts, troubleshooting and privacy – with full-text search.">
+<meta property="og:url" content="https://jonix-soullinktracker.com/help/">
+<meta property="og:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jonix Soullink Tracker – desktop app for Windows">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Help center – Jonix Soullink Tracker">
+<meta name="twitter:description" content="Help for the Jonix Soullink Tracker desktop app: installation, room & partner, links and graveyard, auto-tracking with mGBA, OBS overlay, shortcuts, troubleshooting and privacy – with full-text search.">
+<meta name="twitter:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<link rel="preload" href="../assets/fonts/pixelify-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/boot.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jonix Soullink Tracker",
+  "url": "https://jonix-soullinktracker.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://jonix-soullinktracker.com/help/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+      <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+      <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+    </a>
+    <nav class="nav" id="siteNav" data-i18n-attr="aria-label:nav.aria" aria-label="Main menu">
+      <a href="../index.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM6 2h4v1h-4zM5 3h6v1h-6zM4 4h3v1h-3zM9 4h3v1h-3zM3 5h3v1h-3zM10 5h3v1h-3zM2 6h3v1h-3zM11 6h3v1h-3zM1 7h4v1h-4zM11 7h4v1h-4zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h2v1h-2zM6 9h4v1h-4zM11 9h2v1h-2zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM3 12h2v1h-2zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM3 13h11v1h-11z"/></svg><span data-i18n="nav.home">Home</span></a>
+      <a href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+      <a href="../help/index.html" aria-current="page"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h11v1h-11zM2 2h2v1h-2zM12 2h1v1h-1zM2 3h2v1h-2zM5 3h6v1h-6zM12 3h1v1h-1zM2 4h2v1h-2zM12 4h1v1h-1zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h1v1h-1zM2 6h2v1h-2zM12 6h1v1h-1zM2 7h2v1h-2zM5 7h4v1h-4zM12 7h1v1h-1zM2 8h2v1h-2zM12 8h1v1h-1zM2 9h2v1h-2zM12 9h1v1h-1zM2 10h11v1h-11zM2 11h2v1h-2zM13 11h1v1h-1zM3 12h11v1h-11z"/></svg><span data-i18n="nav.help">Help</span></a>
+      <a href="../videos.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 1h2v1h-2zM3 2h4v1h-4zM3 3h6v1h-6zM3 4h8v1h-8zM3 5h10v1h-10zM3 6h11v1h-11zM3 7h11v1h-11zM3 8h10v1h-10zM3 9h8v1h-8zM3 10h6v1h-6zM3 11h4v1h-4zM3 12h2v1h-2z"/></svg><span data-i18n="nav.videos">Videos</span></a>
+    <a class="nav-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="nav.discord">Discord</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="seg" role="group" aria-label="Sprache / Language"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h2v1h-2zM7 2h2v1h-2zM11 2h2v1h-2zM2 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM1 5h14v1h-14zM1 6h1v1h-1zM5 6h1v1h-1zM10 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM1 8h14v1h-14zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM5 12h6v1h-6z"/></svg><button type="button" data-set-lang="de" aria-pressed="false" lang="de">DE</button><button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button></div>
+      <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-pressed="false" aria-label="Light theme (Kanto Day)" title="Light theme (Kanto Day)"><svg class="px-ic ico-sun" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM2 2h1v1h-1zM7 2h2v1h-2zM13 2h1v1h-1zM3 3h1v1h-1zM12 3h1v1h-1zM6 4h4v1h-4zM5 5h6v1h-6zM4 6h8v1h-8zM1 7h2v1h-2zM4 7h8v1h-8zM13 7h2v1h-2zM1 8h2v1h-2zM4 8h8v1h-8zM13 8h2v1h-2zM4 9h8v1h-8zM5 10h6v1h-6zM6 11h4v1h-4zM3 12h1v1h-1zM12 12h1v1h-1zM2 13h1v1h-1zM7 13h2v1h-2zM13 13h1v1h-1zM7 14h2v1h-2z"/></svg><svg class="px-ic ico-moon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M6 1h4v1h-4zM4 2h3v1h-3zM3 3h3v1h-3zM2 4h3v1h-3zM2 5h3v1h-3zM1 6h3v1h-3zM1 7h3v1h-3zM1 8h3v1h-3zM1 9h3v1h-3zM13 9h1v1h-1zM2 10h3v1h-3zM12 10h2v1h-2zM2 11h5v1h-5zM10 11h3v1h-3zM3 12h9v1h-9zM5 13h6v1h-6z"/></svg></button>
+      <button type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 3h12v1h-12zM2 4h12v1h-12zM2 7h12v1h-12zM2 8h12v1h-12zM2 11h12v1h-12zM2 12h12v1h-12z"/></svg></button>
+      <a class="btn btn-primary btn-sm header-dl" href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="help.eyebrow">HELP CENTER</span>
+    <h1 data-i18n="help.title">How can we help?</h1>
+    <p class="lead" data-i18n="help.lead">Guides, tips and fixes for the desktop app. Just start typing – the search covers every article.</p>
+    <form class="search-box" role="search" action="index.html" method="get" style="margin-top:26px">
+      <label for="helpSearch" class="sr-only" data-i18n="help.searchLabel">Search the help center</label>
+      <svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M4 1h5v1h-5zM3 2h2v1h-2zM8 2h2v1h-2zM2 3h2v1h-2zM9 3h2v1h-2zM2 4h1v1h-1zM10 4h1v1h-1zM2 5h1v1h-1zM10 5h1v1h-1zM2 6h1v1h-1zM10 6h1v1h-1zM2 7h2v1h-2zM9 7h2v1h-2zM3 8h2v1h-2zM8 8h3v1h-3zM4 9h7v1h-7zM10 10h3v1h-3zM11 11h3v1h-3zM12 12h3v1h-3zM13 13h2v1h-2z"/></svg>
+      <input id="helpSearch" name="q" type="search" autocomplete="off" spellcheck="false" data-base="../" data-i18n-attr="placeholder:help.searchPh" placeholder="e.g. OBS, SmartScreen, port 7788 …" aria-describedby="searchStatus">
+    </form>
+    <p class="search-hint" data-i18n="help.searchHint">Tip: press / to jump into the search field at any time.</p>
+    <p id="searchStatus" class="search-empty" role="status" aria-live="polite"></p>
+    <ul id="searchResults" class="search-results"></ul>
+  </div>
+</div>
+<div class="wrap" style="padding-bottom:40px">
+  <div class="cat-grid" id="helpCategories">
+      <section class="card cat" aria-labelledby="cat-Start">
+        <h2 id="cat-Start"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM6 2h4v1h-4zM5 3h6v1h-6zM4 4h3v1h-3zM9 4h3v1h-3zM3 5h3v1h-3zM10 5h3v1h-3zM2 6h3v1h-3zM11 6h3v1h-3zM1 7h4v1h-4zM11 7h4v1h-4zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h2v1h-2zM6 9h4v1h-4zM11 9h2v1h-2zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM3 12h2v1h-2zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM3 13h11v1h-11z"/></svg><span data-i18n="help.catStart">Getting started</span></h2>
+        <ul>
+          <li><a href="../download.html"><span data-lang="de">Download & Installation</span><span data-lang="en" lang="en">Download & installation</span><small><span data-lang="de">SmartScreen, Installer, erster Start, Umstieg</span><span data-lang="en" lang="en">SmartScreen, installer, first start, moving over</span></small></a></li>
+          <li><a href="getting-started.html"><span data-lang="de">Erste Schritte</span><span data-lang="en" lang="en">Getting started</span><small><span data-lang="de">Raum erstellen, Partner einladen, „Wer bist du?“</span><span data-lang="en" lang="en">Create a room, invite your partner, “Who are you?”</span></small></a></li>
+          <li><a href="faq.html"><span data-lang="de">Häufige Fragen</span><span data-lang="en" lang="en">Frequently asked questions</span><small><span data-lang="de">Kurz beantwortet</span><span data-lang="en" lang="en">Answered briefly</span></small></a></li>
+        </ul>
+      </section>
+      <section class="card cat" aria-labelledby="cat-Play">
+        <h2 id="cat-Play"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M9 2h5v1h-5zM8 3h2v1h-2zM13 3h2v1h-2zM7 4h2v1h-2zM14 4h1v1h-1zM7 5h1v1h-1zM14 5h1v1h-1zM6 6h4v1h-4zM13 6h2v1h-2zM5 7h2v1h-2zM9 7h5v1h-5zM2 8h5v1h-5zM9 8h2v1h-2zM1 9h2v1h-2zM6 9h4v1h-4zM1 10h1v1h-1zM8 10h1v1h-1zM1 11h1v1h-1zM7 11h2v1h-2zM1 12h2v1h-2zM6 12h2v1h-2zM2 13h5v1h-5z"/></svg><span data-i18n="help.catPlay">Playing & tracking</span></h2>
+        <ul>
+          <li><a href="links-graveyard.html"><span data-lang="de">Links & Friedhof</span><span data-lang="en" lang="en">Links & graveyard</span><small><span data-lang="de">Begegnungen, Todes-Dialog, Momente, Versuche, Routen</span><span data-lang="en" lang="en">Encounters, death dialog, moments, attempts, routes</span></small></a></li>
+          <li><a href="encounters-per-route.html"><span data-lang="de">Encounter je Route</span><span data-lang="en" lang="en">Encounters per route</span><span class="pill pill-new"><span data-lang="de">NEU</span><span data-lang="en" lang="en">NEW</span></span><small><span data-lang="de">Wilde Pokémon je Ort, Dupes ausgegraut</span><span data-lang="en" lang="en">Wild Pokémon per location, dupes greyed out</span></small></a></li>
+          <li><a href="team-caps-briefing.html"><span data-lang="de">Team, Level-Caps & Briefing</span><span data-lang="en" lang="en">Team, level caps & briefing</span><small><span data-lang="de">Team, Regeln, Arenaleiter vorbereiten</span><span data-lang="en" lang="en">Team, rules, gym leader prep</span></small></a></li>
+          <li><a href="badges-battle-lists.html"><span data-lang="de">Orden, Trainerbilder & Kampflisten</span><span data-lang="en" lang="en">Badges, trainer pictures & battle lists</span><span class="pill pill-new"><span data-lang="de">NEU</span><span data-lang="en" lang="en">NEW</span></span><small><span data-lang="de">Geprüfte Caps für Gen 1–8, Schadensrechner</span><span data-lang="en" lang="en">Verified caps for Gen 1–8, damage calc</span></small></a></li>
+          <li><a href="shortcuts.html"><span data-lang="de">Tastenkürzel</span><span data-lang="en" lang="en">Shortcuts</span><small><span data-lang="de">Einzeltasten, Kurzhilfe, globale Kürzel</span><span data-lang="en" lang="en">Single keys, short help, global shortcuts</span></small></a></li>
+        </ul>
+      </section>
+      <section class="card cat" aria-labelledby="cat-Stream">
+        <h2 id="cat-Stream"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h1v1h-1zM13 2h1v1h-1zM1 3h1v1h-1zM5 3h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM1 4h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM7 5h2v1h-2zM12 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM6 6h4v1h-4zM12 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM6 7h4v1h-4zM12 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM7 8h2v1h-2zM12 8h1v1h-1zM15 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM14 10h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1z"/></svg><span data-i18n="help.catStream">Stream & automation</span></h2>
+        <ul>
+          <li><a href="obs-overlay.html"><span data-lang="de">OBS-Overlay & Alerts einrichten</span><span data-lang="en" lang="en">Setting up the OBS overlay & alerts</span><small><span data-lang="de">Layouts, Bausteine, Run-Timer, Alerts</span><span data-lang="en" lang="en">Layouts, elements, run timer, alerts</span></small></a></li>
+          <li><a href="auto-tracking-mgba.html"><span data-lang="de">Auto-Tracking mit mGBA (GBA)</span><span data-lang="en" lang="en">Auto-tracking with mGBA (GBA)</span><small><span data-lang="de">Lua-Skript laden, Vorschläge eintragen</span><span data-lang="en" lang="en">Load the Lua script, add suggestions</span></small></a></li>
+          <li><a href="ds-auto-tracking.html"><span data-lang="de">DS-Auto-Tracking (BizHawk)</span><span data-lang="en" lang="en">DS auto-tracking (BizHawk)</span><span class="pill pill-beta">BETA</span><small><span data-lang="de">Gen 4/5, Sprachen, Rückfrage bei Kämpfen</span><span data-lang="en" lang="en">Gen 4/5, languages, battle question</span></small></a></li>
+        </ul>
+      </section>
+      <section class="card cat" aria-labelledby="cat-System">
+        <h2 id="cat-System"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M6 1h4v1h-4zM3 2h1v1h-1zM6 2h4v1h-4zM12 2h1v1h-1zM2 3h12v1h-12zM3 4h10v1h-10zM3 5h3v1h-3zM10 5h3v1h-3zM1 6h4v1h-4zM11 6h4v1h-4zM1 7h4v1h-4zM11 7h4v1h-4zM1 8h4v1h-4zM11 8h4v1h-4zM1 9h4v1h-4zM11 9h4v1h-4zM3 10h3v1h-3zM10 10h3v1h-3zM3 11h10v1h-10zM2 12h12v1h-12zM3 13h1v1h-1zM6 13h4v1h-4zM12 13h1v1h-1zM6 14h4v1h-4z"/></svg><span data-i18n="help.catSystem">System & support</span></h2>
+        <ul>
+          <li><a href="troubleshooting.html"><span data-lang="de">Fehlerbehebung</span><span data-lang="en" lang="en">Troubleshooting</span><small><span data-lang="de">Ports, Firewall, Sync, Updates, Log-Datei</span><span data-lang="en" lang="en">Ports, firewall, sync, updates, log file</span></small></a></li>
+          <li><a href="settings.html"><span data-lang="de">Einstellungen & Themen</span><span data-lang="en" lang="en">Settings & themes</span><small><span data-lang="de">Farben, Effekte, Namen, Infobereich</span><span data-lang="en" lang="en">Colors, effects, names, notification area</span></small></a></li>
+          <li><a href="privacy.html"><span data-lang="de">Datenschutz: Was die App speichert</span><span data-lang="en" lang="en">Privacy: what the app stores</span><small><span data-lang="de">Supabase, Raumcode, kein Konto</span><span data-lang="en" lang="en">Supabase, room code, no account</span></small></a></li>
+        </ul>
+      </section>
+  </div>
+  <div class="frame" style="margin-top:36px">
+    <h2 data-i18n="help.stillStuck">Didn’t find what you need?</h2>
+    <p data-i18n="help.stillStuckText">Send it via “Report Bug” in the app – a screenshot makes it fastest. Common problems are covered in Troubleshooting.</p>
+    <div class="cta-row"><a class="btn" href="troubleshooting.html" data-i18n="help.toTrouble">Go to troubleshooting</a><a class="btn btn-ghost" href="../videos.html" data-i18n="nav.videos">Videos</a><a class="btn btn-blue" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="help.toDiscord">Ask the community on Discord</span></a></div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+          <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+          <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+        </a>
+        <p data-i18n="foot.tagline">Free Soullink and Nuzlocke tracker for Windows. Made by a fan, for duos, streamers and everyone who does not let their Pokémon go that easily.</p>
+        <div class="foot-cta">
+          <a class="btn btn-primary btn-sm bmc" href="https://buymeacoffee.com/jonixsoullinktracker" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h4v1h-4zM10 2h4v1h-4zM1 3h6v1h-6zM9 3h6v1h-6zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h16v1h-16zM1 7h14v1h-14zM2 8h12v1h-12zM3 9h10v1h-10zM4 10h8v1h-8zM5 11h6v1h-6zM6 12h4v1h-4zM7 13h2v1h-2z"/></svg><span data-i18n="foot.coffee">Buy me a coffee</span></a>
+          <a class="btn btn-ghost btn-sm foot-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="foot.discord">Join the Discord</span></a>
+        </div>
+      </div>
+      <div>
+        <h2 data-i18n="foot.app">App</h2>
+        <ul>
+          <li><a href="../download.html" data-i18n="foot.download">Download</a></li>
+          <li><a href="../download.html#installieren" data-i18n="foot.install">Installation</a></li>
+          <li><a href="../index.html#anforderungen" data-i18n="foot.req">System requirements</a></li>
+          <li><a href="../changelog.html" data-i18n="foot.changelog">Changelog</a></li>
+          <li><a href="https://github.com/Jonix5/jonix-soullink-tracker" target="_blank" rel="noopener" data-i18n="foot.source">Source code (GitHub)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.help">Help</h2>
+        <ul>
+          <li><a href="../help/index.html" data-i18n="foot.helpCenter">Help center</a></li>
+          <li><a href="../help/faq.html" data-i18n="foot.faq">FAQ</a></li>
+          <li><a href="../help/troubleshooting.html" data-i18n="foot.trouble">Troubleshooting</a></li>
+          <li><a href="../videos.html" data-i18n="foot.videos">Videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.legal">Legal</h2>
+        <ul>
+          <li><a href="../legal.html#impressum" data-i18n="foot.imprint">Imprint</a></li>
+          <li><a href="../legal.html#datenschutz" data-i18n="foot.privacySite">Privacy (website)</a></li>
+          <li><a href="../help/privacy.html" data-i18n="foot.privacyApp">Privacy (app)</a></li>
+          <li><a href="../legal.html#fan-projekt" data-i18n="foot.fan">Fan project notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-legal"><span data-i18n="foot.disclaimer">Unofficial, non-commercial fan project. Pokémon and all related names are trademarks of Nintendo, Game Freak and The Pokémon Company. No affiliation with or endorsement by these rights holders.</span> © <span id="year">2026</span> Jonix</p>
+  </div>
+</footer>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/search.js"></script>
+<script src="../help/search-index.js"></script>
+<script src="../assets/help.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f633adc09846418798ad3b5c93a68918"}'></script>
+</body>
+</html>

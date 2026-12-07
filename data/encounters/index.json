@@ -1,0 +1,654 @@
+{
+ "v": 1,
+ "source": "PokéAPI CSV (github.com/PokeAPI/pokeapi, data/v2/csv)",
+ "fetched": "2026-09-28",
+ "sha256": {
+  "encounters": "93ba8853ac871719d230a6406c91f8418754fdc773f2f4b9f476007f743b4955",
+  "encounter_slots": "597dc58df2b0a2c64cedce6d6a2a08feeecbd1cf860bdf926cd27f119417d87a",
+  "encounter_methods": "99327ac41c463b8bcca18d04b56cad3d5532fec70dd7eb869b9ca650a007e291",
+  "encounter_condition_values": "f55fc7c4b4d821631695ff30d74f34b2122859c412d29b98d4d973cb6d2df902",
+  "encounter_condition_value_prose": "4e8c6d1bdc98dc6bf5b9502a4faec0e5681537527f99993c2e7f4be59563741b",
+  "encounter_condition_value_map": "e7e566eb07f53aab34065869a245359cc8c0313ca97872de5fd07d1867a46c7a",
+  "location_areas": "4706b96842166a44ca619da0add34c212088669270a478d9e84bc78e9f581840",
+  "locations": "2af5d6a1151d5ae402f9da1d5513bc1c7437795e69b140787c7aab3f6ed7eaa3",
+  "location_names": "4f901da13ab1fcd4cfeee99dd653652c2bd10afe21739f47a99ee906a99a004e",
+  "location_area_prose": "b98b41b439b68c418199b07b518ce99c2193828ecbedfb0bf2742b77aef70582",
+  "pokemon": "16c81c33188b0eac403aa2f759fcbe9e42c611f722d263f5b5a6a5bff9f8ce6b",
+  "pokemon_species": "e66e2eeb25fd3836b0ebab6bf87bbf01960aa3c0555e2bac495fa8393c5e0c45",
+  "encounter_method_prose": "5d5b524683444c8fb603276605a673c0f6be3ddfcc143c8326a962563f2a0125",
+  "versions": "70083465865a6a69a9aad2be3fc3915078c6ff740f14a090b1367d8ec9cfc3cd",
+  "pokemon_species_names": "820cde17074cdb1c2b0595c997fb8f998e773bd5da3bb525dec85703c86c5fd9",
+  "pokemon_forms": "99bf8f7ad4dc1f2e291357a090cef6a575623ec3cbf9030d0e33656e6e608ae2"
+ },
+ "extraSources": {
+  "etg": {
+   "name": "EncounterTableGenerator (Admiral-Fish): BDSP-Spieldump FieldEncountTable",
+   "repo": "github.com/Admiral-Fish/EncounterTableGenerator",
+   "rev": "84593ad6fe7f6215609f81632da2b50d968ff305",
+   "license": "keine Lizenzangabe im Repository; unveränderte Spieldaten (romfs-Export). Übernommen werden nur Fakten (Art, Level, Slot).",
+   "files": {
+    "Gen8/bdsp/FieldEncountTable_d.json": "b1b917f62ab4e5d0dea592d41253b5b137255bdb4178ab1e467935a7475333d7",
+    "Gen8/bdsp/FieldEncountTable_p.json": "abc33ade1d1c49851086070c5f81c97922f6616674bce79909a17ba8db03e049",
+    "Gen8/bdsp/MapInfo.json": "311d0f7bb76d4da2862f0be3ce811ff1a4652e37ca8547ef324425c7e046ebed",
+    "Gen8/bdsp/english_dp_fld_areaname.json": "30e1a753e577ec2e783077aa95f90beeb1ffc99766bcb4a888f6e8eb43fd2cd4",
+    "Gen8/location_modifier.json": "e1d708df084fc0e3ab76ea4bf8ae8bafb2637207c2657522da0a460b8f98ff3b"
+   }
+  },
+  "pokefinder": {
+   "name": "PokéFinder (Admiral-Fish): Slot-Raten und Slot-Ersetzungen (Schwarm, Tageszeit, Pokéradar, Großmoor, Trophäengarten) für SDLP",
+   "repo": "github.com/Admiral-Fish/PokeFinder",
+   "rev": "32714ef86aa838ba9029c35db4f777c00566bc04",
+   "license": "GPL-3.0",
+   "files": {
+    "Core/Util/EncounterSlot.cpp": "00a8e69e44953041fc9ecf588a3d156bf8038e8dbeaf11cb45c8b92c37d2cb82",
+    "Core/Gen8/Encounters8.cpp": "6ce2092875b040192c95175e27d95fdf93c21c13de673151efa7ba42ba3b0a70"
+   }
+  },
+  "prethgss": {
+   "name": "pret/pokeheartgold: Disassembly HeartGold/SoulSilver – gs_enc_data.json (Begegnungstabellen) und encounter_check.c (Slot-Raten, Radio-Slots)",
+   "repo": "github.com/pret/pokeheartgold",
+   "rev": "9d8b7591f09b65804da2fb2dfd56f320633e0d36",
+   "license": "keine Lizenzdatei im Repository (Disassembly/Datenextrakt der Spiel-ROM); übernommen werden nur Fakten (Art, Level, Slot).",
+   "files": {
+    "files/fielddata/encountdata/gs_enc_data.json": "ae0895407231448bbf12be33480e534e5ca812d9f172ffd0b0918c29070f4ab1",
+    "src/field/encounter_check.c": "a91dad88736b55698c9d06485c98167b48b732f81469c75234327cb5d9dc1c18"
+   }
+  },
+  "pkhex": {
+   "name": "PKHeX (kwsch): Legalitätsdaten encounter_or/as.pkl (Roh-Slottabellen ORAS) und Ortsnamen Gen 6",
+   "repo": "github.com/kwsch/PKHeX",
+   "rev": "09e7f18fbb33635e35cf9ffcbfd3322403780f8e",
+   "license": "GPL-3.0",
+   "files": {
+    "PKHeX.Core/Resources/legality/wild/Gen6/encounter_or.pkl": "2de26987041c94c0e6723e7b7a7093c6d2f3f93283d8a2e51610077873b33fbc",
+    "PKHeX.Core/Resources/legality/wild/Gen6/encounter_as.pkl": "76435b4e70befeefe3de53e5802731347290f2a5e22c48d8a2a144d702178dd9",
+    "PKHeX.Core/Resources/text/locations/gen6/text_xy_00000_en.txt": "ea978f8fdb7e39d57af919a153ba635bf99163202ec808ac2b5c17b0c15066e1",
+    "PKHeX.Core/Resources/text/locations/gen6/text_xy_00000_de.txt": "b496155175acd46544c242c3607243b875d69880e5ff0f6fec2c3d95e2b17383"
+   }
+  },
+  "pk3ds": {
+   "name": "pk3DS (kwsch): ORAS-Wild-Editor RSWE – Tabellenaufbau (Gras 12, Hohes Gras 12, Schwarm 3, Surfer 5, Zertrümmerer 5, Angeln je 3, Horden 3×5) und Slot-Raten",
+   "repo": "github.com/kwsch/pk3DS",
+   "rev": "6daaca934ca2284a73ab743bf89c848c57cd9de1",
+   "license": "GPL-3.0",
+   "files": {
+    "pk3DS.WinForms/Subforms/Gen6/RSWE.cs": "7c79e4d38e30b8c0f0916418434355ec590befe2209f1329a8a005a0e1140487",
+    "pk3DS.WinForms/Subforms/Gen6/RSWE.Designer.cs": "ff122a811fc2a42cc06cd6318d8c1f6862989552e471bb63692c9d6c0cb7295a"
+   }
+  },
+  "rng3ds": {
+   "name": "3DSRNGTool (wwwwwwzx): Gen-7-Tabellen je Ort mit Tag/Nacht- und Sonne/Mond-Tausch (LocationTable7/EncounterArea7) und Slot-Raten (WildRNG)",
+   "repo": "github.com/wwwwwwzx/3DSRNGTool",
+   "rev": "ae5d1762ddc7ba99d2ea1d916e6b8a84512d50ea",
+   "license": "MIT",
+   "files": {
+    "3DSRNGTool/Gen7/Gen7Encounter/LocationTable7.cs": "4da12fcfc064041ebfac306b2af6dae31a3f2ba5195781f16ec4b15fe32d38db",
+    "3DSRNGTool/Gen7/Gen7Encounter/EncounterArea7.cs": "50c5995d2d5916bb964565fb118460d638e51013250a74b270eb299008dfcd7a",
+    "3DSRNGTool/Core/WildRNG.cs": "68c392cd71d886906fdae90bdad3ee2e0a6e874bb864f65bd46a58cc4a5117dc",
+    "3DSRNGTool/Pokemon/Pokemon.cs": "664def78350036b49a4a88922dd906bcfb1c9e5a888fe9908273ba67c0e36118",
+    "3DSRNGTool/MainForm.cs": "fb3956eef0c43701d1361ddf5cdd5efe2999f5c4c2079e0b488f8e2279006bb0"
+   }
+  },
+  "pkhex7": {
+   "name": "PKHeX (kwsch): Ortsnamen Gen 7 (text_sm_00000_en)",
+   "repo": "github.com/kwsch/PKHeX",
+   "rev": "09e7f18fbb33635e35cf9ffcbfd3322403780f8e",
+   "license": "GPL-3.0",
+   "files": {
+    "PKHeX.Core/Resources/text/locations/gen7/text_sm_00000_en.txt": "eaac1160b80e698fa1df7f8fb2bf1d3930abbeb2e347a06a87d9ea2cf6ee10f7"
+   }
+  },
+  "sciresm": {
+   "name": "SciresM: Encounter Tables Ultra Sun / Ultra Moon (Datamine-Dump mit Tag/Nacht und SOS)",
+   "repo": "gist.github.com/SciresM/a539739085e24af55dffdf443cb70eb2 (Ultra Sun), gist.github.com/SciresM/deecdcf5fc49fc8191a29d111643c6b6 (Ultra Moon)",
+   "rev": "e9f9a551a7ad34a66f6812aa77e526cd21ee79f3 / 5e146ae32a61b7f5baa8519120d6b948f62617a5",
+   "license": "keine Lizenzangabe (öffentlicher Gist); Datamine der Spieldaten. Übernommen werden nur Fakten (Art, Level, Rate, Tageszeit).",
+   "files": {
+    "a539739085e24af55dffdf443cb70eb2/raw/e9f9a551a7ad34a66f6812aa77e526cd21ee79f3/Pokemon%20Ultra%20Sun%20-%20Encounter%20Tables.txt": "a61928a01e10554aa0163dbee6017d9a1ce94b06e966d37629d67c29500bbb30",
+    "deecdcf5fc49fc8191a29d111643c6b6/raw/5e146ae32a61b7f5baa8519120d6b948f62617a5/Pokemon%20Ultra%20Moon%20-%20Encounter%20Tables.txt": "3b9b39cd549ba42b4286fa7970678fac7273f56725f3b1a5fcdd64612dba6241"
+   }
+  }
+ },
+ "games": {
+  "rb": {
+   "versions": [
+    "red",
+    "blue"
+   ],
+   "file": "rb.json",
+   "bytes": 16730,
+   "routes": 43,
+   "routesTotal": 43,
+   "entries": 608,
+   "upperBoundGroups": 0,
+   "rowsTotal": 1782,
+   "rowsUsed": 1758,
+   "rowsSkipped": 24,
+   "missing": [],
+   "unmatched": [
+    "saffron-city/fighting-dojo (Saffron City)",
+    "saffron-city/silph-co-7f (Saffron City)"
+   ]
+  },
+  "yellow": {
+   "versions": [
+    "yellow"
+   ],
+   "file": "yellow.json",
+   "bytes": 13786,
+   "routes": 43,
+   "routesTotal": 43,
+   "entries": 472,
+   "upperBoundGroups": 0,
+   "rowsTotal": 877,
+   "rowsUsed": 867,
+   "rowsSkipped": 10,
+   "missing": [],
+   "unmatched": [
+    "saffron-city/fighting-dojo (Saffron City)",
+    "saffron-city/silph-co-7f (Saffron City)"
+   ]
+  },
+  "gs": {
+   "versions": [
+    "gold",
+    "silver"
+   ],
+   "file": "gs.json",
+   "bytes": 36993,
+   "routes": 81,
+   "routesTotal": 83,
+   "entries": 1441,
+   "upperBoundGroups": 0,
+   "rowsTotal": 5640,
+   "rowsUsed": 5572,
+   "rowsSkipped": 68,
+   "missing": [
+    "power-plant",
+    "seafoam-islands"
+   ],
+   "unmatched": [
+    "roaming-johto/area (Roaming Johto)",
+    "team-rocket-hq (Team Rocket HQ)"
+   ]
+  },
+  "crystal": {
+   "versions": [
+    "crystal"
+   ],
+   "file": "crystal.json",
+   "bytes": 36430,
+   "routes": 81,
+   "routesTotal": 83,
+   "entries": 1358,
+   "upperBoundGroups": 1,
+   "rowsTotal": 3183,
+   "rowsUsed": 3149,
+   "rowsSkipped": 34,
+   "missing": [
+    "power-plant",
+    "seafoam-islands"
+   ],
+   "unmatched": [
+    "roaming-johto/area (Roaming Johto)",
+    "team-rocket-hq (Team Rocket HQ)"
+   ]
+  },
+  "rs": {
+   "versions": [
+    "ruby",
+    "sapphire"
+   ],
+   "file": "rs.json",
+   "bytes": 20084,
+   "routes": 62,
+   "routesTotal": 62,
+   "entries": 760,
+   "upperBoundGroups": 0,
+   "rowsTotal": 3057,
+   "rowsUsed": 3027,
+   "rowsSkipped": 30,
+   "missing": [],
+   "unmatched": [
+    "mirage-island (?)",
+    "roaming-hoenn/area (Roaming Hoenn)",
+    "rustboro-city (Rustboro City)",
+    "team-aqua-hideout (Team Aqua Hideout)",
+    "team-magma-hideout (Team Magma Hideout)"
+   ]
+  },
+  "emerald": {
+   "versions": [
+    "emerald"
+   ],
+   "file": "emerald.json",
+   "bytes": 20260,
+   "routes": 69,
+   "routesTotal": 69,
+   "entries": 746,
+   "upperBoundGroups": 0,
+   "rowsTotal": 1647,
+   "rowsUsed": 1624,
+   "rowsSkipped": 23,
+   "missing": [],
+   "unmatched": [
+    "birth-island/area (Birth Island)",
+    "faraway-island/area (Faraway Island)",
+    "hoenn-battle-frontier/area (Hoenn Battle Frontier)",
+    "littleroot-town (Littleroot Town)",
+    "mirage-island (?)",
+    "navel-rock/area (Navel Rock)",
+    "roaming-hoenn/area (Roaming Hoenn)",
+    "rustboro-city (Rustboro City)",
+    "team-aqua-hideout (Team Aqua Hideout)"
+   ]
+  },
+  "frlg": {
+   "versions": [
+    "firered",
+    "leafgreen"
+   ],
+   "file": "frlg.json",
+   "bytes": 32907,
+   "routes": 72,
+   "routesTotal": 73,
+   "entries": 1314,
+   "upperBoundGroups": 0,
+   "rowsTotal": 4234,
+   "rowsUsed": 4200,
+   "rowsSkipped": 34,
+   "missing": [
+    "2-34"
+   ],
+   "unmatched": [
+    "roaming-kanto/area (Roaming Kanto)",
+    "saffron-city/fighting-dojo (Saffron City)",
+    "saffron-city/silph-co-7f (Saffron City)"
+   ]
+  },
+  "dp": {
+   "versions": [
+    "diamond",
+    "pearl"
+   ],
+   "file": "dp.json",
+   "bytes": 58671,
+   "routes": 67,
+   "routesTotal": 69,
+   "entries": 2179,
+   "upperBoundGroups": 0,
+   "rowsTotal": 8784,
+   "rowsUsed": 8710,
+   "rowsSkipped": 74,
+   "missing": [
+    "veilstone-city",
+    "snowpoint-city"
+   ],
+   "unmatched": [
+    "oreburgh-city/oreburgh-mining-museum (Oreburgh City)",
+    "roaming-sinnoh/area (Roaming Sinnoh)",
+    "sinnoh-hall-of-origin-1 (Hall of Origin)",
+    "sinnoh-pokemon-league (Pokémon League)"
+   ]
+  },
+  "platinum": {
+   "versions": [
+    "platinum"
+   ],
+   "file": "platinum.json",
+   "bytes": 55386,
+   "routes": 68,
+   "routesTotal": 69,
+   "entries": 1941,
+   "upperBoundGroups": 0,
+   "rowsTotal": 4231,
+   "rowsUsed": 4187,
+   "rowsSkipped": 44,
+   "missing": [
+    "snowpoint-city"
+   ],
+   "unmatched": [
+    "distortion-world (Distortion World)",
+    "oreburgh-city/oreburgh-mining-museum (Oreburgh City)",
+    "roaming-sinnoh/area (Roaming Sinnoh)",
+    "sinnoh-hall-of-origin-1 (Hall of Origin)",
+    "sinnoh-pokemon-league (Pokémon League)"
+   ]
+  },
+  "bdsp": {
+   "versions": [
+    "brilliant-diamond",
+    "shining-pearl"
+   ],
+   "file": "bdsp.json",
+   "bytes": 36448,
+   "routes": 62,
+   "routesTotal": 70,
+   "entries": 1419,
+   "upperBoundGroups": 0,
+   "rowsTotal": 0,
+   "rowsUsed": 6250,
+   "rowsSkipped": 0,
+   "missing": [
+    "floaroma-meadow",
+    "hearthome-city",
+    "veilstone-city",
+    "snowpoint-city",
+    "spear-pillar",
+    "flower-paradise",
+    "newmoon-island",
+    "grand-underground"
+   ],
+   "unmatched": [],
+   "sources": [
+    "pokeapi",
+    "etg",
+    "pokefinder"
+   ],
+   "extraRows": 6250,
+   "replacedPokeApiRows": 0,
+   "extraNotes": [
+    "SDLP: nicht übernommen – Honigbäume (Tabelle \"mistu\"), Untergrundhöhlen (UgEncount), GBA-Slots (Switch ohne GBA-Schacht), Umherstreifende, Statische/Geschenke."
+   ],
+   "checks": {
+    "tables": 183,
+    "used": 103,
+    "withoutPlace": 1,
+    "slotRates": {
+     "walk": "20/20/10/10/10/10/5/5/4/4/1/1",
+     "surfOldRod": "60/30/5/4/1",
+     "goodSuperRod": "40/40/15/4/1"
+    }
+   }
+  },
+  "hgss": {
+   "versions": [
+    "heartgold",
+    "soulsilver"
+   ],
+   "file": "hgss.json",
+   "bytes": 72185,
+   "routes": 88,
+   "routesTotal": 89,
+   "entries": 2559,
+   "upperBoundGroups": 0,
+   "rowsTotal": 12430,
+   "rowsUsed": 12156,
+   "rowsSkipped": 310,
+   "missing": [
+    "power-plant"
+   ],
+   "unmatched": [
+    "embedded-tower/groundon-room (Embedded Tower)",
+    "embedded-tower/kyogre-room (Embedded Tower)",
+    "embedded-tower/rayquaza-room (Embedded Tower)",
+    "pewter-city (Pewter City)",
+    "pewter-city/pewter-museum-of-science (Pewter City)",
+    "roaming-johto/area (Roaming Johto)",
+    "safari-zone-gate (Safari Zone Gate)",
+    "saffron-city/silph-co (Saffron City)",
+    "sinjoh-ruins (Sinjoh Ruins)",
+    "team-rocket-hq (Team Rocket HQ)",
+    "unknown-all-bugs (Unknown; all bugs)",
+    "unknown-all-poliwag (Unknown; all Poliwag)",
+    "unknown-all-rattata (Unknown; all Rattata)"
+   ],
+   "sources": [
+    "pokeapi",
+    "prethgss"
+   ],
+   "extraRows": 92,
+   "replacedPokeApiRows": 56,
+   "extraNotes": [
+    "HGSS: Felsschlundhöhle (Gras/Höhle mit Tageszeit, Radio-Slots, Zertrümmerer) aus pret/pokeheartgold statt PokéAPI."
+   ],
+   "checks": {
+    "landRates": "20/20/10/10/10/10/5/5/4/4/1/1",
+    "rockSmashRates": "80/20"
+   }
+  },
+  "bw": {
+   "versions": [
+    "black",
+    "white"
+   ],
+   "file": "bw.json",
+   "bytes": 27863,
+   "routes": 47,
+   "routesTotal": 47,
+   "entries": 990,
+   "upperBoundGroups": 0,
+   "rowsTotal": 5382,
+   "rowsUsed": 5280,
+   "rowsSkipped": 102,
+   "missing": [],
+   "unmatched": [
+    "guidance-chamber (Guidance Chamber)",
+    "liberty-garden/lighthouse-basement (Liberty Garden)",
+    "ns-castle/throne-room (N's Castle)",
+    "team-flare-secret-hq (Team Flare Secret HQ)",
+    "trial-chamber (Trial Chamber)"
+   ]
+  },
+  "b2w2": {
+   "versions": [
+    "black-2",
+    "white-2"
+   ],
+   "file": "b2w2.json",
+   "bytes": 46710,
+   "routes": 62,
+   "routesTotal": 63,
+   "entries": 1609,
+   "upperBoundGroups": 6,
+   "rowsTotal": 7700,
+   "rowsUsed": 7496,
+   "rowsSkipped": 204,
+   "missing": [
+    "accumula-town"
+   ],
+   "unmatched": [
+    "glacier-room (Glacier Room)",
+    "guidance-chamber (Guidance Chamber)",
+    "iron-room (Iron Room)",
+    "rocky-mountain-room (Rocky Mountain Room)"
+   ]
+  },
+  "xy": {
+   "versions": [
+    "x",
+    "y"
+   ],
+   "file": "xy.json",
+   "bytes": 27001,
+   "routes": 43,
+   "routesTotal": 43,
+   "entries": 1004,
+   "upperBoundGroups": 20,
+   "rowsTotal": 2940,
+   "rowsUsed": 2920,
+   "rowsSkipped": 20,
+   "missing": [],
+   "unmatched": [
+    "kalos-berry-fields (?)",
+    "roaming-kalos (Kalos (Roaming))",
+    "team-flare-secret-hq (Team Flare Secret HQ)"
+   ]
+  },
+  "oras": {
+   "versions": [
+    "omega-ruby",
+    "alpha-sapphire"
+   ],
+   "file": "oras.json",
+   "bytes": 33580,
+   "routes": 70,
+   "routesTotal": 70,
+   "entries": 1028,
+   "upperBoundGroups": 8,
+   "rowsTotal": 604,
+   "rowsUsed": 4170,
+   "rowsSkipped": 46,
+   "missing": [],
+   "unmatched": [
+    "crescent-isle (Crescent Isle)",
+    "fabled-cave (Fabled Cave)",
+    "gnarled-den (Gnarled Den)",
+    "mossdeep-space-center (Mossdeep Space Center)",
+    "nameless-cavern (Nameless Cavern)",
+    "pathless-plain (Pathless Plain)",
+    "soaring-in-the-sky (Soaring in the sky)",
+    "team-aqua-hideout (Team Aqua Hideout)",
+    "team-magma-hideout (Team Magma Hideout)",
+    "trackless-forest (Trackless Forest)"
+   ],
+   "sources": [
+    "pokeapi",
+    "pkhex",
+    "pk3ds"
+   ],
+   "extraRows": 3800,
+   "replacedPokeApiRows": 188,
+   "extraNotes": [
+    "ORAS: Gras, hohes Gras, Surfer, Angeln, Tauchen aus PKHeX (encounter_or/as.pkl) mit Raten aus pk3DS; Horden/Zertrümmerer/Statische/Geschenke aus PokéAPI. Nicht übernommen: 3 Schwarm-Slots je Tabelle (Rate in pk3DS \"?%\"), DexNav-Begegnungen."
+   ],
+   "checks": {
+    "grassVsPokeApi": "6/8 Ort/Version-Kombinationen identisch",
+    "hordeSpeciesVsPokeApi": "64/64 Orte gleich",
+    "rockSmashSpeciesVsPokeApi": "8/8 Orte gleich"
+   }
+  },
+  "sm": {
+   "versions": [
+    "sun",
+    "moon"
+   ],
+   "file": "sm.json",
+   "bytes": 23995,
+   "routes": 61,
+   "routesTotal": 64,
+   "entries": 820,
+   "upperBoundGroups": 42,
+   "rowsTotal": 1781,
+   "rowsUsed": 2600,
+   "rowsSkipped": 173,
+   "missing": [
+    "trainers-school",
+    "heahea-city",
+    "konikoni-city"
+   ],
+   "unmatched": [
+    "aether-paradise/2f (Aether Paradise)",
+    "alola-berry-fields (Alola Berry Fields)",
+    "altar-of-the-moone (Altar of the Moone)",
+    "altar-of-the-sunne (Altar of the Sunne)",
+    "iki-town (Iki Town)",
+    "new-mauville (New Mauville)",
+    "poke-pelago/elite-four-defeated (Poké Pelago)",
+    "poke-pelago/poni-island-reached (Poké Pelago)",
+    "poke-pelago/ulaula-island-reached (Poké Pelago)",
+    "secluded-shore (Secluded Shore)"
+   ],
+   "sources": [
+    "pokeapi",
+    "rng3ds",
+    "pkhex7"
+   ],
+   "extraRows": 1623,
+   "replacedPokeApiRows": 631,
+   "extraNotes": [
+    "SM: Tag/Nacht-Raten für 120 Gruppen aus 3DSRNGTool, jeweils gegen PokéAPI bestätigt (PokéAPI-Rate == max(Tag, Nacht) je Art); übrige Gruppen weiter aus PokéAPI (Obergrenzen). SOS, Angeln, blubbernde Stellen aus PokéAPI."
+   ],
+   "checks": {
+    "decoderVsSciresmUsum": "167/182",
+    "tables": 178,
+    "assigned": 144,
+    "confirmedReplaced": "120/128",
+    "rejected": 8
+   }
+  },
+  "usum": {
+   "versions": [
+    "ultra-sun",
+    "ultra-moon"
+   ],
+   "file": "usum.json",
+   "bytes": 44711,
+   "routes": 70,
+   "routesTotal": 70,
+   "entries": 1706,
+   "upperBoundGroups": 27,
+   "rowsTotal": 2432,
+   "rowsUsed": 8510,
+   "rowsSkipped": 224,
+   "missing": [],
+   "unmatched": [
+    "alola-berry-fields (Alola Berry Fields)",
+    "mahalo-trail (Mahalo Trail)",
+    "poke-pelago/elite-four-defeated (Poké Pelago)",
+    "poke-pelago/poni-island-reached (Poké Pelago)",
+    "poke-pelago/ulaula-island-reached (Poké Pelago)",
+    "team-rockets-castle (Team Rocket's Castle)",
+    "ultra-space/ultra-crater (Ultra Space)",
+    "ultra-space/ultra-deep-sea (Ultra Space)",
+    "ultra-space/ultra-desert (Ultra Space)",
+    "ultra-space/ultra-forest (Ultra Space)",
+    "ultra-space/ultra-jungle (Ultra Space)",
+    "ultra-space/ultra-plant (Ultra Space)",
+    "ultra-space/ultra-ruin (Ultra Space)",
+    "ultra-space/ultra-space-wilds-cave (Ultra Space)",
+    "ultra-space/ultra-space-wilds-cliff (Ultra Space)",
+    "ultra-space/ultra-space-wilds-rocky (Ultra Space)",
+    "ultra-space/ultra-space-wilds-water (Ultra Space)"
+   ],
+   "sources": [
+    "pokeapi",
+    "sciresm"
+   ],
+   "extraRows": 8182,
+   "replacedPokeApiRows": 1880,
+   "extraNotes": [
+    "USUM: Gras/Surfer/Angeln/blubbernde Stellen und SOS mit Tag/Nacht-Raten aus dem SciresM-Dump; Methode und Gebiet über den Tabellenabgleich mit PokéAPI. 96 Dump-Tabellen ohne passende PokéAPI-Gruppe sind nicht übernommen (meist Einzel-Art-Tabellen wie Krabbox in Beerenbüschen oder unbenutzte Platzhalter)."
+   ],
+   "checks": {
+    "dumpTables": 794,
+    "assignedExact": 649,
+    "assignedSimilar": 49,
+    "unassigned": 96,
+    "pokeApiEqualsMaxDayNight": "228/270"
+   }
+  },
+  "swsh": {
+   "versions": [
+    "sword",
+    "shield"
+   ],
+   "file": "swsh.json",
+   "bytes": 118371,
+   "routes": 34,
+   "routesTotal": 40,
+   "entries": 2961,
+   "upperBoundGroups": 4,
+   "rowsTotal": 21593,
+   "rowsUsed": 13063,
+   "rowsSkipped": 8530,
+   "missing": [
+    "hammerlocke",
+    "stow-on-side",
+    "ballonlea",
+    "circhester",
+    "spikemuth",
+    "wyndon"
+   ],
+   "unmatched": [
+    "energy-plant/tower-summit (Energy Plant)",
+    "galar-battle-tower (Battle Tower)",
+    "meetup-spot (Meetup Spot)",
+    "postwick (Postwick)",
+    "postwick/leons-room (Postwick)",
+    "turffield (Turffield)",
+    "wedgehurst (Wedgehurst)"
+   ]
+  }
+ }
+}

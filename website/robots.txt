@@ -1,0 +1,6 @@
+# Jonix Soullink Tracker – alles darf indexiert werden
+User-agent: *
+Allow: /
+Disallow: /tools/
+
+Sitemap: https://jonix-soullinktracker.com/sitemap.xml

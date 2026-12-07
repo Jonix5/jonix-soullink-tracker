@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.hTrouble.title">Troubleshooting – Jonix Soullink Tracker</title>
+<meta name="description" content="Fixes for common problems: SmartScreen, port 7788 or 7777 in use, Windows Firewall prompt, partner doesn’t see changes, update fails, empty overlay, finding the log file." data-i18n-attr="content:meta.hTrouble.desc">
+<link rel="canonical" href="https://jonix-soullinktracker.com/help/troubleshooting">
+<meta name="theme-color" content="#0f0e1a">
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jonix Soullink Tracker">
+<meta property="og:title" content="Troubleshooting – Jonix Soullink Tracker">
+<meta property="og:description" content="Fixes for common problems: SmartScreen, port 7788 or 7777 in use, Windows Firewall prompt, partner doesn’t see changes, update fails, empty overlay, finding the log file.">
+<meta property="og:url" content="https://jonix-soullinktracker.com/help/troubleshooting">
+<meta property="og:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jonix Soullink Tracker – desktop app for Windows">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Troubleshooting – Jonix Soullink Tracker">
+<meta name="twitter:description" content="Fixes for common problems: SmartScreen, port 7788 or 7777 in use, Windows Firewall prompt, partner doesn’t see changes, update fails, empty overlay, finding the log file.">
+<meta name="twitter:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<link rel="preload" href="../assets/fonts/pixelify-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/boot.js"></script>
+
+</head>
+<body data-category="system">
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+      <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+      <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+    </a>
+    <nav class="nav" id="siteNav" data-i18n-attr="aria-label:nav.aria" aria-label="Main menu">
+      <a href="../index.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM6 2h4v1h-4zM5 3h6v1h-6zM4 4h3v1h-3zM9 4h3v1h-3zM3 5h3v1h-3zM10 5h3v1h-3zM2 6h3v1h-3zM11 6h3v1h-3zM1 7h4v1h-4zM11 7h4v1h-4zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h2v1h-2zM6 9h4v1h-4zM11 9h2v1h-2zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM3 12h2v1h-2zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM3 13h11v1h-11z"/></svg><span data-i18n="nav.home">Home</span></a>
+      <a href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+      <a href="../help/index.html" aria-current="page"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h11v1h-11zM2 2h2v1h-2zM12 2h1v1h-1zM2 3h2v1h-2zM5 3h6v1h-6zM12 3h1v1h-1zM2 4h2v1h-2zM12 4h1v1h-1zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h1v1h-1zM2 6h2v1h-2zM12 6h1v1h-1zM2 7h2v1h-2zM5 7h4v1h-4zM12 7h1v1h-1zM2 8h2v1h-2zM12 8h1v1h-1zM2 9h2v1h-2zM12 9h1v1h-1zM2 10h11v1h-11zM2 11h2v1h-2zM13 11h1v1h-1zM3 12h11v1h-11z"/></svg><span data-i18n="nav.help">Help</span></a>
+      <a href="../videos.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 1h2v1h-2zM3 2h4v1h-4zM3 3h6v1h-6zM3 4h8v1h-8zM3 5h10v1h-10zM3 6h11v1h-11zM3 7h11v1h-11zM3 8h10v1h-10zM3 9h8v1h-8zM3 10h6v1h-6zM3 11h4v1h-4zM3 12h2v1h-2z"/></svg><span data-i18n="nav.videos">Videos</span></a>
+    <a class="nav-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="nav.discord">Discord</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="seg" role="group" aria-label="Sprache / Language"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h2v1h-2zM7 2h2v1h-2zM11 2h2v1h-2zM2 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM1 5h14v1h-14zM1 6h1v1h-1zM5 6h1v1h-1zM10 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM1 8h14v1h-14zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM5 12h6v1h-6z"/></svg><button type="button" data-set-lang="de" aria-pressed="false" lang="de">DE</button><button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button></div>
+      <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-pressed="false" aria-label="Light theme (Kanto Day)" title="Light theme (Kanto Day)"><svg class="px-ic ico-sun" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM2 2h1v1h-1zM7 2h2v1h-2zM13 2h1v1h-1zM3 3h1v1h-1zM12 3h1v1h-1zM6 4h4v1h-4zM5 5h6v1h-6zM4 6h8v1h-8zM1 7h2v1h-2zM4 7h8v1h-8zM13 7h2v1h-2zM1 8h2v1h-2zM4 8h8v1h-8zM13 8h2v1h-2zM4 9h8v1h-8zM5 10h6v1h-6zM6 11h4v1h-4zM3 12h1v1h-1zM12 12h1v1h-1zM2 13h1v1h-1zM7 13h2v1h-2zM13 13h1v1h-1zM7 14h2v1h-2z"/></svg><svg class="px-ic ico-moon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M6 1h4v1h-4zM4 2h3v1h-3zM3 3h3v1h-3zM2 4h3v1h-3zM2 5h3v1h-3zM1 6h3v1h-3zM1 7h3v1h-3zM1 8h3v1h-3zM1 9h3v1h-3zM13 9h1v1h-1zM2 10h3v1h-3zM12 10h2v1h-2zM2 11h5v1h-5zM10 11h3v1h-3zM3 12h9v1h-9zM5 13h6v1h-6z"/></svg></button>
+      <button type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 3h12v1h-12zM2 4h12v1h-12zM2 7h12v1h-12zM2 8h12v1h-12zM2 11h12v1h-12zM2 12h12v1h-12z"/></svg></button>
+      <a class="btn btn-primary btn-sm header-dl" href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" data-i18n-attr="aria-label:common.crumbs" aria-label="Breadcrumbs">
+      <a href="../index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">›</span>
+      <a href="../help/index.html"><span data-lang="de">Hilfezentrum</span><span data-lang="en" lang="en">Help center</span></a><span aria-hidden="true">›</span>
+      <span aria-current="page"><span data-lang="de">Fehlerbehebung</span><span data-lang="en" lang="en">Troubleshooting</span></span>
+    </nav>
+    <h1><span data-lang="de">Fehlerbehebung</span><span data-lang="en" lang="en">Troubleshooting</span></h1>
+    <p class="lead"><span data-lang="de">Etwas hakt? Hier stehen die häufigsten Probleme – mit dem, was wirklich hilft.</span><span data-lang="en" lang="en">Something’s stuck? Here are the most common problems – with what actually helps.</span></p>
+    
+  </div>
+</div>
+<div class="wrap layout">
+  <aside class="toc" data-i18n-attr="aria-label:help.tocAria" aria-label="Contents of this page">
+    <details open>
+      <summary class="toc-title" data-i18n="help.toc">CONTENTS</summary>
+      <ol id="tocList">
+        <li><a href="#smartscreen"><span data-lang="de">Windows warnt beim Installieren (SmartScreen)</span><span data-lang="en" lang="en">Windows warns during installation (SmartScreen)</span></a></li>
+        <li><a href="#port-belegt"><span data-lang="de">Port 7788 oder 7777 belegt</span><span data-lang="en" lang="en">Port 7788 or 7777 in use</span></a></li>
+        <li><a href="#firewall"><span data-lang="de">Windows-Firewall-Abfrage</span><span data-lang="en" lang="en">Windows Firewall prompt</span></a></li>
+        <li><a href="#partner-sync"><span data-lang="de">Partner sieht meine Änderungen nicht</span><span data-lang="en" lang="en">Partner doesn’t see my changes</span></a></li>
+        <li><a href="#update"><span data-lang="de">Update schlägt fehl</span><span data-lang="en" lang="en">Update fails</span></a></li>
+        <li><a href="#mgba"><span data-lang="de">mGBA erkennt nichts</span><span data-lang="en" lang="en">mGBA detects nothing</span></a></li>
+        <li><a href="#overlay-leer"><span data-lang="de">OBS-Overlay bleibt leer</span><span data-lang="en" lang="en">OBS overlay stays empty</span></a></li>
+        <li><a href="#log-datei"><span data-lang="de">Log-Datei finden</span><span data-lang="en" lang="en">Find the log file</span></a></li>
+        <li><a href="#bug-melden"><span data-lang="de">Bug melden</span><span data-lang="en" lang="en">Report a bug</span></a></li>
+      </ol>
+    </details>
+  </aside>
+  <article class="frame prose" data-article="hTrouble">
+<section id="smartscreen" data-keywords="SmartScreen Warnung warning geschützt protected Weitere Informationen More info Trotzdem ausführen Run anyway">
+<h2><span data-lang="de">Windows warnt beim Installieren (SmartScreen)</span><span data-lang="en" lang="en">Windows warns during installation (SmartScreen)</span></h2>
+<div data-lang="de">
+<p>Das blaue Fenster „Der Computer wurde durch Windows geschützt“ ist bei diesem Tracker normal, weil der Installer nicht mit einem kostenpflichtigen Zertifikat signiert ist. Klicke auf <b>Weitere Informationen</b> › <b>Trotzdem ausführen</b>. Ausführlich mit Nachbau zum Ausprobieren: <a href="../download.html#smartscreen">Installation › SmartScreen</a>.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>The blue window “Windows protected your PC” is normal for this tracker because the installer is not signed with a paid certificate. Click <b>More info</b> › <b>Run anyway</b>. In detail with a recreation to try: <a href="../download.html#smartscreen">Installation › SmartScreen</a>.</p>
+</div>
+</section>
+
+<section id="port-belegt" data-keywords="Port 7788 7777 belegt in use EADDRINUSE netstat bridge.js start.bat zweite Instanz second instance Dialog dialog Portwechsel port change Erweitert advanced">
+<h2><span data-lang="de">Port 7788 oder 7777 belegt</span><span data-lang="en" lang="en">Port 7788 or 7777 in use</span></h2>
+<div data-lang="de">
+<p>Die App benutzt zwei Ports, beide nur auf deinem eigenen PC (127.0.0.1): <b>7788</b> für die App selbst und das OBS-Overlay, <b>7777</b> für die mGBA-Bridge. Ein zweites Tracker-Fenster ist nie der Grund: Startest du die App noch einmal, holt sie nur das schon offene Fenster nach vorn.</p>
+<h3>Port 7788 belegt: Dialog beim Start</h3>
+<p>Nutzt ein anderes Programm Port 7788, fragt die App beim Start im Dialog <b>„Port belegt“</b>:</p>
+<ul><li><b>Port … verwenden</b>: Die App nimmt einen freien Port und merkt ihn sich.</li><li><b>Erneut versuchen</b>: wenn du das andere Programm gerade beendet hast.</li><li><b>Beenden</b>: die App startet nicht.</li></ul>
+<p>Später änderst du den Port unter <b>Einstellungen › Desktop-App › Erweitert › Port des lokalen Servers</b> mit „Speichern &amp; neu starten“. Die App wechselt nie still auf einen anderen Port.</p>
+<div class="note warn"><span class="note-t">NACH EINEM PORTWECHSEL</span><p>Raumcode, Sprache und Anzeige-Einstellungen merkt sich die App pro Port. Nach einem Wechsel gibst du <b>Raumcode und Sprache einmal neu ein</b>, eure Daten im Raum bleiben erhalten. Auch die <b>OBS-Adresse ändert sich</b> (z. B. <code>127.0.0.1:7789</code> statt <code>:7788</code>): neu im STREAM-Tab kopieren und in OBS eintragen.</p></div>
+<h3>Port 7777 belegt: ohne mGBA-Bridge</h3>
+<p>Die App läuft normal weiter, nur ohne Bridge. Es erscheint ein Hinweis, und unter Einstellungen › Desktop-App steht bei der mGBA-Bridge <b>PORT BELEGT</b>. Meist läuft noch die alte <code>bridge.js</code> / <code>start.bat</code> aus der Browser-Zeit: dieses Fenster schließen und die App neu starten, die Bridge ist jetzt eingebaut. Port 7777 lässt sich nicht umstellen, weil das mGBA-Skript fest an 7777 sendet.</p>
+<h3>Wer belegt den Port?</h3>
+<p>Eingabeaufforderung öffnen und <code>netstat -ano | findstr :7788</code> (bzw. <code>:7777</code>) eingeben. Die Zahl ganz rechts ist die Prozess-ID, im Task-Manager unter „Details“ findest du das passende Programm. Hilft nichts: PC neu starten.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>The app uses two ports, both only on your own PC (127.0.0.1): <b>7788</b> for the app itself and the OBS overlay, <b>7777</b> for the mGBA bridge. A second tracker window is never the cause: if you start the app again, it just brings the already open window to the front.</p>
+<h3>Port 7788 in use: dialog on start</h3>
+<p>If another program uses port 7788, the app asks on start in the <b>“Port in use”</b> dialog:</p>
+<ul><li><b>Use port …</b>: the app takes a free port and remembers it.</li><li><b>Try again</b>: if you have just closed the other program.</li><li><b>Quit</b>: the app does not start.</li></ul>
+<p>Later you can change the port under <b>Settings › Desktop app › Advanced › Port of the local server</b> with “Save &amp; restart”. The app never silently switches to another port.</p>
+<div class="note warn"><span class="note-t">AFTER A PORT CHANGE</span><p>The app remembers room code, language and display settings per port. After a change you <b>enter room code and language once more</b>, your room data stays safe. The <b>OBS address changes too</b> (e.g. <code>127.0.0.1:7789</code> instead of <code>:7788</code>): copy it again in the STREAM tab and put it into OBS.</p></div>
+<h3>Port 7777 in use: no mGBA bridge</h3>
+<p>The app keeps running normally, just without the bridge. A notice appears, and under Settings › Desktop app the mGBA bridge says <b>PORT IN USE</b>. Usually the old <code>bridge.js</code> / <code>start.bat</code> from the browser days is still running: close that window and restart the app, the bridge is built in now. Port 7777 cannot be changed because the mGBA script always sends to 7777.</p>
+<h3>Who uses the port?</h3>
+<p>Open Command Prompt and enter <code>netstat -ano | findstr :7788</code> (or <code>:7777</code>). The number on the far right is the process ID, Task Manager › “Details” shows the matching program. Nothing helps: restart your PC.</p>
+</div>
+</section>
+
+<section id="firewall" data-keywords="Firewall Defender blockiert blocked Zugriff zulassen allow access private Netzwerke networks">
+<h2><span data-lang="de">Windows-Firewall-Abfrage</span><span data-lang="en" lang="en">Windows Firewall prompt</span></h2>
+<div data-lang="de">
+<p>Der lokale Server der App ist nur auf deinem eigenen PC erreichbar (127.0.0.1), deshalb fragt Windows normalerweise nicht nach. Erscheint trotzdem „Die Windows Defender Firewall hat einige Features dieser App blockiert“:</p>
+<ul><li>Haken bei <b>Private Netzwerke</b> genügt, dann <b>Zugriff zulassen</b>.</li><li>„Öffentliche Netzwerke“ brauchst du nicht.</li><li>Hast du versehentlich abgebrochen: Overlay und Auto-Tracking auf demselben PC funktionieren trotzdem.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<p>The app’s local server can only be reached from your own PC (127.0.0.1), so Windows usually doesn’t ask. If “Windows Defender Firewall has blocked some features of this app” appears anyway:</p>
+<ul><li>Ticking <b>Private networks</b> is enough, then <b>Allow access</b>.</li><li>You don’t need “Public networks”.</li><li>Cancelled by accident? The overlay and auto-tracking on the same PC still work.</li></ul>
+</div>
+</section>
+
+<section id="partner-sync" data-keywords="Sync synchron Partner Änderungen changes Internet LED Speichern fehlgeschlagen save failed Raumcode">
+<h2><span data-lang="de">Partner sieht meine Änderungen nicht</span><span data-lang="en" lang="en">Partner doesn’t see my changes</span></h2>
+<div data-lang="de">
+<ol class="steps-list"><li><b>Gleicher Raum?</b> Vergleicht den Code oben neben „Raum:“. Ein Tippfehler öffnet einen eigenen, leeren Raum.</li><li><b>Internet?</b> Ohne Verbindung kann nichts synchronisiert werden. Steht oben „Speichern fehlgeschlagen“, wird es automatisch erneut versucht.</li><li><b>LED prüfen:</b> Grau heißt, der Live-Kanal steht nicht. Änderungen kommen dann trotzdem an, aber erst nach einigen Sekunden.</li><li><b>Tippt gerade jemand?</b> Solange ein Eingabefeld aktiv ist, wird der Bildschirm nicht neu gezeichnet – klick einmal daneben.</li><li>App neu starten. Haben beide gleichzeitig dasselbe geändert, führt der Tracker die Stände zusammen und zeigt einen Hinweis.</li></ol>
+</div>
+<div data-lang="en" lang="en">
+<ol class="steps-list"><li><b>Same room?</b> Compare the code at the top next to “Room:”. A typo opens a separate, empty room.</li><li><b>Internet?</b> Without a connection nothing can sync. If “Save failed” is shown at the top, it retries automatically.</li><li><b>Check the LED:</b> grey means the live channel is down. Changes still arrive, just after a few seconds.</li><li><b>Is someone typing?</b> While an input field is active the screen isn’t redrawn – click next to it once.</li><li>Restart the app. If you both changed the same thing at once, the tracker merges the states and shows a notice.</li></ol>
+</div>
+</section>
+
+<section id="update" data-keywords="Update fehlgeschlagen failed Aktualisierung Virenscanner antivirus neu installieren reinstall">
+<h2><span data-lang="de">Update schlägt fehl</span><span data-lang="en" lang="en">Update fails</span></h2>
+<div data-lang="de">
+<ul><li><b>„Update-Prüfung fehlgeschlagen“</b> unter Einstellungen › Desktop-App: Meist fehlt gerade die Internetverbindung, oder ein Virenscanner bzw. eine Firewall blockiert die Verbindung zu GitHub. Die App versucht es beim nächsten Start und alle 6 Stunden von selbst wieder. Klappt es dauerhaft nicht, lade die neue Version von der <a href="../download.html">Download-Seite</a> und installiere sie über die alte.</li><li>Vorher die App beenden: Fenster mit dem X schließen. Läuft sie im Infobereich weiter, dort Rechtsklick aufs Symbol › <b>Beenden</b>. Sonst kann der Installer die Dateien nicht ersetzen.</li><li>Kommt beim Installieren von Hand die SmartScreen-Warnung wieder? Das ist bei jeder neuen Version normal, weil Windows jede neue Datei erst kennenlernen muss: <b>Weitere Informationen</b> › <b>Trotzdem ausführen</b>.</li><li>Blockiert ein Virenscanner die Datei, hilft es oft, den Download dort freizugeben. Lade den Installer nur von dieser Website.</li><li>Deine Räume liegen online und gehen beim Neuinstallieren nicht verloren.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<ul><li><b>“Update check failed”</b> under Settings › Desktop app: usually the internet connection is down at that moment, or an antivirus or firewall blocks the connection to GitHub. The app tries again by itself on the next start and every 6 hours. If it keeps failing, download the new version from the <a href="../download.html">download page</a> and install it over the old one.</li><li>Quit the app first: close the window with the X. If it keeps running in the notification area, right-click the icon there › <b>Quit</b>. Otherwise the installer cannot replace the files.</li><li>The SmartScreen warning is back when installing by hand? That is normal for every new version, because Windows has to get to know each new file: <b>More info</b> › <b>Run anyway</b>.</li><li>If an antivirus blocks the file, allowing the download there often helps. Only download the installer from this website.</li><li>Your rooms live online and are not lost when reinstalling.</li></ul>
+</div>
+</section>
+
+<section id="mgba" data-keywords="mGBA Lua Skript script erkennt nicht detects nothing Relais relay Bridge Status LÄUFT RUNNING NICHT DABEI">
+<h2><span data-lang="de">mGBA erkennt nichts</span><span data-lang="en" lang="en">mGBA detects nothing</span></h2>
+<div data-lang="de">
+<ul><li>Ist in der App auf der Seite <b>LIVE</b> (Gruppe VERBINDEN) der Schalter <b>Auto-Tracking</b> an? Ohne ihn fragt die App die Bridge nicht ab.</li><li>Ist das Skript geladen und das Scripting-Fenster noch offen? (<b>Tools › Scripting…</b>)</li><li>Läuft die App? Den Status der Bridge zeigt <b>Einstellungen › Desktop-App</b>: <b>LÄUFT</b>, <b>PORT BELEGT</b> oder <b>NICHT DABEI</b> (diese App-Version bringt die Bridge nicht mit).</li><li>Das Skript findest du dort über „mGBA-Skript im Explorer zeigen“ oder per Rechtsklick auf das Symbol im Infobereich (Ordner <code>%APPDATA%\Jonix Soullink Tracker\mgba\</code>).</li><li>Nur die englische FeuerRot/BlattGrün (US/EU) wird erkannt, die deutsche Fassung noch nicht. Der Spielstand braucht mindestens ein Pokémon.</li><li>Port 7777 belegt? Siehe <a href="#port-belegt">oben</a>.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<ul><li>Is the <b>Auto-tracking</b> switch on on the app’s <b>LIVE</b> page (CONNECT group)? Without it the app does not ask the bridge.</li><li>Is the script loaded and the scripting window still open? (<b>Tools › Scripting…</b>)</li><li>Is the app running? The bridge status is shown under <b>Settings › Desktop app</b>: <b>RUNNING</b>, <b>PORT IN USE</b> or <b>NOT INCLUDED</b> (this app version does not include the bridge).</li><li>You find the script there via “Show mGBA script in Explorer” or by right-clicking the notification area icon (folder <code>%APPDATA%\Jonix Soullink Tracker\mgba\</code>).</li><li>Only the English FireRed/LeafGreen (US/EU) is detected, the German version not yet. The save needs at least one Pokémon.</li><li>Port 7777 in use? See <a href="#port-belegt">above</a>.</li></ul>
+</div>
+</section>
+
+<section id="overlay-leer" data-keywords="OBS Overlay leer empty schwarz black Browser-Quelle source">
+<h2><span data-lang="de">OBS-Overlay bleibt leer</span><span data-lang="en" lang="en">OBS overlay stays empty</span></h2>
+<div data-lang="de">
+<ul><li>Die App muss laufen – das Overlay kommt von <code>127.0.0.1:7788</code> auf demselben PC. Standardmäßig beendet das X die App; damit sie weiterläuft, <a href="settings.html#desktop-app">„Beim Schließen in den Tray minimieren“</a> einschalten.</li><li>Port gewechselt? Dann hat sich auch die Overlay-Adresse geändert (siehe <a href="#port-belegt">Port belegt</a>).</li><li>URL frisch aus dem Streaming-Tab kopieren; alte Adressen von jonix-soullinktracker.com funktionieren nicht mehr.</li><li>In OBS: Rechtsklick auf die Quelle › <b>Aktualisieren</b>.</li><li>Breite/Höhe der Quelle auf 1920×1080 prüfen.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<ul><li>The app has to run – the overlay comes from <code>127.0.0.1:7788</code> on the same PC. By default the X quits the app; to keep it running, turn on <a href="settings.html#desktop-app">“Minimize to tray on close”</a>.</li><li>Changed the port? Then the overlay address has changed too (see <a href="#port-belegt">Port in use</a>).</li><li>Copy the URL fresh from the Streaming tab; old addresses from jonix-soullinktracker.com no longer work.</li><li>In OBS: right-click the source › <b>Refresh</b>.</li><li>Check that the source is 1920×1080.</li></ul>
+</div>
+</section>
+
+<section id="log-datei" data-keywords="Log Logdatei log file main.log AppData Protokoll">
+<h2><span data-lang="de">Log-Datei finden</span><span data-lang="en" lang="en">Find the log file</span></h2>
+<div data-lang="de">
+<p>Bei hartnäckigen Problemen hilft die Log-Datei. Am einfachsten: <b>Einstellungen › Desktop-App › Erweitert › Logs im Explorer zeigen</b>. Oder von Hand:</p>
+<ol class="steps-list"><li><kbd>Win</kbd>+<kbd>R</kbd> drücken.</li><li><code>%APPDATA%\Jonix Soullink Tracker\logs</code> eingeben und mit <kbd>Enter</kbd> bestätigen.</li><li>Die Datei <code>main.log</code> (ältere Einträge in <code>main.log.1</code>) kannst du beim Bug-Melden anhängen oder den relevanten Teil hineinkopieren.</li></ol>
+</div>
+<div data-lang="en" lang="en">
+<p>For stubborn problems the log file helps. The easiest way: <b>Settings › Desktop app › Advanced › Show logs in Explorer</b>. Or by hand:</p>
+<ol class="steps-list"><li>Press <kbd>Win</kbd>+<kbd>R</kbd>.</li><li>Enter <code>%APPDATA%\Jonix Soullink Tracker\logs</code> and confirm with <kbd>Enter</kbd>.</li><li>You can attach <code>main.log</code> (older entries in <code>main.log.1</code>) to a bug report or paste the relevant part.</li></ol>
+</div>
+</section>
+
+<section id="bug-melden" data-keywords="Bug melden report Fehler melden Screenshot">
+<h2><span data-lang="de">Bug melden</span><span data-lang="en" lang="en">Report a bug</span></h2>
+<div data-lang="de">
+<p>In der App unter <b>SYSTEM › Bug melden</b>: kurz beschreiben, was passiert ist und was du erwartet hättest. Ein Screenshot hilft enorm.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>In the app under <b>SYSTEM › Report Bug</b>: briefly describe what happened and what you expected. A screenshot helps a lot.</p>
+</div>
+</section>
+
+    <div class="helpful" data-helpful="hTrouble">
+      <span class="q" data-i18n="help.helpful">Was this helpful?</span>
+      <button type="button" class="btn btn-sm" data-vote="yes" aria-pressed="false" data-i18n="help.yes">Yes</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-vote="no" aria-pressed="false" data-i18n="help.no">No</button>
+      <span class="thanks" hidden aria-live="polite"></span>
+    </div>
+
+    <nav class="related" data-i18n-attr="aria-label:help.relatedAria" aria-label="Related articles">
+      <h2 class="h-related" data-i18n="help.related">Related articles</h2>
+      <ul>
+        <li><a href="../download.html"><span data-lang="de">Download & Installation</span><span data-lang="en" lang="en">Download & installation</span></a></li>
+        <li><a href="faq.html"><span data-lang="de">Häufige Fragen</span><span data-lang="en" lang="en">Frequently asked questions</span></a></li>
+        <li><a href="auto-tracking-mgba.html"><span data-lang="de">Auto-Tracking mit mGBA</span><span data-lang="en" lang="en">Auto-tracking with mGBA</span></a></li>
+        <li><a href="obs-overlay.html"><span data-lang="de">OBS-Overlay & Alerts</span><span data-lang="en" lang="en">OBS overlay & alerts</span></a></li>
+      </ul>
+    </nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+          <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+          <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+        </a>
+        <p data-i18n="foot.tagline">Free Soullink and Nuzlocke tracker for Windows. Made by a fan, for duos, streamers and everyone who does not let their Pokémon go that easily.</p>
+        <div class="foot-cta">
+          <a class="btn btn-primary btn-sm bmc" href="https://buymeacoffee.com/jonixsoullinktracker" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h4v1h-4zM10 2h4v1h-4zM1 3h6v1h-6zM9 3h6v1h-6zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h16v1h-16zM1 7h14v1h-14zM2 8h12v1h-12zM3 9h10v1h-10zM4 10h8v1h-8zM5 11h6v1h-6zM6 12h4v1h-4zM7 13h2v1h-2z"/></svg><span data-i18n="foot.coffee">Buy me a coffee</span></a>
+          <a class="btn btn-ghost btn-sm foot-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="foot.discord">Join the Discord</span></a>
+        </div>
+      </div>
+      <div>
+        <h2 data-i18n="foot.app">App</h2>
+        <ul>
+          <li><a href="../download.html" data-i18n="foot.download">Download</a></li>
+          <li><a href="../download.html#installieren" data-i18n="foot.install">Installation</a></li>
+          <li><a href="../index.html#anforderungen" data-i18n="foot.req">System requirements</a></li>
+          <li><a href="../changelog.html" data-i18n="foot.changelog">Changelog</a></li>
+          <li><a href="https://github.com/Jonix5/jonix-soullink-tracker" target="_blank" rel="noopener" data-i18n="foot.source">Source code (GitHub)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.help">Help</h2>
+        <ul>
+          <li><a href="../help/index.html" data-i18n="foot.helpCenter">Help center</a></li>
+          <li><a href="../help/faq.html" data-i18n="foot.faq">FAQ</a></li>
+          <li><a href="../help/troubleshooting.html" data-i18n="foot.trouble">Troubleshooting</a></li>
+          <li><a href="../videos.html" data-i18n="foot.videos">Videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.legal">Legal</h2>
+        <ul>
+          <li><a href="../legal.html#impressum" data-i18n="foot.imprint">Imprint</a></li>
+          <li><a href="../legal.html#datenschutz" data-i18n="foot.privacySite">Privacy (website)</a></li>
+          <li><a href="../help/privacy.html" data-i18n="foot.privacyApp">Privacy (app)</a></li>
+          <li><a href="../legal.html#fan-projekt" data-i18n="foot.fan">Fan project notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-legal"><span data-i18n="foot.disclaimer">Unofficial, non-commercial fan project. Pokémon and all related names are trademarks of Nintendo, Game Freak and The Pokémon Company. No affiliation with or endorsement by these rights holders.</span> © <span id="year">2026</span> Jonix</p>
+  </div>
+</footer>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/help.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f633adc09846418798ad3b5c93a68918"}'></script>
+</body>
+</html>

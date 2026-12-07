@@ -1,0 +1,50 @@
+# Cloudflare Pages Redirects (https://developers.cloudflare.com/pages/configuration/redirects/)
+# Die alte Browser-Version lag unter /soullink-tracker.html. Alte Lesezeichen und OBS-Overlay-Adressen
+# landen auf der Startseite. Die Query (?room=…, ?overlay=1) soll dabei erhalten bleiben – nach dem Deploy
+# prüfen. index.html zeigt dann einen Umzugs-Hinweis bzw. bei ?overlay=1 nur
+# ein kleines Banner auf transparentem Grund.
+/soullink-tracker.html  /  301
+# Cloudflare Pages liefert .html-Seiten auch ohne Endung aus – alte Lesezeichen ohne .html ebenfalls abfangen
+/soullink-tracker  /  301
+# Hilfswerkzeuge (Tests, Index-Generator) nicht ausliefern
+/tools/*  /404  302
+# Englisch-first (2026-10-12): Die Hilfe lag vorher unter /hilfe/ mit deutschen Dateinamen, Rechtliches unter /rechtliches.
+# Alte Links (Desktop-App, YouTube-Beschreibungen, Discord, Suchmaschinen) landen dauerhaft (301) auf der neuen Adresse.
+# Anker wie #port-belegt nimmt der Browser beim Weiterleiten selbst mit – die Abschnitts-IDs sind unverändert.
+# Reihenfolge zählt (erste passende Regel gewinnt): erst die einzelnen Artikel, dann der Rest des Ordners.
+/hilfe                              /help/                      301
+/hilfe/                             /help/                      301
+/hilfe/index                        /help/                      301
+/hilfe/index.html                   /help/                      301
+/hilfe/erste-schritte               /help/getting-started       301
+/hilfe/erste-schritte.html          /help/getting-started       301
+/hilfe/einstellungen                /help/settings              301
+/hilfe/einstellungen.html           /help/settings              301
+/hilfe/fehlerbehebung               /help/troubleshooting       301
+/hilfe/fehlerbehebung.html          /help/troubleshooting       301
+/hilfe/datenschutz                  /help/privacy               301
+/hilfe/datenschutz.html             /help/privacy               301
+/hilfe/encounter-je-route           /help/encounters-per-route  301
+/hilfe/encounter-je-route.html      /help/encounters-per-route  301
+/hilfe/links-friedhof               /help/links-graveyard       301
+/hilfe/links-friedhof.html          /help/links-graveyard       301
+/hilfe/orden-kampflisten            /help/badges-battle-lists   301
+/hilfe/orden-kampflisten.html       /help/badges-battle-lists   301
+/hilfe/tastenkuerzel                /help/shortcuts             301
+/hilfe/tastenkuerzel.html           /help/shortcuts             301
+/hilfe/faq                          /help/faq                   301
+/hilfe/faq.html                     /help/faq                   301
+/hilfe/obs-overlay                  /help/obs-overlay           301
+/hilfe/obs-overlay.html             /help/obs-overlay           301
+/hilfe/auto-tracking-mgba           /help/auto-tracking-mgba    301
+/hilfe/auto-tracking-mgba.html      /help/auto-tracking-mgba    301
+/hilfe/ds-auto-tracking             /help/ds-auto-tracking      301
+/hilfe/ds-auto-tracking.html        /help/ds-auto-tracking      301
+/hilfe/team-caps-briefing           /help/team-caps-briefing    301
+/hilfe/team-caps-briefing.html      /help/team-caps-briefing    301
+/hilfe/*                            /help/:splat                301
+/rechtliches                        /legal                      301
+/rechtliches.html                   /legal                      301
+# Englische Kurzadressen für Impressum und Datenschutz der Website
+/imprint                            /legal#impressum            301
+/privacy                            /legal#datenschutz          301

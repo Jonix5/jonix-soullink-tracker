@@ -1,0 +1,114 @@
+{
+  "name": "jonix-soullink-tracker",
+  "productName": "Jonix Soullink Tracker",
+  "version": "2.0.0-beta.4",
+  "description": "Soullink- & Nuzlocke-Tracker für Pokémon als Windows-Programm – mit lokalem OBS-Overlay, mGBA-Bridge, Tray und globalen Tastenkürzeln.",
+  "author": "Jonix",
+  "homepage": "https://jonix-soullinktracker.com/",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "prestart": "node scripts/prestart.js",
+    "start": "node scripts/launch.js",
+    "start:raw": "electron .",
+    "doctor": "node scripts/doctor.js",
+    "test": "node --test \"test/*.test.js\"",
+    "stage": "node scripts/stage.js",
+    "smoke": "node scripts/smoke.js",
+    "smoke:staged": "node scripts/stage.js && node scripts/smoke.js --staged",
+    "icon": "electron scripts/make-icon.js",
+    "dist": "node scripts/stage.js && electron-builder --win nsis --x64",
+    "dist:dir": "node scripts/stage.js && electron-builder --win dir --x64",
+    "smoke:packaged": "node scripts/smoke.js --packaged"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.9"
+  },
+  "devDependencies": {
+    "electron": "^44.4.5",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.jonix.soullinktracker",
+    "productName": "Jonix Soullink Tracker",
+    "copyright": "Jonix – inoffizielles Fan-Projekt",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**/*",
+      "app-web/**/*",
+      "build/icon.png",
+      "build/icon.ico",
+      "package.json",
+      "!scripts/**",
+      "!test/**",
+      "!dist/**"
+    ],
+    "asar": true,
+    "electronLanguages": [
+      "de",
+      "en-US",
+      "en-GB"
+    ],
+    "forceCodeSigning": false,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "JonixSoullinkTracker",
+      "legalTrademarks": "Inoffizielles Fan-Projekt, keine Verbindung zu Nintendo/Game Freak/The Pokémon Company"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Jonix Soullink Tracker",
+      "installerLanguages": [
+        "de_DE",
+        "en_US"
+      ],
+      "language": "1031",
+      "multiLanguageInstaller": true,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "uninstallDisplayName": "Jonix Soullink Tracker",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true,
+      "artifactName": "Jonix-Soullink-Tracker-Setup-${version}.${ext}"
+    },
+    "appx": {
+      "identityName": "Jonix.SoullinkTracker",
+      "publisher": "CN=PUBLISHER-ID-AUS-PARTNER-CENTER",
+      "publisherDisplayName": "Jonix",
+      "displayName": "Jonix Soullink Tracker",
+      "applicationId": "JonixSoullinkTracker",
+      "languages": [
+        "de-DE",
+        "en-US"
+      ],
+      "backgroundColor": "#1d1a30"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Jonix5",
+        "repo": "soullink-tracker-releases",
+        "releaseType": "release"
+      }
+    ]
+  }
+}

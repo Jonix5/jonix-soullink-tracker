@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- Vorlage für img/og-image.png (1200×630, Vorschaubild beim Teilen in Chats und sozialen Netzen). Look "Kanto Nacht".
+     Neu erzeugen (Windows, Edge):
+     "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --disable-gpu --hide-scrollbars
+       --window-size=1200,630 --screenshot="<Repo>\website\img\og-image.png" "file:///<Repo>/website/tools/og-image.html"
+     Rechts steht ein echter Screenshot (img/shots/app-links-en-night-1600.webp). Englisch, weil Discord/Reddit/X
+     das Bild für alle zeigen und die Website englisch-first ist. make-screenshots.mjs rendert diese Vorlage
+     nach den Bildern automatisch neu (Chromium, 1200×630) – ein Lauf mit "--only og" genügt, wenn sich nur der Text ändert.
+     Nach jedem neuen Bild die Version in og:image/twitter:image/JSON-LD aller Seiten hochzählen (img/og-image.png?v=2 → ?v=3),
+     sonst zeigen Discord/Reddit/X noch lange das alte Bild aus ihrem Cache. check-site.mjs prüft, dass alle Seiten dieselbe URL nutzen. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OG image</title>
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  html,body{ width:1200px; height:630px; overflow:hidden; }
+  body{ display:block; }
+  .og{ display:grid; grid-template-columns:520px 580px; gap:40px; align-items:center; height:622px; padding:0 30px 0 50px; }
+  .og h1{ font-size:36px; line-height:1.5; margin:22px 0 20px; }
+  .og h1 .hl{ color:var(--brand); }
+  .og p{ font-size:26px; color:var(--text-2); margin:0 0 8px; }
+  .og .brandline{ display:flex; align-items:center; gap:14px; }
+  .og .brandline .brand-text b{ font-size:18px; } .og .brandline .brand-text span{ font-size:10px; }
+  .og .tags{ display:flex; gap:10px; margin-top:24px; flex-wrap:wrap; }
+  .og .tags .pill{ font-size:11px; padding:8px 10px 7px; }
+  /* Echter Screenshot (Links-Ansicht mit offenem Editor), Ausschnitt ab Spalte "Route" im Maßstab 0,7 */
+  .og{ grid-template-columns:500px 1fr; padding-right:0; }
+  .og-shot .app-window{ width:700px; margin-right:-40px; }
+  .og-crop{ position:relative; height:452px; overflow:hidden; }
+  .og-crop img{ position:absolute; left:-5px; top:-42px; width:1120px; height:auto; max-width:none; }
+  .bar-bottom{ position:absolute; left:0; right:0; bottom:0; height:8px; background:var(--brand); }
+</style>
+</head>
+<body>
+<div class="og">
+  <div>
+    <div class="brandline brand"><svg class="px-ic brand-ball" width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg><span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span></div>
+    <h1>The Soullink tracker <span class="hl">that plays along.</span></h1>
+    <p>Live sync for two, auto-tracking for GBA and DS, verified level caps and an OBS overlay.</p>
+    <div class="tags"><span class="pill pill-new">WINDOWS 10/11</span><span class="pill">FREE</span><span class="pill">EN / DE</span></div>
+  </div>
+  <figure class="device og-shot" aria-hidden="true">
+    <div class="app-window">
+      <div class="app-titlebar"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M4 1h4v1h-4zM2 2h8v1h-8zM1 3h10v1h-10zM1 4h4v1h-4zM7 4h4v1h-4zM1 5h1v1h-1zM5 5h2v1h-2zM10 5h1v1h-1zM1 6h1v1h-1zM10 6h1v1h-1zM2 7h1v1h-1zM9 7h1v1h-1zM3 8h6v1h-6z"/></svg><span>JONIX SOULLINK TRACKER</span><span class="grow"></span><span class="wc"><i></i><i></i></span></div>
+      <div class="og-crop"><img src="../img/shots/app-links-en-night-1600.webp" alt="" width="1600" height="1000"></div>
+    </div>
+  </figure>
+</div>
+<div class="bar-bottom"></div>
+</body>
+</html>

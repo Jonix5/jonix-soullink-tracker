@@ -1,0 +1,7 @@
+{
+  "name": "soullink-tracker-tools",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node check.mjs ../soullink-tracker.html" },
+  "devDependencies": { "jsdom": "^30.0.1" }
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.hTeam.title">Team Builder, level caps & battle briefing – Jonix Soullink Tracker</title>
+<meta name="description" content="Build your team, weakness analysis, level caps and cap guard, rules engine and battle briefings against gym leaders in the Jonix Soullink Tracker." data-i18n-attr="content:meta.hTeam.desc">
+<link rel="canonical" href="https://jonix-soullinktracker.com/help/team-caps-briefing">
+<meta name="theme-color" content="#0f0e1a">
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jonix Soullink Tracker">
+<meta property="og:title" content="Team Builder, level caps & battle briefing – Jonix Soullink Tracker">
+<meta property="og:description" content="Build your team, weakness analysis, level caps and cap guard, rules engine and battle briefings against gym leaders in the Jonix Soullink Tracker.">
+<meta property="og:url" content="https://jonix-soullinktracker.com/help/team-caps-briefing">
+<meta property="og:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jonix Soullink Tracker – desktop app for Windows">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Team Builder, level caps & battle briefing – Jonix Soullink Tracker">
+<meta name="twitter:description" content="Build your team, weakness analysis, level caps and cap guard, rules engine and battle briefings against gym leaders in the Jonix Soullink Tracker.">
+<meta name="twitter:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<link rel="preload" href="../assets/fonts/pixelify-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/boot.js"></script>
+
+</head>
+<body data-category="play">
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+      <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+      <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+    </a>
+    <nav class="nav" id="siteNav" data-i18n-attr="aria-label:nav.aria" aria-label="Main menu">
+      <a href="../index.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM6 2h4v1h-4zM5 3h6v1h-6zM4 4h3v1h-3zM9 4h3v1h-3zM3 5h3v1h-3zM10 5h3v1h-3zM2 6h3v1h-3zM11 6h3v1h-3zM1 7h4v1h-4zM11 7h4v1h-4zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h2v1h-2zM6 9h4v1h-4zM11 9h2v1h-2zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM3 12h2v1h-2zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM3 13h11v1h-11z"/></svg><span data-i18n="nav.home">Home</span></a>
+      <a href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+      <a href="../help/index.html" aria-current="page"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h11v1h-11zM2 2h2v1h-2zM12 2h1v1h-1zM2 3h2v1h-2zM5 3h6v1h-6zM12 3h1v1h-1zM2 4h2v1h-2zM12 4h1v1h-1zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h1v1h-1zM2 6h2v1h-2zM12 6h1v1h-1zM2 7h2v1h-2zM5 7h4v1h-4zM12 7h1v1h-1zM2 8h2v1h-2zM12 8h1v1h-1zM2 9h2v1h-2zM12 9h1v1h-1zM2 10h11v1h-11zM2 11h2v1h-2zM13 11h1v1h-1zM3 12h11v1h-11z"/></svg><span data-i18n="nav.help">Help</span></a>
+      <a href="../videos.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 1h2v1h-2zM3 2h4v1h-4zM3 3h6v1h-6zM3 4h8v1h-8zM3 5h10v1h-10zM3 6h11v1h-11zM3 7h11v1h-11zM3 8h10v1h-10zM3 9h8v1h-8zM3 10h6v1h-6zM3 11h4v1h-4zM3 12h2v1h-2z"/></svg><span data-i18n="nav.videos">Videos</span></a>
+    <a class="nav-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="nav.discord">Discord</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="seg" role="group" aria-label="Sprache / Language"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h2v1h-2zM7 2h2v1h-2zM11 2h2v1h-2zM2 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM1 5h14v1h-14zM1 6h1v1h-1zM5 6h1v1h-1zM10 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM1 8h14v1h-14zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM5 12h6v1h-6z"/></svg><button type="button" data-set-lang="de" aria-pressed="false" lang="de">DE</button><button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button></div>
+      <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-pressed="false" aria-label="Light theme (Kanto Day)" title="Light theme (Kanto Day)"><svg class="px-ic ico-sun" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM2 2h1v1h-1zM7 2h2v1h-2zM13 2h1v1h-1zM3 3h1v1h-1zM12 3h1v1h-1zM6 4h4v1h-4zM5 5h6v1h-6zM4 6h8v1h-8zM1 7h2v1h-2zM4 7h8v1h-8zM13 7h2v1h-2zM1 8h2v1h-2zM4 8h8v1h-8zM13 8h2v1h-2zM4 9h8v1h-8zM5 10h6v1h-6zM6 11h4v1h-4zM3 12h1v1h-1zM12 12h1v1h-1zM2 13h1v1h-1zM7 13h2v1h-2zM13 13h1v1h-1zM7 14h2v1h-2z"/></svg><svg class="px-ic ico-moon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M6 1h4v1h-4zM4 2h3v1h-3zM3 3h3v1h-3zM2 4h3v1h-3zM2 5h3v1h-3zM1 6h3v1h-3zM1 7h3v1h-3zM1 8h3v1h-3zM1 9h3v1h-3zM13 9h1v1h-1zM2 10h3v1h-3zM12 10h2v1h-2zM2 11h5v1h-5zM10 11h3v1h-3zM3 12h9v1h-9zM5 13h6v1h-6z"/></svg></button>
+      <button type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 3h12v1h-12zM2 4h12v1h-12zM2 7h12v1h-12zM2 8h12v1h-12zM2 11h12v1h-12zM2 12h12v1h-12z"/></svg></button>
+      <a class="btn btn-primary btn-sm header-dl" href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" data-i18n-attr="aria-label:common.crumbs" aria-label="Breadcrumbs">
+      <a href="../index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">›</span>
+      <a href="../help/index.html"><span data-lang="de">Hilfezentrum</span><span data-lang="en" lang="en">Help center</span></a><span aria-hidden="true">›</span>
+      <span aria-current="page"><span data-lang="de">Team-Builder, Level-Caps & Kampf-Briefing</span><span data-lang="en" lang="en">Team Builder, level caps & battle briefing</span></span>
+    </nav>
+    <h1><span data-lang="de">Team-Builder, Level-Caps & Kampf-Briefing</span><span data-lang="en" lang="en">Team Builder, level caps & battle briefing</span></h1>
+    <p class="lead"><span data-lang="de">Sechs Plätze, zwei Spieler, ein Cap: So plant ihr euer Team für den nächsten Arenakampf.</span><span data-lang="en" lang="en">Six slots, two players, one cap: how to plan your team for the next gym battle.</span></p>
+    
+  </div>
+</div>
+<div class="wrap layout">
+  <aside class="toc" data-i18n-attr="aria-label:help.tocAria" aria-label="Contents of this page">
+    <details open>
+      <summary class="toc-title" data-i18n="help.toc">CONTENTS</summary>
+      <ol id="tocList">
+        <li><a href="#team-builder"><span data-lang="de">Team-Builder</span><span data-lang="en" lang="en">Team Builder</span></a></li>
+        <li><a href="#level-caps"><span data-lang="de">Level-Caps & Cap-Wächter</span><span data-lang="en" lang="en">Level caps & cap guard</span></a></li>
+        <li><a href="#regeln"><span data-lang="de">Regel-Engine</span><span data-lang="en" lang="en">Rules engine</span></a></li>
+        <li><a href="#kampf-briefing"><span data-lang="de">Kampf-Briefing</span><span data-lang="en" lang="en">Battle briefing</span></a></li>
+        <li><a href="#werkzeuge"><span data-lang="de">Pokédex, Typentabelle & Fangrechner</span><span data-lang="en" lang="en">Pokédex, type chart & catch calculator</span></a></li>
+      </ol>
+    </details>
+  </aside>
+  <article class="frame prose" data-article="hTeam">
+<section id="team-builder" data-keywords="Team Team-Builder Schwächen weakness Analyse analysis Rating Auto-Team">
+<h2><span data-lang="de">Team-Builder</span><span data-lang="en" lang="en">Team Builder</span></h2>
+<div data-lang="de">
+<p>Im Tab <b>Team-Builder</b> stehen unter „Verfügbare Links“ alle Links, bei denen beide Pokémon gefangen und am Leben sind.</p>
+<figure class="help-shot"><a class="shot" href="../img/shots/app-team-de-night-1600.webp" data-lightbox="help" data-caption="Team-Builder: beide Teams, verfügbare Links und Schwächen-Analyse."><img data-shot src="../img/shots/app-team-de-night-800.webp" srcset="../img/shots/app-team-de-night-800.webp 800w, ../img/shots/app-team-de-night-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="500" loading="lazy" decoding="async" alt="Team-Builder mit je sechs Pokémon für Jonix und Maze, darunter die verfügbaren Links mit Einfügen-Knopf und die Team-Schwächen-Analyse"></a><figcaption>Team-Builder: beide Teams, verfügbare Links und Schwächen-Analyse.</figcaption></figure>
+<ul><li>Ziehe einen Link auf ein freies Feld oder klicke <b>+ Einfügen</b>. Weil ihr verlinkt seid, füllt sich das gleiche Feld bei beiden Spielern.</li><li>Am Touchscreen: Karte antippen, dann das freie Feld antippen.</li><li><b>Bestes Team automatisch wählen</b> ersetzt das Raster durch die sechs stärksten verfügbaren Links (mit Nachfrage).</li><li>Die <b>Team-Schwächen-Analyse</b> zeigt geteilte Schwächen, zu viele gleiche Typen und ein Team-Rating aus Basiswerten und Balance.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<p>In the <b>Team Builder</b> tab, “Available links” lists every link where both Pokémon are caught and alive.</p>
+<figure class="help-shot"><a class="shot" href="../img/shots/app-team-en-night-1600.webp" data-lightbox="help" data-caption="Team builder: both teams, available links and weakness analysis."><img data-shot src="../img/shots/app-team-en-night-800.webp" srcset="../img/shots/app-team-en-night-800.webp 800w, ../img/shots/app-team-en-night-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="500" loading="lazy" decoding="async" alt="Team builder with six Pokémon each for Jonix and Maze, below the available links with an insert button and the team weakness analysis"></a><figcaption>Team builder: both teams, available links and weakness analysis.</figcaption></figure>
+<ul><li>Drag a link onto a free slot or click <b>+ Add</b>. Because you are linked, the same slot fills for both players.</li><li>On a touchscreen: tap the card, then tap the free slot.</li><li><b>Auto-pick best team</b> replaces the grid with the six strongest available links (with confirmation).</li><li>The <b>team weakness analysis</b> shows shared weaknesses, too many of one type and a team rating based on base stats and balance.</li></ul>
+</div>
+</section>
+
+<section id="level-caps" data-keywords="Level-Cap level cap Orden badge Kämpfe battles Cap-Wächter cap guard überlevelt Lv Level-Feld level field CAP WEICH CAP HART soft hard">
+<h2><span data-lang="de">Level-Caps & Cap-Wächter</span><span data-lang="en" lang="en">Level caps & cap guard</span></h2>
+<div data-lang="de">
+<p>Der <b>Cap-Chip</b> in der Kopfzeile zeigt immer den Cap (das höchste Gegner-Level), den nächsten Kampf mit Trainer-Bild, den Orden-Fortschritt und wie viele Pokémon darüber liegen. Die kleinen Pfeile daneben springen zum vorigen oder nächsten Kampf, im Cockpit reicht ein Klick auf den Orden.</p>
+<ul><li>Ein Klick auf den Chip öffnet die Details: die Level jedes Gegner-Pokémon, <b>Zurück</b>, <b>Geschafft – Cap weiter</b> und <b>Kämpfe bearbeiten</b>.</li><li><b>Kämpfe bearbeiten</b> öffnet die Liste als Dialog: Namen und Level anpassen, Kämpfe hinzufügen oder löschen. Für die meisten Editionen sind die Kämpfe schon hinterlegt.</li><li>Der <b>Cap-Wächter</b> markiert Pokémon rot, deren Level über dem aktuellen Cap liegt – in der Links-Zeile, in der Team-Box und im Cockpit. Dafür trägst du das Level im kleinen Feld <b>Lv.</b> neben dem Pokémon ein.</li><li>In den Details zeigt eine Plakette, wie streng euer Cap ist (<b>CAP WEICH</b>, <b>CAP HART</b> oder <b>CAP AUS</b>); ein Klick öffnet die Regeln.</li><li>Der Knopf <b>Briefing</b> führt zum <a href="#kampf-briefing">Kampf-Briefing</a> für den aktuellen Kampf.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<p>The <b>cap chip</b> in the header always shows the cap (the highest opponent level), the next battle with the trainer picture, badge progress and how many Pokémon are above it. The small arrows next to it jump to the previous or next battle; in the Cockpit, a click on the badge is enough.</p>
+<ul><li>Clicking the chip opens the details: the level of every opponent Pokémon, <b>Back</b>, <b>Cleared – next cap</b> and <b>Edit battles</b>.</li><li><b>Edit battles</b> opens the list as a dialog: change names and levels, add or remove battles. For most editions the battles are already built in.</li><li>The <b>cap guard</b> marks Pokémon red whose level is above the current cap – in the link row, in the team box and in the Cockpit. For that, enter the level in the small <b>Lv.</b> field next to the Pokémon.</li><li>In the details a tag shows how strict your cap is (<b>CAP SOFT</b>, <b>CAP HARD</b> or <b>CAP OFF</b>); clicking it opens the rules.</li><li>The <b>Briefing</b> button leads to the <a href="#kampf-briefing">battle briefing</a> for the current battle.</li></ul>
+</div>
+</section>
+
+<section id="regeln" data-keywords="Regeln rules Regelwerk ruleset Dupes Shiny Species Clause Typ-Link type link Primärtyp-Regel primary type rule Primärtyp Spitznamen-Pflicht nicknames Nur erster Encounter first encounter hart weich hard soft Vorlagen presets Klassisch Hardcore Locker DUPE">
+<h2><span data-lang="de">Regel-Engine</span><span data-lang="en" lang="en">Rules engine</span></h2>
+<div data-lang="de">
+<p>Im Tab <b>Regeln</b> (Gruppe RUN) legt ihr euer Regelwerk einmal pro Raum fest; es gilt für beide, und jede Änderung sieht dein Partner sofort. Drei <b>Vorlagen</b> helfen beim Start: <b>Klassisch</b> (Standard), <b>Hardcore</b> (alles an, auch Primärtyp-Regel und Typ-Link) und <b>Locker</b>.</p>
+<div class="table-wrap"><table><thead><tr><th>Regel</th><th>Was der Tracker tut</th></tr></thead><tbody>
+<tr><td><b>Dupes-Clause</b> (an)</td><td>Eine Evolutionslinie, die schon zählt, bekommt die Markierung <b>DUPE</b> – weitersuchen. Einstellbar: zählen nur Gefangene oder alle Begegnungen, gilt pro Spieler oder für beide.</td></tr>
+<tr><td><b>Species-Clause</b> (aus)</td><td>Wie Dupes, aber nur für exakt dieselbe Art; Entwicklungen sind erlaubt.</td></tr>
+<tr><td><b>Shiny-Clause</b> (an)</td><td>Shinys dürfen immer gefangen werden – ein <svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h2v1h-2zM5 2h2v1h-2zM4 3h4v1h-4zM1 4h10v1h-10zM2 5h8v1h-8zM3 6h6v1h-6zM3 7h2v1h-2zM7 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2z"/></svg> hebt die DUPE-Markierung auf.</td></tr>
+<tr><td><b>Level-Cap</b> (weich)</td><td><b>Weich</b>: rote Markierung. <b>Hart</b>: zusätzlich eine Warnung beim Eintragen mit „Behalten“ oder „Auf Lv. … setzen“. Aus: keine Markierung.</td></tr>
+<tr><td><b>Primärtyp-Regel</b> (aus)</td><td>Im aktiven Team darf jeder Primärtyp nur einmal vorkommen – über alle Pokémon <b>beider Spieler zusammen</b> (im Nuzlocke: dein Team). Primärtyp ist der erste Typ der aktuellen Form, eine Alola-Form zählt also mit ihrem eigenen Typ. Bei einem Verstoß erscheint im Team-Builder eine rote Leiste, die betroffenen Team-Boxen werden markiert, und im Cockpit steht „! 1× Primärtyp doppelt“. Schon vor dem Einfügen zeigen die verfügbaren Links, welcher Primärtyp bereits im Team ist.</td></tr>
+<tr><td><b>Typ-Link</b> (aus)</td><td>Prüft nur die <b>beiden Partner eines Links</b>: Teilen sie einen Typ (auch den Zweittyp), erscheint <b>TYP-KONFLIKT</b>. Das ganze Team deckt die Primärtyp-Regel ab.</td></tr>
+<tr><td><b>Spitznamen-Pflicht</b> (aus)</td><td>Gefangene ohne Spitznamen bekommen <b>SPITZNAME?</b>.</td></tr>
+<tr><td><b>Nur erster Encounter</b> (an)</td><td>Zur Info: Der Tab weist auf doppelt eingetragene Routen hin.</td></tr>
+</tbody></table></div>
+<p>Der Tracker markiert nur – er verbietet nichts, ihr entscheidet. Die aktiven Regeln und Warnungen („! 1× Dupe“) stehen auch oben im Cockpit.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>In the <b>Rules</b> tab (RUN group) you set your ruleset once per room; it applies to both of you and your partner sees every change right away. Three <b>presets</b> help you start: <b>Classic</b> (default), <b>Hardcore</b> (everything on, including the primary type rule and type link) and <b>Casual</b>.</p>
+<div class="table-wrap"><table><thead><tr><th>Rule</th><th>What the tracker does</th></tr></thead><tbody>
+<tr><td><b>Dupes clause</b> (on)</td><td>An evolution line that already counts gets the <b>DUPE</b> flag – keep searching. Adjustable: counts only caught Pokémon or all encounters, applies per player or to both players.</td></tr>
+<tr><td><b>Species clause</b> (off)</td><td>Like dupes, but only for the exact same species; evolutions are fine.</td></tr>
+<tr><td><b>Shiny clause</b> (on)</td><td>Shinies may always be caught – a <svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h2v1h-2zM5 2h2v1h-2zM4 3h4v1h-4zM1 4h10v1h-10zM2 5h8v1h-8zM3 6h6v1h-6zM3 7h2v1h-2zM7 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2z"/></svg> removes the DUPE flag.</td></tr>
+<tr><td><b>Level cap</b> (soft)</td><td><b>Soft</b>: red highlight. <b>Hard</b>: additionally a warning when you enter the level, with “Keep” or “Set to Lv. …”. Off: no highlight.</td></tr>
+<tr><td><b>Primary type rule</b> (off)</td><td>Each primary type may appear only once in the active team – across all Pokémon of <b>both players combined</b> (in a Nuzlocke: your team). The primary type is the first type of the current form, so an Alolan form counts with its own type. On a violation the Team Builder shows a red bar, the affected team boxes are marked and the Cockpit shows “! 1× primary type twice”. Before you add a link, the available links already show which primary type is in the team.</td></tr>
+<tr><td><b>Type link</b> (off)</td><td>Only checks the <b>two partners of a link</b>: if they share a type (secondary type included), <b>TYPE CLASH</b> appears. The primary type rule covers the whole team.</td></tr>
+<tr><td><b>Nicknames required</b> (off)</td><td>Caught Pokémon without a nickname get <b>NICKNAME?</b>.</td></tr>
+<tr><td><b>First encounter only</b> (on)</td><td>For information: the tab points out routes entered twice.</td></tr>
+</tbody></table></div>
+<p>The tracker only flags things – it doesn’t forbid anything, you decide. The active rules and warnings (“! 1× dupe”) are also shown at the top of the Cockpit.</p>
+</div>
+</section>
+
+<section id="kampf-briefing" data-keywords="Kampf-Briefing battle briefing Briefing Arenaleiter gym leader Top Vier Elite Four Champion Rivale rival Matchup Matrix Speed Kettenrisiko chain risk Sichere Antworten safe answers Gegner-Team eintragen enter opponent team Randomizer Schadensrechner damage calculator Showdown Calc">
+<h2><span data-lang="de">Kampf-Briefing</span><span data-lang="en" lang="en">Battle briefing</span></h2>
+<div data-lang="de">
+<p>Der Tab <b>Briefing</b> (Gruppe PLANEN, Taste <kbd>5</kbd>, oder über die Cap-Details in der Kopfzeile) bereitet euch auf den nächsten Arena-, Top-Vier-, Champion- oder Rivalenkampf vor. Weil im Soullink der Partner mitstirbt, bewertet er immer den ganzen Link.</p>
+<figure class="help-shot"><a class="shot" href="../img/shots/app-briefing-de-night-1600.webp" data-lightbox="help" data-caption="Das Briefing vor dem Kampf gegen Misty."><img data-shot src="../img/shots/app-briefing-de-night-800.webp" srcset="../img/shots/app-briefing-de-night-800.webp 800w, ../img/shots/app-briefing-de-night-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="500" loading="lazy" decoding="async" alt="Briefing zu Misty: links die Kampfliste, rechts die Gegner Sterndu (Lv. 18) und Starmie (Lv. 21), darunter Kettenrisiko und Matchup-Matrix"></a><figcaption>Das Briefing vor dem Kampf gegen Misty.</figcaption></figure>
+<ul><li>Links steht die <b>Kampfliste</b> mit allen Kämpfen: geschaffte mit Haken, der aktuelle Cap-Kampf gelb markiert, rechts das Cap-Level. Ein Klick zeigt einen anderen Kampf, ohne den Cap zu ändern (auch mit den Pfeil-Knöpfen oben). In schmalen Fenstern wird die Liste zu einer Leiste zum Wischen.</li><li><b>Kämpfe bearbeiten</b> (oben rechts) öffnet die Kampfliste zum Anpassen.</li><li><b>Gegner-Team</b> mit Trainerbild, Leveln, Typen, Initiative und dem <b>ASS</b> (höchstes Level, rot umrandet). Bei Rivalen wählst du, welchen Starter euer Rivale hat.</li><li><b>Kettenrisiko</b>: wie viele Links gefährdet sind, z. B. „Stirbt Glut, stirbt auch Shelly.“, und je Link die konkrete Gefahr.</li><li><b>Matchup</b>: eure Links gegen jeden Gegner als Zahl – <b>4×</b> rot, <b>2×</b> orange, <b>1×</b> neutral, <b>½×</b> grün. Mit <b>Team / Alle Links</b> schaltest du zwischen Team und allen aktiven Links um. Fährst du mit der Maus über eine Zelle, siehst du eure beste Antwort und wer schneller ist.</li><li><b>Sichere Antworten</b>: Links, die gegen alle Gegner mindestens neutral stehen und selbst sehr effektiv treffen.</li><li><b>Speed-Tiers</b>: Basis-Initiative von euch und den Gegnern im Vergleich.</li><li><b>Im Schadensrechner öffnen</b> (unter dem Gegner-Team, bzw. <b>Rechner</b> an jedem Gegner-Pokémon): öffnet den <a href="https://calc.pokemonshowdown.com/" rel="noopener">Showdown-Schadensrechner</a> im Browser, schon auf die richtige Generation gestellt, und kopiert das Gegner-Team im Showdown-Format (englische Namen, Level) in die Zwischenablage. Im Rechner auf <b>Import</b> klicken, einfügen, fertig – ein Team per Link übergeben kann der Rechner nicht.</li></ul>
+<p>Mitgeliefert sind die Teams für die Editionen der Generationen 1 bis 4. Für alle anderen Kämpfe (und für Randomizer oder ROM-Hacks) tragt ihr das Gegner-Team mit <b>Gegner-Team eintragen</b> bzw. <b>Team anpassen</b> selbst ein – es wird im Raum für euch beide gespeichert. Ist im Team-Builder noch kein Team gesetzt, wählt ihr die Links direkt im Briefing aus.</p>
+<p>Ein rotes Warnzeichen mit Zahl am Knopf <b>Briefing</b> zeigt schon vorher, dass Links im aktuellen Kampf gefährdet sind. Bewertet werden nur Typen und Basiswerte, keine Attacken, Fähigkeiten oder Items.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>The <b>Briefing</b> tab (PLAN group, key <kbd>5</kbd>, or via the cap details in the header) prepares you for the next gym, Elite Four, champion or rival battle. Because your partner dies too in a Soullink, it always rates the whole link.</p>
+<figure class="help-shot"><a class="shot" href="../img/shots/app-briefing-en-night-1600.webp" data-lightbox="help" data-caption="The briefing before the battle against Misty."><img data-shot src="../img/shots/app-briefing-en-night-800.webp" srcset="../img/shots/app-briefing-en-night-800.webp 800w, ../img/shots/app-briefing-en-night-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="500" loading="lazy" decoding="async" alt="Briefing for Misty: the battle list on the left, opponents Staryu (Lv. 18) and Starmie (Lv. 21) on the right, chain risk and matchup matrix below"></a><figcaption>The briefing before the battle against Misty.</figcaption></figure>
+<ul><li>On the left is the <b>battle list</b> with every battle: beaten ones with a check mark, the current cap battle marked yellow, the cap level on the right. A click shows another battle without changing the cap (the arrow buttons at the top do the same). In narrow windows the list becomes a strip you can swipe.</li><li><b>Edit battles</b> (top right) opens the battle list for editing.</li><li><b>Opponent team</b> with trainer picture, levels, types, speed and the <b>ACE</b> (highest level, red frame). For rivals you choose which starter your rival has.</li><li><b>Chain risk</b>: how many links are at risk, e.g. “If Charmander dies, Squirtle dies too.”, and the concrete danger for each link.</li><li><b>Matchup</b>: your links against every opponent as a number – <b>4×</b> red, <b>2×</b> orange, <b>1×</b> neutral, <b>½×</b> green. <b>Team / All links</b> switches between your team and all active links. Hover a cell to see your best answer and who is faster.</li><li><b>Safe answers</b>: links that are at least neutral against every opponent and hit super effectively themselves.</li><li><b>Speed tiers</b>: base speed of you and the opponents compared.</li><li><b>Open in damage calculator</b> (below the opponent team, or <b>Calc</b> on each opponent Pokémon): opens the <a href="https://calc.pokemonshowdown.com/" rel="noopener">Showdown damage calculator</a> in your browser, already set to the right generation, and copies the opponent team in Showdown format (English names, levels) to the clipboard. Click <b>Import</b> in the calculator and paste – the calculator can’t take a team via link.</li></ul>
+<p>Teams are built in for the editions of generations 1 to 4. For every other battle (and for randomizers or ROM hacks) enter the opponent team yourself with <b>Enter opponent team</b> or <b>Adjust team</b> – it is saved in the room for both of you. If no team is set in the Team Builder yet, you pick the links right in the briefing.</p>
+<p>A red warning mark with a number on the <b>Briefing</b> button tells you in advance that links are at risk in the current battle. Only types and base stats are rated, not moves, abilities or items.</p>
+</div>
+</section>
+
+<section id="werkzeuge" data-keywords="Pokédex Typentabelle type chart Fangrechner catch calculator Ball Fangchance">
+<h2><span data-lang="de">Pokédex, Typentabelle & Fangrechner</span><span data-lang="en" lang="en">Pokédex, type chart & catch calculator</span></h2>
+<div data-lang="de">
+<ul><li><b>Pokédex</b>: grün = Linie gefangen, gesperrt = angetroffen, aber nicht gefangen, frei = noch nirgends getroffen. Mit „Pokémon prüfen“ siehst du sofort, ob eine Begegnung noch zählt.</li><li><b>Typentabelle</b>: passend zur Generation eures Spiels (Gen 1 ohne Unlicht/Stahl, Fee ab Gen 6).</li><li><b>Fangrechner</b>: Fangchance pro Ball nach HP, Status und Situation – nur Bälle, die es in eurem Spiel wirklich gibt.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<ul><li><b>Pokédex</b>: green = line caught, locked = encountered but not caught, free = not met anywhere yet. “Check Pokémon” tells you instantly whether an encounter still counts.</li><li><b>Type chart</b>: matching your game’s generation (Gen 1 without Dark/Steel, Fairy from Gen 6).</li><li><b>Catch calculator</b>: catch chance per ball by HP, status and situation – only balls that actually exist in your game.</li></ul>
+</div>
+</section>
+
+    <div class="helpful" data-helpful="hTeam">
+      <span class="q" data-i18n="help.helpful">Was this helpful?</span>
+      <button type="button" class="btn btn-sm" data-vote="yes" aria-pressed="false" data-i18n="help.yes">Yes</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-vote="no" aria-pressed="false" data-i18n="help.no">No</button>
+      <span class="thanks" hidden aria-live="polite"></span>
+    </div>
+
+    <nav class="related" data-i18n-attr="aria-label:help.relatedAria" aria-label="Related articles">
+      <h2 class="h-related" data-i18n="help.related">Related articles</h2>
+      <ul>
+        <li><a href="links-graveyard.html"><span data-lang="de">Links & Friedhof</span><span data-lang="en" lang="en">Links & graveyard</span></a></li>
+        <li><a href="settings.html"><span data-lang="de">Einstellungen & Themen</span><span data-lang="en" lang="en">Settings & themes</span></a></li>
+        <li><a href="shortcuts.html"><span data-lang="de">Tastenkürzel</span><span data-lang="en" lang="en">Shortcuts</span></a></li>
+      </ul>
+    </nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+          <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+          <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+        </a>
+        <p data-i18n="foot.tagline">Free Soullink and Nuzlocke tracker for Windows. Made by a fan, for duos, streamers and everyone who does not let their Pokémon go that easily.</p>
+        <div class="foot-cta">
+          <a class="btn btn-primary btn-sm bmc" href="https://buymeacoffee.com/jonixsoullinktracker" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h4v1h-4zM10 2h4v1h-4zM1 3h6v1h-6zM9 3h6v1h-6zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h16v1h-16zM1 7h14v1h-14zM2 8h12v1h-12zM3 9h10v1h-10zM4 10h8v1h-8zM5 11h6v1h-6zM6 12h4v1h-4zM7 13h2v1h-2z"/></svg><span data-i18n="foot.coffee">Buy me a coffee</span></a>
+          <a class="btn btn-ghost btn-sm foot-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="foot.discord">Join the Discord</span></a>
+        </div>
+      </div>
+      <div>
+        <h2 data-i18n="foot.app">App</h2>
+        <ul>
+          <li><a href="../download.html" data-i18n="foot.download">Download</a></li>
+          <li><a href="../download.html#installieren" data-i18n="foot.install">Installation</a></li>
+          <li><a href="../index.html#anforderungen" data-i18n="foot.req">System requirements</a></li>
+          <li><a href="../changelog.html" data-i18n="foot.changelog">Changelog</a></li>
+          <li><a href="https://github.com/Jonix5/jonix-soullink-tracker" target="_blank" rel="noopener" data-i18n="foot.source">Source code (GitHub)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.help">Help</h2>
+        <ul>
+          <li><a href="../help/index.html" data-i18n="foot.helpCenter">Help center</a></li>
+          <li><a href="../help/faq.html" data-i18n="foot.faq">FAQ</a></li>
+          <li><a href="../help/troubleshooting.html" data-i18n="foot.trouble">Troubleshooting</a></li>
+          <li><a href="../videos.html" data-i18n="foot.videos">Videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.legal">Legal</h2>
+        <ul>
+          <li><a href="../legal.html#impressum" data-i18n="foot.imprint">Imprint</a></li>
+          <li><a href="../legal.html#datenschutz" data-i18n="foot.privacySite">Privacy (website)</a></li>
+          <li><a href="../help/privacy.html" data-i18n="foot.privacyApp">Privacy (app)</a></li>
+          <li><a href="../legal.html#fan-projekt" data-i18n="foot.fan">Fan project notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-legal"><span data-i18n="foot.disclaimer">Unofficial, non-commercial fan project. Pokémon and all related names are trademarks of Nintendo, Game Freak and The Pokémon Company. No affiliation with or endorsement by these rights holders.</span> © <span id="year">2026</span> Jonix</p>
+  </div>
+</footer>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/help.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f633adc09846418798ad3b5c93a68918"}'></script>
+</body>
+</html>

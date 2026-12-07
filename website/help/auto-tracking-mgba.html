@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.hMgba.title">Auto-tracking with mGBA – Jonix Soullink Tracker</title>
+<meta name="description" content="Take over encounters and catches from mGBA automatically: load the Lua script (Tools › Scripting › Load script), turn it on in the LIVE tab, add suggestions. For FireRed/LeafGreen." data-i18n-attr="content:meta.hMgba.desc">
+<link rel="canonical" href="https://jonix-soullinktracker.com/help/auto-tracking-mgba">
+<meta name="theme-color" content="#0f0e1a">
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jonix Soullink Tracker">
+<meta property="og:title" content="Auto-tracking with mGBA – Jonix Soullink Tracker">
+<meta property="og:description" content="Take over encounters and catches from mGBA automatically: load the Lua script (Tools › Scripting › Load script), turn it on in the LIVE tab, add suggestions. For FireRed/LeafGreen.">
+<meta property="og:url" content="https://jonix-soullinktracker.com/help/auto-tracking-mgba">
+<meta property="og:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jonix Soullink Tracker – desktop app for Windows">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Auto-tracking with mGBA – Jonix Soullink Tracker">
+<meta name="twitter:description" content="Take over encounters and catches from mGBA automatically: load the Lua script (Tools › Scripting › Load script), turn it on in the LIVE tab, add suggestions. For FireRed/LeafGreen.">
+<meta name="twitter:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<link rel="preload" href="../assets/fonts/pixelify-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/boot.js"></script>
+
+</head>
+<body data-category="stream">
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+      <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+      <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+    </a>
+    <nav class="nav" id="siteNav" data-i18n-attr="aria-label:nav.aria" aria-label="Main menu">
+      <a href="../index.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM6 2h4v1h-4zM5 3h6v1h-6zM4 4h3v1h-3zM9 4h3v1h-3zM3 5h3v1h-3zM10 5h3v1h-3zM2 6h3v1h-3zM11 6h3v1h-3zM1 7h4v1h-4zM11 7h4v1h-4zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h2v1h-2zM6 9h4v1h-4zM11 9h2v1h-2zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM3 12h2v1h-2zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM3 13h11v1h-11z"/></svg><span data-i18n="nav.home">Home</span></a>
+      <a href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+      <a href="../help/index.html" aria-current="page"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h11v1h-11zM2 2h2v1h-2zM12 2h1v1h-1zM2 3h2v1h-2zM5 3h6v1h-6zM12 3h1v1h-1zM2 4h2v1h-2zM12 4h1v1h-1zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h1v1h-1zM2 6h2v1h-2zM12 6h1v1h-1zM2 7h2v1h-2zM5 7h4v1h-4zM12 7h1v1h-1zM2 8h2v1h-2zM12 8h1v1h-1zM2 9h2v1h-2zM12 9h1v1h-1zM2 10h11v1h-11zM2 11h2v1h-2zM13 11h1v1h-1zM3 12h11v1h-11z"/></svg><span data-i18n="nav.help">Help</span></a>
+      <a href="../videos.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 1h2v1h-2zM3 2h4v1h-4zM3 3h6v1h-6zM3 4h8v1h-8zM3 5h10v1h-10zM3 6h11v1h-11zM3 7h11v1h-11zM3 8h10v1h-10zM3 9h8v1h-8zM3 10h6v1h-6zM3 11h4v1h-4zM3 12h2v1h-2z"/></svg><span data-i18n="nav.videos">Videos</span></a>
+    <a class="nav-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="nav.discord">Discord</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="seg" role="group" aria-label="Sprache / Language"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h2v1h-2zM7 2h2v1h-2zM11 2h2v1h-2zM2 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM1 5h14v1h-14zM1 6h1v1h-1zM5 6h1v1h-1zM10 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM1 8h14v1h-14zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM5 12h6v1h-6z"/></svg><button type="button" data-set-lang="de" aria-pressed="false" lang="de">DE</button><button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button></div>
+      <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-pressed="false" aria-label="Light theme (Kanto Day)" title="Light theme (Kanto Day)"><svg class="px-ic ico-sun" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM2 2h1v1h-1zM7 2h2v1h-2zM13 2h1v1h-1zM3 3h1v1h-1zM12 3h1v1h-1zM6 4h4v1h-4zM5 5h6v1h-6zM4 6h8v1h-8zM1 7h2v1h-2zM4 7h8v1h-8zM13 7h2v1h-2zM1 8h2v1h-2zM4 8h8v1h-8zM13 8h2v1h-2zM4 9h8v1h-8zM5 10h6v1h-6zM6 11h4v1h-4zM3 12h1v1h-1zM12 12h1v1h-1zM2 13h1v1h-1zM7 13h2v1h-2zM13 13h1v1h-1zM7 14h2v1h-2z"/></svg><svg class="px-ic ico-moon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M6 1h4v1h-4zM4 2h3v1h-3zM3 3h3v1h-3zM2 4h3v1h-3zM2 5h3v1h-3zM1 6h3v1h-3zM1 7h3v1h-3zM1 8h3v1h-3zM1 9h3v1h-3zM13 9h1v1h-1zM2 10h3v1h-3zM12 10h2v1h-2zM2 11h5v1h-5zM10 11h3v1h-3zM3 12h9v1h-9zM5 13h6v1h-6z"/></svg></button>
+      <button type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 3h12v1h-12zM2 4h12v1h-12zM2 7h12v1h-12zM2 8h12v1h-12zM2 11h12v1h-12zM2 12h12v1h-12z"/></svg></button>
+      <a class="btn btn-primary btn-sm header-dl" href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" data-i18n-attr="aria-label:common.crumbs" aria-label="Breadcrumbs">
+      <a href="../index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">›</span>
+      <a href="../help/index.html"><span data-lang="de">Hilfezentrum</span><span data-lang="en" lang="en">Help center</span></a><span aria-hidden="true">›</span>
+      <span aria-current="page"><span data-lang="de">Auto-Tracking mit mGBA</span><span data-lang="en" lang="en">Auto-tracking with mGBA</span></span>
+    </nav>
+    <h1><span data-lang="de">Auto-Tracking mit mGBA</span><span data-lang="en" lang="en">Auto-tracking with mGBA</span></h1>
+    <p class="lead"><span data-lang="de">Du spielst, der Tracker schreibt mit: Ein kleines Lua-Skript meldet jede wilde Begegnung direkt an die App.</span><span data-lang="en" lang="en">You play, the tracker takes notes: a small Lua script reports every wild encounter straight to the app.</span></p>
+    
+  </div>
+</div>
+<div class="wrap layout">
+  <aside class="toc" data-i18n-attr="aria-label:help.tocAria" aria-label="Contents of this page">
+    <details open>
+      <summary class="toc-title" data-i18n="help.toc">CONTENTS</summary>
+      <ol id="tocList">
+        <li><a href="#voraussetzungen"><span data-lang="de">Was du brauchst</span><span data-lang="en" lang="en">What you need</span></a></li>
+        <li><a href="#skript-finden"><span data-lang="de">Skript finden</span><span data-lang="en" lang="en">Find the script</span></a></li>
+        <li><a href="#skript-laden"><span data-lang="de">Skript in mGBA laden</span><span data-lang="en" lang="en">Load the script in mGBA</span></a></li>
+        <li><a href="#spieler-zuordnen"><span data-lang="de">Auto-Tracking einschalten & Spieler zuordnen</span><span data-lang="en" lang="en">Turn on auto-tracking & assign your player</span></a></li>
+        <li><a href="#vorschlaege"><span data-lang="de">Vorschläge eintragen</span><span data-lang="en" lang="en">Add suggestions</span></a></li>
+        <li><a href="#probleme"><span data-lang="de">Wenn nichts ankommt</span><span data-lang="en" lang="en">If nothing arrives</span></a></li>
+      </ol>
+    </details>
+  </aside>
+  <article class="frame prose" data-article="hMgba">
+<section id="voraussetzungen" data-keywords="mGBA Voraussetzungen requirements FeuerRot FireRed BlattGrün LeafGreen Lua Emulator ROM DS BizHawk">
+<h2><span data-lang="de">Was du brauchst</span><span data-lang="en" lang="en">What you need</span></h2>
+<div data-lang="de">
+<ul><li>Die Desktop-App, gestartet (das Relais für mGBA läuft automatisch mit – kein Node.js, keine start.bat).</li><li><b>mGBA 0.10 oder neuer</b> – ab dieser Version kann mGBA Lua-Skripte ausführen.</li><li><b>Pokémon FeuerRot oder BlattGrün in der englischen Fassung (US/EU)</b> mit einem Spielstand, in dem du schon mindestens ein Pokémon hast. Das Skript braucht es, um deine Trainer-ID sicher zu lesen.</li></ul>
+<div class="note warn"><span class="note-t">NUR FEUERROT/BLATTGRÜN</span><p>Das Auto-Tracking liest den Arbeitsspeicher des Spiels und funktioniert deshalb vorerst nur mit der englischen FeuerRot/BlattGrün (US/EU). Die deutsche Fassung („Feuerrote Edition“) nutzt andere Speicheradressen und wird noch nicht erkannt; auch bei ROM-Hacks kann die Erkennung ausfallen. Für alle anderen Editionen trägst du wie gewohnt von Hand ein.</p></div>
+<p>Spielst du auf dem DS (Gen 4/5)? Dafür gibt es das <a href="ds-auto-tracking.html">DS-Auto-Tracking mit BizHawk</a> (Beta).</p>
+</div>
+<div data-lang="en" lang="en">
+<ul><li>The desktop app, running (the relay for mGBA starts automatically – no Node.js, no start.bat).</li><li><b>mGBA 0.10 or newer</b> – from this version on mGBA can run Lua scripts.</li><li><b>Pokémon FireRed or LeafGreen, English version (US/EU)</b> with a save that already has at least one Pokémon. The script needs it to read your trainer ID reliably.</li></ul>
+<div class="note warn"><span class="note-t">FIRERED/LEAFGREEN ONLY</span><p>Auto-tracking reads the game’s memory, so for now it only works with the English FireRed/LeafGreen (US/EU). The German version uses different memory addresses and is not recognized yet; detection may also fail with ROM hacks. For all other editions you keep entering things by hand.</p></div>
+<p>Playing on DS (Gen 4/5)? There is <a href="ds-auto-tracking.html">DS auto-tracking with BizHawk</a> (beta) for that.</p>
+</div>
+</section>
+
+<section id="skript-finden" data-keywords="Skript script Explorer Lua-Datei Einstellungen settings Desktop-App Tray Infobereich AppData mgba Ordner folder">
+<h2><span data-lang="de">Skript finden</span><span data-lang="en" lang="en">Find the script</span></h2>
+<div data-lang="de">
+<p>Das Lua-Skript wird mit der App installiert. Du musst es nirgends herunterladen:</p>
+<ol class="steps-list"><li>In der App die <b>Einstellungen</b> öffnen und ganz nach unten zum Block <b>DESKTOP-APP</b> gehen.</li><li>Bei <b>mGBA-Bridge</b> auf <b>„mGBA-Skript im Explorer zeigen“</b> klicken. Der Explorer öffnet sich mit der markierten Skript-Datei.</li></ol>
+<p>Schneller geht es über das Symbol im Infobereich: <b>Rechtsklick › mGBA-Skript im Explorer zeigen</b>. Die Datei liegt im Ordner <code>%APPDATA%\Jonix Soullink Tracker\mgba\</code>. Bringt eine neue App-Version eine neuere Fassung mit, wird sie beim Start dort automatisch ersetzt.</p>
+<div class="note tip"><span class="note-t">TIPP</span><p>Merk dir den Ordner oder zieh die Datei einmal in mGBA – mGBA merkt sich zuletzt geladene Skripte.</p></div>
+</div>
+<div data-lang="en" lang="en">
+<p>The Lua script is installed together with the app. You don’t need to download it anywhere:</p>
+<ol class="steps-list"><li>In the app open the <b>settings</b> and go all the way down to the <b>DESKTOP APP</b> block.</li><li>Next to <b>mGBA bridge</b> click <b>“Show mGBA script in Explorer”</b>. Explorer opens with the script file selected.</li></ol>
+<p>It is quicker via the notification area icon: <b>right-click › Show mGBA script in Explorer</b>. The file lives in the folder <code>%APPDATA%\Jonix Soullink Tracker\mgba\</code>. If a new app version brings a newer script, it is replaced there automatically on start.</p>
+<div class="note tip"><span class="note-t">TIP</span><p>Remember the folder – mGBA also remembers recently loaded scripts.</p></div>
+</div>
+</section>
+
+<section id="skript-laden" data-keywords="mGBA Tools Scripting Load script laden Skript-Fenster">
+<h2><span data-lang="de">Skript in mGBA laden</span><span data-lang="en" lang="en">Load the script in mGBA</span></h2>
+<div data-lang="de">
+<ol class="steps-list"><li>mGBA starten und FeuerRot oder BlattGrün laden.</li><li>Menü <b>Tools › Scripting…</b> öffnen.</li><li>Im Scripting-Fenster <b>File › Load script…</b> wählen und die Skript-Datei aus dem Explorer auswählen.</li><li>Im Scripting-Fenster erscheinen jetzt Meldungen. <b>Lass das Fenster offen</b> (minimieren ist okay) – wird es geschlossen, stoppt das Skript.</li></ol>
+<p>Ob die App bereit ist, siehst du in den Einstellungen im Block DESKTOP-APP: Bei <b>mGBA-Bridge</b> muss <b>LÄUFT</b> stehen.</p>
+</div>
+<div data-lang="en" lang="en">
+<ol class="steps-list"><li>Start mGBA and load FireRed or LeafGreen.</li><li>Open the menu <b>Tools › Scripting…</b>.</li><li>In the scripting window choose <b>File › Load script…</b> and pick the script file from Explorer.</li><li>Messages now appear in the scripting window. <b>Keep the window open</b> (minimizing is fine) – closing it stops the script.</li></ol>
+<p>Whether the app is ready is shown in the settings in the DESKTOP APP block: next to <b>mGBA bridge</b> it has to say <b>RUNNING</b>.</p>
+</div>
+</section>
+
+<section id="spieler-zuordnen" data-keywords="Spieler player zuordnen assign Seite side Auto-Tracking einschalten turn on LIVE Encounter für encounters for Ich me">
+<h2><span data-lang="de">Auto-Tracking einschalten & Spieler zuordnen</span><span data-lang="en" lang="en">Turn on auto-tracking & assign your player</span></h2>
+<div data-lang="de">
+<ol class="steps-list"><li>In der App in der Seitenleiste unter <b>VERBINDEN</b> auf <b>LIVE</b> klicken (oder auf die LIVE-Anzeige oben in der Kopfzeile).</li><li>Den Schalter <b>Auto-Tracking</b> einschalten. Er gilt nur für diesen PC; ohne ihn fragt die App die Bridge gar nicht erst ab.</li><li>Die Status-Karte zeigt jetzt <b>BRIDGE</b> „verbunden“ und – sobald das Skript in mGBA läuft – <b>LUA</b> „aktiv“. Oben im Kopf neben dem Raumcode leuchtet der <b>LIVE</b>-Punkt grün (gelb = Bridge da, aber kein Signal vom Skript; rot = Bridge nicht erreichbar).</li></ol>
+<p>Das Skript weiß nicht, ob du Spieler 1 oder 2 bist – die App schon: Unter <b>Encounter für</b> steht standardmäßig <b>Ich</b>, also die Seite, die du bei <a href="getting-started.html#wer-bist-du">„Wer bist du?“</a> gewählt hast. Du kannst auch fest Spieler 1 oder Spieler 2 wählen. Spielt ihr beide mit Auto-Tracking, lädt jeder das Skript auf seinem eigenen PC und trägt für seine eigene Seite ein.</p>
+<div class="note tip"><span class="note-t">START.BAT? BRAUCHST DU NICHT</span><p>Die Kurzanleitung im LIVE-Tab erwähnt noch <code>start.bat</code> und Node.js aus der Zeit vor der App. In der Desktop-App läuft die Bridge von selbst mit – du musst nichts extra starten.</p></div>
+</div>
+<div data-lang="en" lang="en">
+<ol class="steps-list"><li>In the app click <b>LIVE</b> under <b>CONNECT</b> in the sidebar (or the LIVE indicator at the top of the header).</li><li>Turn on the <b>Auto-tracking</b> switch. It applies to this PC only; without it the app doesn’t even ask the bridge.</li><li>The status card now shows <b>BRIDGE</b> “connected” and – as soon as the script runs in mGBA – <b>LUA</b> “active”. In the header next to the room code the <b>LIVE</b> dot turns green (yellow = bridge reachable but no signal from the script; red = bridge not reachable).</li></ol>
+<p>The script does not know whether you are player 1 or 2 – the app does: <b>Encounters for</b> defaults to <b>Me</b>, i.e. the side you picked under <a href="getting-started.html#wer-bist-du">“Who are you?”</a>. You can also fix it to player 1 or player 2. If you both use auto-tracking, each of you loads the script on your own PC and fills in your own side.</p>
+<div class="note tip"><span class="note-t">START.BAT? YOU DON’T NEED IT</span><p>The short guide in the LIVE tab still mentions <code>start.bat</code> and Node.js from the days before the app. In the desktop app the bridge runs by itself – you don’t have to start anything extra.</p></div>
+</div>
+</section>
+
+<section id="vorschlaege" data-keywords="Vorschlag suggestion Vorschläge suggestions eintragen add ignorieren ignore Begegnung encounter Route Map Geschenk gift automatisch eintragen add automatically SCHON DA already in">
+<h2><span data-lang="de">Vorschläge eintragen</span><span data-lang="en" lang="en">Add suggestions</span></h2>
+<div data-lang="de">
+<p>Triffst du auf einer Route zum ersten Mal ein wildes Pokémon, erkennt das Skript Art, Ort und Level und meldet sie an die App. Es erscheint eine Textbox wie „Ein wildes <b>TAUBSI</b> erscheint! Ort: Route 1 – Eintragen für Jonix?“ mit <b>Eintragen</b> und <b>Ignorieren</b>. Fängst du es, fragt die App „… wurde gefangen! Als gefangen markieren für Jonix?“.</p>
+<figure class="help-shot"><a class="shot" href="../img/shots/app-live-de-night-1600.webp" data-lightbox="help" data-caption="Ein Vorschlag aus mGBA: Eintragen oder Ignorieren, die Karte bleibt in der Liste."><img data-shot src="../img/shots/app-live-de-night-800.webp" srcset="../img/shots/app-live-de-night-800.webp 800w, ../img/shots/app-live-de-night-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="500" loading="lazy" decoding="async" alt="LIVE-Tab mit verbundener Bridge und aktivem Lua-Skript, darüber der Dialog „Ein wildes Traumato erscheint! Ort: Route 11, Lv. 13 – Eintragen für Jonix?“, darunter die Vorschläge-Liste"></a><figcaption>Ein Vorschlag aus mGBA: Eintragen oder Ignorieren, die Karte bleibt in der Liste.</figcaption></figure>
+<ul><li>Jeder Vorschlag steht außerdem als Karte in der Liste <b>VORSCHLÄGE</b> im LIVE-Tab – mit Status OFFEN, EINGETRAGEN, AUTO, IGNORIERT oder SCHON DA. Schließt du die Textbox mit <kbd>Esc</kbd>, bleibt der Vorschlag dort offen.</li><li>Die Map-Nummer aus dem Spiel wird automatisch in einen Routennamen übersetzt; gibt es die Route schon als Link, füllt die App diesen Link.</li><li><b>Geschenke</b> wie Starter oder Evoli schlägt die App als Link „Geschenk: …“ vor – immer mit Rückfrage.</li><li>Trainer-Kämpfe werden ignoriert.</li><li>Steht auf der Route schon ein anderes Pokémon oder liegt sie im Friedhof, fragt die App nach. <kbd>Enter</kbd> heißt dann immer <b>Ignorieren</b> – überschrieben wird nur mit einem Klick auf <b>Überschreiben</b>.</li></ul>
+<p>Wer nur einen Bildschirm hat, schaltet <b>Vorschläge automatisch eintragen (ohne Nachfrage)</b> ein. Dann kommt nur ein kurzer Hinweis; bei Geschenken, im Friedhof oder wenn etwas überschrieben würde, fragt die App trotzdem.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>When you meet a wild Pokémon on a route for the first time, the script detects species, location and level and reports them to the app. A text box like “A wild <b>PIDGEY</b> appeared! Location: Route 1 – Add it for Jonix?” appears with <b>Add</b> and <b>Ignore</b>. If you catch it, the app asks “… was caught! Mark as caught for Jonix?”.</p>
+<figure class="help-shot"><a class="shot" href="../img/shots/app-live-en-night-1600.webp" data-lightbox="help" data-caption="A suggestion from mGBA: add or ignore, the card stays in the list."><img data-shot src="../img/shots/app-live-en-night-800.webp" srcset="../img/shots/app-live-en-night-800.webp 800w, ../img/shots/app-live-en-night-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="500" loading="lazy" decoding="async" alt="LIVE tab with the bridge connected and the Lua script active, on top the dialog “A wild Drowzee appeared! Location: Route 11, Lv. 13 – add it for Jonix?”, below the list of suggestions"></a><figcaption>A suggestion from mGBA: add or ignore, the card stays in the list.</figcaption></figure>
+<ul><li>Every suggestion is also listed as a card under <b>SUGGESTIONS</b> in the LIVE tab – with the status OPEN, ADDED, AUTO, IGNORED or ALREADY IN. If you close the text box with <kbd>Esc</kbd>, the suggestion stays open there.</li><li>The in-game map number is translated into a route name automatically; if the route already exists as a link, the app fills that link.</li><li><b>Gifts</b> like starters or Eevee are suggested as a link “Gift: …” – always with confirmation.</li><li>Trainer battles are ignored.</li><li>If the route already has another Pokémon or lies in the graveyard, the app asks. <kbd>Enter</kbd> then always means <b>Ignore</b> – it only overwrites when you click <b>Overwrite</b>.</li></ul>
+<p>If you only have one screen, turn on <b>Add suggestions automatically (no confirmation)</b>. You then just get a short notice; for gifts, the graveyard or anything that would be overwritten, the app still asks.</p>
+</div>
+</section>
+
+<section id="probleme" data-keywords="Problem nichts kommt an nothing arrives Port 7777 Relais relay Bridge Status LÄUFT RUNNING PORT BELEGT NICHT DABEI Fehler error LIVE-Punkt LIVE dot">
+<h2><span data-lang="de">Wenn nichts ankommt</span><span data-lang="en" lang="en">If nothing arrives</span></h2>
+<div data-lang="de">
+<ul><li>Ist im LIVE-Tab der Schalter <b>Auto-Tracking</b> an?</li><li>Läuft die App? Die Bridge gibt es nur, solange die App läuft. Standardmäßig beendet das X die App – siehe <a href="settings.html#desktop-app">Desktop-App</a>.</li><li>Status prüfen unter <b>Einstellungen › Desktop-App › mGBA-Bridge</b>: <b>LÄUFT</b> = alles bereit. <b>PORT BELEGT</b> = ein anderes Programm nutzt Port 7777, meist die alte <code>bridge.js</code> / <code>start.bat</code> (siehe <a href="troubleshooting.html#port-belegt">Port belegt</a>). <b>NICHT DABEI</b> = diese App-Version bringt die Bridge nicht mit.</li><li>Steht bei <b>LUA</b> „kein Signal“? Dann läuft das Skript in mGBA nicht (Scripting-Fenster geschlossen?).</li><li>Englische FeuerRot/BlattGrün-ROM? Die deutsche Fassung wird noch nicht erkannt.</li><li>Hat dein Spielstand schon ein Pokémon? Ohne liest das Skript die Trainer-ID nicht.</li><li>Mehr Tipps: <a href="troubleshooting.html#mgba">Fehlerbehebung › mGBA erkennt nichts</a>.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<ul><li>Is the <b>Auto-tracking</b> switch in the LIVE tab on?</li><li>Is the app running? The bridge only exists while the app runs. By default the X quits the app – see <a href="settings.html#desktop-app">Desktop app</a>.</li><li>Check the status under <b>Settings › Desktop app › mGBA bridge</b>: <b>RUNNING</b> = all set. <b>PORT IN USE</b> = another program uses port 7777, usually the old <code>bridge.js</code> / <code>start.bat</code> (see <a href="troubleshooting.html#port-belegt">Port in use</a>). <b>NOT INCLUDED</b> = this app version does not include the bridge.</li><li>Does <b>LUA</b> say “no signal”? Then the script is not running in mGBA (scripting window closed?).</li><li>English FireRed/LeafGreen ROM? The German version is not recognized yet.</li><li>Does your save already have a Pokémon? Without one the script cannot read the trainer ID.</li><li>More tips: <a href="troubleshooting.html#mgba">Troubleshooting › mGBA detects nothing</a>.</li></ul>
+</div>
+</section>
+
+    <div class="helpful" data-helpful="hMgba">
+      <span class="q" data-i18n="help.helpful">Was this helpful?</span>
+      <button type="button" class="btn btn-sm" data-vote="yes" aria-pressed="false" data-i18n="help.yes">Yes</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-vote="no" aria-pressed="false" data-i18n="help.no">No</button>
+      <span class="thanks" hidden aria-live="polite"></span>
+    </div>
+
+    <nav class="related" data-i18n-attr="aria-label:help.relatedAria" aria-label="Related articles">
+      <h2 class="h-related" data-i18n="help.related">Related articles</h2>
+      <ul>
+        <li><a href="obs-overlay.html"><span data-lang="de">OBS-Overlay & Alerts</span><span data-lang="en" lang="en">OBS overlay & alerts</span></a></li>
+        <li><a href="troubleshooting.html"><span data-lang="de">Fehlerbehebung</span><span data-lang="en" lang="en">Troubleshooting</span></a></li>
+        <li><a href="links-graveyard.html"><span data-lang="de">Links & Friedhof</span><span data-lang="en" lang="en">Links & graveyard</span></a></li>
+      </ul>
+    </nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+          <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+          <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+        </a>
+        <p data-i18n="foot.tagline">Free Soullink and Nuzlocke tracker for Windows. Made by a fan, for duos, streamers and everyone who does not let their Pokémon go that easily.</p>
+        <div class="foot-cta">
+          <a class="btn btn-primary btn-sm bmc" href="https://buymeacoffee.com/jonixsoullinktracker" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h4v1h-4zM10 2h4v1h-4zM1 3h6v1h-6zM9 3h6v1h-6zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h16v1h-16zM1 7h14v1h-14zM2 8h12v1h-12zM3 9h10v1h-10zM4 10h8v1h-8zM5 11h6v1h-6zM6 12h4v1h-4zM7 13h2v1h-2z"/></svg><span data-i18n="foot.coffee">Buy me a coffee</span></a>
+          <a class="btn btn-ghost btn-sm foot-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="foot.discord">Join the Discord</span></a>
+        </div>
+      </div>
+      <div>
+        <h2 data-i18n="foot.app">App</h2>
+        <ul>
+          <li><a href="../download.html" data-i18n="foot.download">Download</a></li>
+          <li><a href="../download.html#installieren" data-i18n="foot.install">Installation</a></li>
+          <li><a href="../index.html#anforderungen" data-i18n="foot.req">System requirements</a></li>
+          <li><a href="../changelog.html" data-i18n="foot.changelog">Changelog</a></li>
+          <li><a href="https://github.com/Jonix5/jonix-soullink-tracker" target="_blank" rel="noopener" data-i18n="foot.source">Source code (GitHub)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.help">Help</h2>
+        <ul>
+          <li><a href="../help/index.html" data-i18n="foot.helpCenter">Help center</a></li>
+          <li><a href="../help/faq.html" data-i18n="foot.faq">FAQ</a></li>
+          <li><a href="../help/troubleshooting.html" data-i18n="foot.trouble">Troubleshooting</a></li>
+          <li><a href="../videos.html" data-i18n="foot.videos">Videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.legal">Legal</h2>
+        <ul>
+          <li><a href="../legal.html#impressum" data-i18n="foot.imprint">Imprint</a></li>
+          <li><a href="../legal.html#datenschutz" data-i18n="foot.privacySite">Privacy (website)</a></li>
+          <li><a href="../help/privacy.html" data-i18n="foot.privacyApp">Privacy (app)</a></li>
+          <li><a href="../legal.html#fan-projekt" data-i18n="foot.fan">Fan project notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-legal"><span data-i18n="foot.disclaimer">Unofficial, non-commercial fan project. Pokémon and all related names are trademarks of Nintendo, Game Freak and The Pokémon Company. No affiliation with or endorsement by these rights holders.</span> © <span id="year">2026</span> Jonix</p>
+  </div>
+</footer>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/help.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f633adc09846418798ad3b5c93a68918"}'></script>
+</body>
+</html>

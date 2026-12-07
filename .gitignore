@@ -1,0 +1,20 @@
+*.gba
+*.sav
+/*.png
+/*.jpg
+ram-reader-test/soullink-log.txt
+node_modules/
+.tmp/
+tools/_inline.js
+tools/node_modules/
+desktop/node_modules/
+desktop/dist/
+desktop/app-web/
+lua/soullink-ds-log.txt
+lua/soullink-ds-queue.jsonl
+lua/soullink-ds-alive.json
+*.nds
+lua/soullink-ds-diagnose-*.txt
+
+# Private Notizen (Konten-Übersicht usw.) – nie versionieren
+*.local.md

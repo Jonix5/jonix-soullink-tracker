@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.index.title">Jonix Soullink Tracker – Soullink & Nuzlocke tracker for Windows</title>
+<meta name="description" content="Free desktop app for Pokémon Soullinks and Nuzlockes: live sync for two, auto-tracking with mGBA and BizHawk, verified level caps for Gen 1–8 and an OBS overlay with a run timer. For Windows 10/11." data-i18n-attr="content:meta.index.desc">
+<link rel="canonical" href="https://jonix-soullinktracker.com/">
+<meta name="theme-color" content="#0f0e1a">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jonix Soullink Tracker">
+<meta property="og:title" content="Jonix Soullink Tracker – Soullink & Nuzlocke tracker for Windows">
+<meta property="og:description" content="Free desktop app for Pokémon Soullinks and Nuzlockes: live sync for two, auto-tracking with mGBA and BizHawk, verified level caps for Gen 1–8 and an OBS overlay with a run timer. For Windows 10/11.">
+<meta property="og:url" content="https://jonix-soullinktracker.com/">
+<meta property="og:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jonix Soullink Tracker – desktop app for Windows">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jonix Soullink Tracker – Soullink & Nuzlocke tracker for Windows">
+<meta name="twitter:description" content="Free desktop app for Pokémon Soullinks and Nuzlockes: live sync for two, auto-tracking with mGBA and BizHawk, verified level caps for Gen 1–8 and an OBS overlay with a run timer. For Windows 10/11.">
+<meta name="twitter:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<link rel="preload" href="assets/fonts/pixelify-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/boot.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Jonix Soullink Tracker",
+  "alternateName": "Jonix Soullink & Nuzlocke Tracker",
+  "description": "Free Soullink and Nuzlocke tracker for Pokémon as a desktop app for Windows: live sync with your partner, auto-tracking with mGBA (GBA) and BizHawk (DS, beta), verified level caps for Gen 1–8, battle briefings and an OBS overlay with a run timer.",
+  "url": "https://jonix-soullinktracker.com/",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Game companion",
+  "operatingSystem": "Windows 10, Windows 11",
+  "softwareVersion": "2.0.0-beta.4",
+  "inLanguage": [
+    "en",
+    "de"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "image": "https://jonix-soullinktracker.com/img/og-image.png?v=2",
+  "author": {
+    "@type": "Person",
+    "name": "Jonix"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jonix Soullink Tracker",
+  "url": "https://jonix-soullinktracker.com/",
+  "inLanguage": [
+    "en",
+    "de"
+  ]
+}
+</script>
+</head>
+<body>
+<div class="ov-banner" id="overlayBanner" role="status"><b data-i18n="idx.ovBannerTitle">OVERLAY ADDRESS OUTDATED</b><span data-i18n="idx.ovBannerText">Get the new URL in the desktop app: Stream page › copy the OBS address.</span></div>
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+      <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+      <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+    </a>
+    <nav class="nav" id="siteNav" data-i18n-attr="aria-label:nav.aria" aria-label="Main menu">
+      <a href="index.html" aria-current="page"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM6 2h4v1h-4zM5 3h6v1h-6zM4 4h3v1h-3zM9 4h3v1h-3zM3 5h3v1h-3zM10 5h3v1h-3zM2 6h3v1h-3zM11 6h3v1h-3zM1 7h4v1h-4zM11 7h4v1h-4zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h2v1h-2zM6 9h4v1h-4zM11 9h2v1h-2zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM3 12h2v1h-2zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM3 13h11v1h-11z"/></svg><span data-i18n="nav.home">Home</span></a>
+      <a href="download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+      <a href="help/index.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h11v1h-11zM2 2h2v1h-2zM12 2h1v1h-1zM2 3h2v1h-2zM5 3h6v1h-6zM12 3h1v1h-1zM2 4h2v1h-2zM12 4h1v1h-1zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h1v1h-1zM2 6h2v1h-2zM12 6h1v1h-1zM2 7h2v1h-2zM5 7h4v1h-4zM12 7h1v1h-1zM2 8h2v1h-2zM12 8h1v1h-1zM2 9h2v1h-2zM12 9h1v1h-1zM2 10h11v1h-11zM2 11h2v1h-2zM13 11h1v1h-1zM3 12h11v1h-11z"/></svg><span data-i18n="nav.help">Help</span></a>
+      <a href="videos.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 1h2v1h-2zM3 2h4v1h-4zM3 3h6v1h-6zM3 4h8v1h-8zM3 5h10v1h-10zM3 6h11v1h-11zM3 7h11v1h-11zM3 8h10v1h-10zM3 9h8v1h-8zM3 10h6v1h-6zM3 11h4v1h-4zM3 12h2v1h-2z"/></svg><span data-i18n="nav.videos">Videos</span></a>
+    <a class="nav-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="nav.discord">Discord</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="seg" role="group" aria-label="Sprache / Language"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h2v1h-2zM7 2h2v1h-2zM11 2h2v1h-2zM2 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM1 5h14v1h-14zM1 6h1v1h-1zM5 6h1v1h-1zM10 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM1 8h14v1h-14zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM5 12h6v1h-6z"/></svg><button type="button" data-set-lang="de" aria-pressed="false" lang="de">DE</button><button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button></div>
+      <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-pressed="false" aria-label="Light theme (Kanto Day)" title="Light theme (Kanto Day)"><svg class="px-ic ico-sun" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM2 2h1v1h-1zM7 2h2v1h-2zM13 2h1v1h-1zM3 3h1v1h-1zM12 3h1v1h-1zM6 4h4v1h-4zM5 5h6v1h-6zM4 6h8v1h-8zM1 7h2v1h-2zM4 7h8v1h-8zM13 7h2v1h-2zM1 8h2v1h-2zM4 8h8v1h-8zM13 8h2v1h-2zM4 9h8v1h-8zM5 10h6v1h-6zM6 11h4v1h-4zM3 12h1v1h-1zM12 12h1v1h-1zM2 13h1v1h-1zM7 13h2v1h-2zM13 13h1v1h-1zM7 14h2v1h-2z"/></svg><svg class="px-ic ico-moon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M6 1h4v1h-4zM4 2h3v1h-3zM3 3h3v1h-3zM2 4h3v1h-3zM2 5h3v1h-3zM1 6h3v1h-3zM1 7h3v1h-3zM1 8h3v1h-3zM1 9h3v1h-3zM13 9h1v1h-1zM2 10h3v1h-3zM12 10h2v1h-2zM2 11h5v1h-5zM10 11h3v1h-3zM3 12h9v1h-9zM5 13h6v1h-6z"/></svg></button>
+      <button type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 3h12v1h-12zM2 4h12v1h-12zM2 7h12v1h-12zM2 8h12v1h-12zM2 11h12v1h-12zM2 12h12v1h-12z"/></svg></button>
+      <a class="btn btn-primary btn-sm header-dl" href="download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="legacy" id="legacyNotice" role="status">
+  <div class="textbox">
+    <h2 class="mt0" data-i18n="idx.legacyTitle">THE TRACKER HAS MOVED</h2>
+    <p data-legacy-text data-i18n="idx.legacyRoom">You opened an old room link. The tracker now runs as a desktop app for Windows. Your data is safe: install the app and enter your room code there.</p>
+    <a class="more" href="download.html#umstieg" data-i18n="idx.legacyLink">How to move over</a>
+  </div>
+</div>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap">
+    <div>
+      <p class="kicker"><span class="led" aria-hidden="true"></span><span data-i18n="idx.kicker">VERSION 2.0.0-beta.4 · DESKTOP APP FOR WINDOWS</span></p>
+      <h1 id="heroTitle" data-i18n-html="idx.h1">The Soullink tracker <span class="hl">that plays along.</span></h1>
+      <p class="lead" data-i18n="idx.lead">Two players, one run: every change reaches your partner instantly. The tracker reads encounters straight from your emulator, knows every major battle from Gen 1 to 8 and serves your OBS overlay too.</p>
+      <ul class="hero-facts">
+        <li class="chip"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M1 1h14v1h-14zM1 2h1v1h-1zM6 2h1v1h-1zM15 2h1v1h-1zM1 3h1v1h-1zM3 3h2v1h-2zM6 3h1v1h-1zM8 3h6v1h-6zM15 3h1v1h-1zM1 4h1v1h-1zM3 4h2v1h-2zM6 4h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM1 6h1v1h-1zM6 6h1v1h-1zM8 6h6v1h-6zM15 6h1v1h-1zM1 7h6v1h-6zM15 7h1v1h-1zM1 8h1v1h-1zM6 8h1v1h-1zM8 8h2v1h-2zM11 8h2v1h-2zM15 8h1v1h-1zM1 9h1v1h-1zM3 9h2v1h-2zM6 9h1v1h-1zM15 9h1v1h-1zM1 10h1v1h-1zM6 10h1v1h-1zM8 10h6v1h-6zM15 10h1v1h-1zM1 11h1v1h-1zM6 11h1v1h-1zM15 11h1v1h-1zM1 12h15v1h-15z"/></svg><span data-i18n="idx.fact1">18 editions · Gen 1–8</span></li>
+        <li class="chip"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h1v1h-1zM13 2h1v1h-1zM1 3h1v1h-1zM5 3h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM1 4h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM7 5h2v1h-2zM12 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM6 6h4v1h-4zM12 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM6 7h4v1h-4zM12 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM7 8h2v1h-2zM12 8h1v1h-1zM15 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM14 10h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1z"/></svg><span data-i18n="idx.fact2">Auto-tracking GBA + DS</span></li>
+        <li class="chip"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h2v1h-2zM7 2h2v1h-2zM11 2h2v1h-2zM2 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM1 5h14v1h-14zM1 6h1v1h-1zM5 6h1v1h-1zM10 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM1 8h14v1h-14zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM5 12h6v1h-6z"/></svg><span data-i18n="idx.fact3">German & English</span></li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg" data-download href="download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-dl-label>Download for Windows</span></a>
+        <a class="btn btn-ghost btn-lg" href="download.html#installieren" data-i18n="idx.guide">Installation guide</a>
+        <a class="btn btn-ghost btn-lg btn-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="idx.heroDiscord">Join the beta Discord</span></a>
+      </div>
+      <p class="dl-meta" data-dl-meta>Version 2.0.0-beta.4 · Windows 10/11 (64-bit)</p>
+      <p class="dl-soon" data-i18n="idx.soon">The download goes live with the release of version 2.0.0-beta.4. You can already read the guide.</p>
+      <p class="dl-meta" data-i18n="idx.free">Free · open source · no account · no ads</p>
+    </div>
+    <figure class="device" role="img" data-i18n-attr="aria-label:idx.mockAria" aria-label="Recreated view of the app in the Kanto Night look: sidebar, level cap in the header, linked Pokémon per route and a suggestion from the emulator.">
+      <div class="app-window">
+        <div class="app-titlebar" aria-hidden="true"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M4 1h4v1h-4zM2 2h8v1h-8zM1 3h10v1h-10zM1 4h4v1h-4zM7 4h4v1h-4zM1 5h1v1h-1zM5 5h2v1h-2zM10 5h1v1h-1zM1 6h1v1h-1zM10 6h1v1h-1zM2 7h1v1h-1zM9 7h1v1h-1zM3 8h6v1h-6z"/></svg><span>JONIX SOULLINK TRACKER</span><span class="grow"></span><span class="wc"><i></i><i></i></span></div>
+        <div id="heroScreen">
+          <div class="app" aria-hidden="true">
+            <div class="app-side">
+              <div class="grp">RUN</div>
+              <div class="it"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 2h6v1h-6zM3 3h2v1h-2zM11 3h2v1h-2zM2 4h1v1h-1zM13 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM11 5h2v1h-2zM14 5h1v1h-1zM1 6h1v1h-1zM10 6h2v1h-2zM14 6h1v1h-1zM0 7h1v1h-1zM9 7h2v1h-2zM15 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM8 8h2v1h-2zM12 8h2v1h-2zM15 8h1v1h-1zM0 9h1v1h-1zM7 9h4v1h-4zM15 9h1v1h-1zM0 10h1v1h-1zM7 10h4v1h-4zM15 10h1v1h-1zM0 11h16v1h-16z"/></svg><span data-i18n="idx.mock.navCockpit">Cockpit</span></div>
+              <div class="it on"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M9 2h5v1h-5zM8 3h2v1h-2zM13 3h2v1h-2zM7 4h2v1h-2zM14 4h1v1h-1zM7 5h1v1h-1zM14 5h1v1h-1zM6 6h4v1h-4zM13 6h2v1h-2zM5 7h2v1h-2zM9 7h5v1h-5zM2 8h5v1h-5zM9 8h2v1h-2zM1 9h2v1h-2zM6 9h4v1h-4zM1 10h1v1h-1zM8 10h1v1h-1zM1 11h1v1h-1zM7 11h2v1h-2zM1 12h2v1h-2zM6 12h2v1h-2zM2 13h5v1h-5z"/></svg><span data-i18n="idx.mock.navLinks">Links</span><span class="n">12</span></div>
+              <div class="it"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M4 1h3v1h-3zM9 1h3v1h-3zM3 2h5v1h-5zM9 2h4v1h-4zM3 3h5v1h-5zM9 3h4v1h-4zM3 4h5v1h-5zM9 4h4v1h-4zM4 5h3v1h-3zM9 5h3v1h-3zM2 7h10v1h-10zM1 8h12v1h-12zM1 9h12v1h-12zM1 10h10v1h-10zM12 10h3v1h-3zM1 11h10v1h-10zM12 11h3v1h-3z"/></svg><span data-i18n="idx.mock.navTeam">Team</span></div>
+              <div class="it"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM4 2h8v1h-8zM3 3h10v1h-10zM3 4h4v1h-4zM9 4h4v1h-4zM3 5h2v1h-2zM11 5h2v1h-2zM3 6h4v1h-4zM9 6h4v1h-4zM3 7h4v1h-4zM9 7h4v1h-4zM3 8h4v1h-4zM9 8h4v1h-4zM3 9h10v1h-10zM3 10h10v1h-10zM3 11h10v1h-10zM2 12h12v1h-12zM1 13h14v1h-14z"/></svg><span data-i18n="idx.mock.navGrave">Graveyard</span><span class="n red">4</span></div>
+              <div class="grp" data-i18n="idx.mock.grpPlan">PLAN</div>
+              <div class="it"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M1 1h2v1h-2zM13 1h2v1h-2zM1 2h3v1h-3zM12 2h3v1h-3zM2 3h3v1h-3zM11 3h3v1h-3zM3 4h3v1h-3zM10 4h3v1h-3zM4 5h3v1h-3zM9 5h3v1h-3zM5 6h6v1h-6zM6 7h4v1h-4zM5 8h6v1h-6zM2 9h1v1h-1zM4 9h3v1h-3zM9 9h3v1h-3zM13 9h1v1h-1zM2 10h4v1h-4zM10 10h4v1h-4zM3 11h2v1h-2zM11 11h2v1h-2zM2 12h4v1h-4zM10 12h4v1h-4zM1 13h2v1h-2zM5 13h1v1h-1zM10 13h1v1h-1zM13 13h2v1h-2zM1 14h2v1h-2zM13 14h2v1h-2z"/></svg><span>Briefing</span></div>
+              <div class="it"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M10 1h5v1h-5zM10 2h5v1h-5zM10 3h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM5 6h1v1h-1zM5 7h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 9h1v1h-1zM2 10h3v1h-3zM10 10h1v1h-1zM1 11h5v1h-5zM9 11h1v1h-1zM1 12h5v1h-5zM7 12h1v1h-1zM2 13h3v1h-3zM3 14h1v1h-1z"/></svg><span data-i18n="idx.mock.navRoutes">Routes</span></div>
+              <div class="grp" data-i18n="idx.mock.grpConnect">CONNECT</div>
+              <div class="it"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h1v1h-1zM13 2h1v1h-1zM1 3h1v1h-1zM5 3h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM1 4h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM7 5h2v1h-2zM12 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM6 6h4v1h-4zM12 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM6 7h4v1h-4zM12 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM7 8h2v1h-2zM12 8h1v1h-1zM15 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM14 10h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1z"/></svg><span>LIVE</span><span class="n on">ON</span></div>
+              <div class="it"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M1 1h14v1h-14zM1 2h1v1h-1zM14 2h1v1h-1zM1 3h1v1h-1zM6 3h2v1h-2zM14 3h1v1h-1zM1 4h1v1h-1zM6 4h4v1h-4zM14 4h1v1h-1zM1 5h1v1h-1zM6 5h6v1h-6zM14 5h1v1h-1zM1 6h1v1h-1zM6 6h4v1h-4zM14 6h1v1h-1zM1 7h1v1h-1zM6 7h2v1h-2zM14 7h1v1h-1zM1 8h1v1h-1zM14 8h1v1h-1zM1 9h14v1h-14zM7 10h2v1h-2zM5 11h6v1h-6z"/></svg><span>Stream</span></div>
+            </div>
+            <div class="app-main">
+              <div class="app-top">
+                <div class="app-cap"><span class="lv"><small>CAP</small><b>21</b></span><span class="t" data-i18n="idx.mock.cap">Misty · Cerulean City Gym</span></div>
+                <span class="grow"></span>
+                <span class="app-live"><i></i>LIVE</span>
+                <span class="app-av p1">J</span><span class="app-av p2">M</span>
+              </div>
+              <div class="app-body">
+                <div class="app-h"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h4v1h-4zM6 2h2v1h-2zM10 2h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM5 4h4v1h-4zM10 4h1v1h-1zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h1v1h-1zM2 6h1v1h-1zM4 6h4v1h-4zM2 7h1v1h-1zM6 7h1v1h-1zM2 8h1v1h-1zM5 8h2v1h-2zM2 9h4v1h-4z"/></svg><span>LINKS</span><span class="sub" data-i18n="idx.mock.sub">12 routes · attempt 3</span></div>
+                <div class="app-rows">
+                  <div class="app-row team">
+                    <span class="route" data-i18n="idx.mock.r1">Route 1</span>
+                    <span class="mon"><i class="ball p1"></i><span class="nm" data-i18n="idx.mock.m1a">Flappy</span><span class="lvl">19</span></span>
+                    <span class="chain"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h4v1h-4zM6 2h2v1h-2zM10 2h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM5 4h4v1h-4zM10 4h1v1h-1zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h1v1h-1zM2 6h1v1h-1zM4 6h4v1h-4zM2 7h1v1h-1zM6 7h1v1h-1zM2 8h1v1h-1zM5 8h2v1h-2zM2 9h4v1h-4z"/></svg></span>
+                    <span class="mon"><i class="ball p2"></i><span class="nm" data-i18n="idx.mock.m1b">Rattata</span><span class="lvl">18</span></span>
+                    <span class="st"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M10 2h1v1h-1zM9 3h2v1h-2zM8 4h2v1h-2zM1 5h1v1h-1zM7 5h2v1h-2zM1 6h2v1h-2zM6 6h2v1h-2zM2 7h2v1h-2zM5 7h2v1h-2zM3 8h3v1h-3zM4 9h1v1h-1z"/></svg><span data-i18n="idx.mock.active">Alive</span></span>
+                  </div>
+                  <div class="app-row team">
+                    <span class="route" data-i18n="idx.mock.r2">Route 2</span>
+                    <span class="mon"><i class="ball p1"></i><span class="nm" data-i18n="idx.mock.m2a">Weedle</span><span class="lvl">16</span></span>
+                    <span class="chain"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h4v1h-4zM6 2h2v1h-2zM10 2h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM5 4h4v1h-4zM10 4h1v1h-1zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h1v1h-1zM2 6h1v1h-1zM4 6h4v1h-4zM2 7h1v1h-1zM6 7h1v1h-1zM2 8h1v1h-1zM5 8h2v1h-2zM2 9h4v1h-4z"/></svg></span>
+                    <span class="mon"><i class="ball p2"></i><span class="nm" data-i18n="idx.mock.m2b">Caterpie</span><span class="lvl">17</span></span>
+                    <span class="st"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M10 2h1v1h-1zM9 3h2v1h-2zM8 4h2v1h-2zM1 5h1v1h-1zM7 5h2v1h-2zM1 6h2v1h-2zM6 6h2v1h-2zM2 7h2v1h-2zM5 7h2v1h-2zM3 8h3v1h-3zM4 9h1v1h-1z"/></svg><span data-i18n="idx.mock.active">Alive</span></span>
+                  </div>
+                  <div class="app-row dead">
+                    <span class="route" data-i18n="idx.mock.r3">Viridian Forest</span>
+                    <span class="mon"><i class="ball dead"></i><span class="nm" data-i18n="idx.mock.m3a">Pikachu</span></span>
+                    <span class="chain"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h4v1h-4zM6 2h2v1h-2zM10 2h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM5 4h4v1h-4zM10 4h1v1h-1zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h1v1h-1zM2 6h1v1h-1zM4 6h4v1h-4zM2 7h1v1h-1zM6 7h1v1h-1zM2 8h1v1h-1zM5 8h2v1h-2zM2 9h4v1h-4z"/></svg></span>
+                    <span class="mon"><i class="ball dead"></i><span class="nm" data-i18n="idx.mock.m3b">Charmander</span></span>
+                    <span class="st dead"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 1h6v1h-6zM2 2h8v1h-8zM1 3h10v1h-10zM1 4h1v1h-1zM4 4h4v1h-4zM10 4h1v1h-1zM1 5h1v1h-1zM5 5h2v1h-2zM10 5h1v1h-1zM1 6h2v1h-2zM4 6h4v1h-4zM9 6h2v1h-2zM2 7h3v1h-3zM7 7h3v1h-3zM3 8h6v1h-6zM3 9h1v1h-1zM5 9h2v1h-2zM8 9h1v1h-1z"/></svg><span data-i18n="idx.mock.dead">Dead</span></span>
+                  </div>
+                  <div class="app-row open">
+                    <span class="route" data-i18n="idx.mock.r4">Route 22</span>
+                    <span class="mon"><i class="ball p1"></i><span class="nm" data-i18n="idx.mock.m4a">Nidoran♂</span><span class="lvl">8</span></span>
+                    <span class="chain"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h4v1h-4zM6 2h2v1h-2zM10 2h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM5 4h4v1h-4zM10 4h1v1h-1zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h1v1h-1zM2 6h1v1h-1zM4 6h4v1h-4zM2 7h1v1h-1zM6 7h1v1h-1zM2 8h1v1h-1zM5 8h2v1h-2zM2 9h4v1h-4z"/></svg></span>
+                    <span class="mon"><span class="nm" data-i18n="idx.mock.wait">waiting …</span></span>
+                    <span class="st open"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M4 3h4v1h-4zM3 4h6v1h-6zM3 5h6v1h-6zM3 6h6v1h-6zM4 7h4v1h-4z"/></svg><span data-i18n="idx.mock.open">Open</span></span>
+                  </div>
+                </div>
+                <div class="app-cards">
+                  <div class="app-stat ok"><b>7</b><span data-i18n="idx.mock.statActive">links alive</span></div>
+                  <div class="app-stat warn"><b>3</b><span data-i18n="idx.mock.statOpen">open</span></div>
+                  <div class="app-stat danger"><b>4</b><span data-i18n="idx.mock.statDead">dead · graveyard</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="app-toast"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h1v1h-1zM13 2h1v1h-1zM1 3h1v1h-1zM5 3h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM1 4h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM7 5h2v1h-2zM12 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM6 6h4v1h-4zM12 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM6 7h4v1h-4zM12 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM7 8h2v1h-2zM12 8h1v1h-1zM15 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM14 10h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1z"/></svg><div><b>LIVE · MGBA</b><span data-i18n="idx.mock.toast">A wild Drowzee appeared! Route 11 – add it?</span></div></div>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="funktionen" aria-labelledby="featTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h2v1h-2zM5 2h2v1h-2zM4 3h4v1h-4zM1 4h10v1h-10zM2 5h8v1h-8zM3 6h6v1h-6zM3 7h2v1h-2zM7 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2z"/></svg><span data-i18n="idx.featEyebrow">WHAT THE TRACKER DOES</span></span>
+      <h2 id="featTitle" data-i18n="idx.featTitle">Built for duos, streamers and hardcore Nuzlockers</h2>
+      <p data-i18n="idx.featLead">Everything a Soullink needs – and a few things you have been missing.</p>
+    </div>
+
+    <div class="spot" id="live-sync">
+      <div class="spot-text">
+        <div class="spot-ic" aria-hidden="true"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M4 1h3v1h-3zM3 2h5v1h-5zM11 2h3v1h-3zM3 3h5v1h-5zM10 3h5v1h-5zM3 4h5v1h-5zM10 4h5v1h-5zM4 5h3v1h-3zM10 5h5v1h-5zM11 6h3v1h-3zM1 7h9v1h-9zM0 8h11v1h-11zM12 8h3v1h-3zM0 9h11v1h-11zM12 9h4v1h-4zM0 10h11v1h-11zM12 10h4v1h-4zM0 11h11v1h-11zM12 11h4v1h-4z"/></svg></div>
+        <h3 data-i18n="idx.sp1t">Soullink as a duo – synced live</h3>
+        <p data-i18n="idx.sp1">One of you creates a room, the other enters the room code – done. From then on you share one save: catches, deaths, team and battle list show up on both PCs instantly.</p>
+        <ul class="ticks">
+          <li data-i18n="idx.sp1a">One pair per route – if one faints, its partner joins it in the graveyard</li>
+          <li data-i18n="idx.sp1b">You see whether your partner is online and where in the app they are</li>
+          <li data-i18n="idx.sp1c">Playing solo? Nuzlocke mode is streamlined for one player</li>
+        </ul>
+      </div>
+      <div class="spot-vis">
+        <a class="shot-crop" href="img/shots/app-links-en-night-1600.webp" data-lightbox="spots" style="--cx:244;--cy:128;--cw:976;--ch:610" data-i18n-attr="data-caption:idx.spot.syncCap" data-caption="Links: every change reaches your partner instantly"><img data-shot data-shot-w="1600" src="img/shots/app-links-en-night-1600.webp" width="1600" height="1000" loading="lazy" decoding="async" data-i18n-attr="alt:idx.spot.syncAlt" alt="Links view of the app: routes with one Pokémon each for Jonix and Maze, level and status, the editor of one route is open"></a>
+      </div>
+    </div>
+
+    <div class="spot flip" id="auto-tracking">
+      <div class="spot-text">
+        <div class="spot-ic" aria-hidden="true"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h12v1h-12zM2 2h1v1h-1zM13 2h1v1h-1zM2 3h1v1h-1zM4 3h8v1h-8zM13 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM4 6h8v1h-8zM13 6h1v1h-1zM2 7h1v1h-1zM13 7h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 10h12v1h-12zM3 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1z"/></svg></div>
+        <h3><span data-i18n="idx.sp2t">Auto-tracking for GBA and DS</span> <span class="pill pill-new" data-i18n="idx.newDs">NEW: DS</span></h3>
+        <p data-i18n="idx.sp2">A Lua script in the emulator detects wild encounters and catches and suggests them in the tracker. One click adds them – or auto mode takes care of it.</p>
+        <ul class="ticks">
+          <li data-i18n="idx.sp2a">GBA: mGBA 0.10+ with FireRed/LeafGreen (English version)</li>
+          <li data-i18n="idx.sp2b">DS: BizHawk 2.9+ (melonDS) with Diamond/Pearl/Platinum, HeartGold/SoulSilver, Black/White and Black 2/White 2</li>
+          <li data-i18n="idx.sp2c">No Node.js, no extra program – the bridge to the emulator runs inside the app</li>
+        </ul>
+        <p class="honest" data-i18n-html="idx.sp2honest"><b>To be honest:</b> DS tracking is still in beta. With German Black/White ROMs (including the sequels) the tracker cannot reliably tell wild Pokémon from trainer battles – so it briefly asks at every battle.</p>
+        <p><a class="more" href="help/ds-auto-tracking.html" data-i18n="idx.sp2link">Set up DS auto-tracking</a></p>
+      </div>
+      <div class="spot-vis">
+        <a class="shot-crop" href="img/shots/app-live-en-night-1600.webp" data-lightbox="spots" style="--cx:400;--cy:290;--cw:800;--ch:500" data-i18n-attr="data-caption:idx.spot.liveCap" data-caption="LIVE: an encounter from mGBA, one click adds it"><img data-shot data-shot-w="1600" src="img/shots/app-live-en-night-1600.webp" width="1600" height="1000" loading="lazy" decoding="async" data-i18n-attr="alt:idx.spot.liveAlt" alt="LIVE tab: dialog “A wild Drowzee appeared!” at Route 11, below it the list of suggestions"></a>
+        <div aria-hidden="true"><div class="mini">
+          <div class="mini-h"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h1v1h-1zM13 2h1v1h-1zM1 3h1v1h-1zM5 3h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM1 4h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM7 5h2v1h-2zM12 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM6 6h4v1h-4zM12 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM6 7h4v1h-4zM12 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM7 8h2v1h-2zM12 8h1v1h-1zM15 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM14 10h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1z"/></svg><span>LIVE</span><span class="grow"></span><span class="pill pill-ok" data-i18n="idx.mock.bridgeOn">BRIDGE ON</span></div>
+          <div class="emus">
+            <div class="emu"><b><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h12v1h-12zM2 2h1v1h-1zM13 2h1v1h-1zM2 3h1v1h-1zM4 3h8v1h-8zM13 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM4 6h8v1h-8zM13 6h1v1h-1zM2 7h1v1h-1zM13 7h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 10h12v1h-12zM3 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1z"/></svg>GBA</b><span data-i18n="idx.mock.emuGba">mGBA · FireRed / LeafGreen</span></div>
+            <div class="emu"><b><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h12v1h-12zM2 2h1v1h-1zM13 2h1v1h-1zM2 3h1v1h-1zM4 3h8v1h-8zM13 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM4 6h8v1h-8zM13 6h1v1h-1zM2 7h1v1h-1zM13 7h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 10h12v1h-12zM3 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1z"/></svg>DS <span class="pill pill-beta">BETA</span></b><span data-i18n="idx.mock.emuDs">BizHawk · Gen 4 and 5</span></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="spot" id="level-caps">
+      <div class="spot-text">
+        <div class="spot-ic" aria-hidden="true"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M1 1h14v1h-14zM1 2h14v1h-14zM11 4h3v1h-3zM11 5h3v1h-3zM7 6h3v1h-3zM11 6h3v1h-3zM7 7h3v1h-3zM11 7h3v1h-3zM3 8h3v1h-3zM7 8h3v1h-3zM11 8h3v1h-3zM3 9h3v1h-3zM7 9h3v1h-3zM11 9h3v1h-3zM3 10h3v1h-3zM7 10h3v1h-3zM11 10h3v1h-3zM3 11h3v1h-3zM7 11h3v1h-3zM11 11h3v1h-3zM3 12h3v1h-3zM7 12h3v1h-3zM11 12h3v1h-3z"/></svg></div>
+        <h3 data-i18n="idx.sp3t">Level caps you can rely on</h3>
+        <p data-i18n="idx.sp3">All 18 editions from Gen 1 to 8 come with their major battles – gym leaders, rivals, Elite Four and champions. Every list was checked twice against sources: levels from the game data, order from the story progression.</p>
+        <ul class="ticks">
+          <li data-i18n="idx.sp3a">Real badges of the region and a picture of your next opponent</li>
+          <li data-i18n="idx.sp3b">Briefing with the opponent team, matchups and chain risk – plus export to the damage calculator</li>
+          <li data-i18n="idx.sp3c">Rules with dupes, shiny and species clause, hard or soft cap and the primary type rule</li>
+        </ul>
+        <p><a class="more" href="help/badges-battle-lists.html" data-i18n="idx.sp3link">More about badges and battle lists</a></p>
+      </div>
+      <div class="spot-vis">
+        <a class="shot-crop" href="img/shots/app-briefing-en-night-1600.webp" data-lightbox="spots" style="--cx:560;--cy:128;--cw:1020;--ch:638" data-i18n-attr="data-caption:idx.spot.capsCap" data-caption="Briefing: cap, opponent team and chain risk"><img data-shot data-shot-w="1600" src="img/shots/app-briefing-en-night-1600.webp" width="1600" height="1000" loading="lazy" decoding="async" data-i18n-attr="alt:idx.spot.capsAlt" alt="Briefing for Misty: level cap 21, opponents Staryu and Starmie, chain risk for four links"></a>
+      </div>
+    </div>
+
+    <div class="spot flip" id="overlay">
+      <div class="spot-text">
+        <div class="spot-ic" aria-hidden="true"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M1 1h14v1h-14zM1 2h1v1h-1zM14 2h1v1h-1zM1 3h1v1h-1zM6 3h2v1h-2zM14 3h1v1h-1zM1 4h1v1h-1zM6 4h4v1h-4zM14 4h1v1h-1zM1 5h1v1h-1zM6 5h6v1h-6zM14 5h1v1h-1zM1 6h1v1h-1zM6 6h4v1h-4zM14 6h1v1h-1zM1 7h1v1h-1zM6 7h2v1h-2zM14 7h1v1h-1zM1 8h1v1h-1zM14 8h1v1h-1zM1 9h14v1h-14zM7 10h2v1h-2zM5 11h6v1h-6z"/></svg></div>
+        <h3><span data-i18n="idx.sp4t">OBS overlay 2.0 with run timer</span> <span class="pill pill-new" data-i18n="idx.new">NEW</span></h3>
+        <p data-i18n="idx.sp4">The overlay comes straight from the app: fullscreen layouts with cut-outs for game and cams, or single elements – in the new default style Clean Dark, plus GBA Pixel and Minimal.</p>
+        <ul class="ticks">
+          <li data-i18n="idx.sp4a">Shared run timer you can pause – also with a global shortcut</li>
+          <li data-i18n="idx.sp4b">Alerts for deaths, catches, shinies, evolutions, badges and new attempts</li>
+          <li data-i18n="idx.sp4c">Links, team, next battle, graveyard and badges as elements with fixed sizes</li>
+        </ul>
+        <p><a class="more" href="help/obs-overlay.html" data-i18n="idx.sp4link">Set up the overlay</a></p>
+      </div>
+      <div class="spot-vis">
+        <a class="shot r169" href="img/shots/ov-duo-clean-en-1600.webp" data-lightbox="spots" data-i18n-attr="data-caption:idx.spot.ovCap" data-caption="Overlay 2.0: duo layout, Clean Dark style"><img data-shot src="img/shots/ov-duo-clean-en-800.webp" srcset="img/shots/ov-duo-clean-en-800.webp 800w, img/shots/ov-duo-clean-en-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 560px" width="800" height="450" loading="lazy" decoding="async" data-i18n-attr="alt:idx.spot.ovAlt" alt="OBS overlay in the duo layout, Clean Dark style: two game screens, links, next battle, run timer and graveyard"></a>
+        <div class="ovl-layouts" aria-hidden="true"><span class="chip">Duo</span><span class="chip">Solo</span><span class="chip">DS</span><span class="chip" data-i18n="idx.mock.bar">Bar</span><span class="chip">Clean Dark</span><span class="chip">GBA-Pixel</span><span class="chip">Minimal</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="details" aria-labelledby="moreTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M6 2h4v1h-4zM6 3h4v1h-4zM6 4h4v1h-4zM6 5h4v1h-4zM2 6h12v1h-12zM2 7h12v1h-12zM2 8h12v1h-12zM6 9h4v1h-4zM6 10h4v1h-4zM6 11h4v1h-4zM6 12h4v1h-4z"/></svg><span data-i18n="idx.moreEyebrow">AND ALSO</span></span>
+      <h2 id="moreTitle" data-i18n="idx.moreTitle">The details that carry a run</h2>
+    </div>
+    <div class="feature-grid">
+      <article class="card feature scan"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M10 1h5v1h-5zM10 2h5v1h-5zM10 3h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM5 6h1v1h-1zM5 7h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 9h1v1h-1zM2 10h3v1h-3zM10 10h1v1h-1zM1 11h5v1h-5zM9 11h1v1h-1zM1 12h5v1h-5zM7 12h1v1h-1zM2 13h3v1h-3zM3 14h1v1h-1z"/></svg>
+        <h3><span data-i18n="idx.f1t">Encounters per route</span> <span class="pill pill-new" data-i18n="idx.new">NEW</span></h3>
+        <p data-i18n="idx.f1">What is still left here? Every location shows species, method, level and rate – lines you already used up (dupes) are greyed out.</p>
+      </article>
+      <article class="card feature scan"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M1 1h6v1h-6zM9 1h6v1h-6zM1 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM14 2h1v1h-1zM1 3h1v1h-1zM3 3h2v1h-2zM6 3h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM1 4h1v1h-1zM3 4h2v1h-2zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h2v1h-2zM14 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM14 5h1v1h-1zM1 6h6v1h-6zM9 6h6v1h-6zM1 8h6v1h-6zM9 8h6v1h-6zM1 9h1v1h-1zM6 9h1v1h-1zM9 9h1v1h-1zM11 9h2v1h-2zM14 9h1v1h-1zM1 10h1v1h-1zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM14 10h1v1h-1zM1 11h1v1h-1zM4 11h1v1h-1zM6 11h1v1h-1zM9 11h1v1h-1zM14 11h1v1h-1zM1 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM14 12h1v1h-1zM1 13h6v1h-6zM9 13h6v1h-6z"/></svg>
+        <h3><span data-i18n="idx.f2t">Primary type rule</span> <span class="pill pill-new" data-i18n="idx.new">NEW</span></h3>
+        <p data-i18n="idx.f2">The popular Soullink rule: no primary type twice in the shared team. The tracker warns you as soon as you add a Pokémon.</p>
+      </article>
+      <article class="card feature scan"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM4 2h8v1h-8zM3 3h10v1h-10zM3 4h4v1h-4zM9 4h4v1h-4zM3 5h2v1h-2zM11 5h2v1h-2zM3 6h4v1h-4zM9 6h4v1h-4zM3 7h4v1h-4zM9 7h4v1h-4zM3 8h4v1h-4zM9 8h4v1h-4zM3 9h10v1h-10zM3 10h10v1h-10zM3 11h10v1h-10zM2 12h12v1h-12zM1 13h14v1h-14z"/></svg>
+        <h3 data-i18n="idx.f3t">Death dialog & graveyard</h3>
+        <p data-i18n="idx.f3">Cause, killer, level: every loss is recorded and rests as a grave card in the graveyard.</p>
+      </article>
+      <article class="card feature scan"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h4v1h-4zM5 2h2v1h-2zM11 2h1v1h-1zM13 2h1v1h-1zM4 3h1v1h-1zM12 3h2v1h-2zM3 4h1v1h-1zM11 4h3v1h-3zM3 5h1v1h-1zM2 6h1v1h-1zM6 6h1v1h-1zM9 6h1v1h-1zM2 7h1v1h-1zM5 7h6v1h-6zM2 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM2 9h1v1h-1zM5 9h6v1h-6zM3 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM3 11h1v1h-1zM4 12h1v1h-1zM12 12h1v1h-1zM5 13h2v1h-2zM11 13h1v1h-1zM7 14h4v1h-4z"/></svg>
+        <h3 data-i18n="idx.f4t">Attempts & moments</h3>
+        <p data-i18n="idx.f4">Failed runs go to the archive, every catch, death and badge into the timeline – with undo for your own last action.</p>
+      </article>
+      <article class="card feature scan"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M1 1h14v1h-14zM1 2h1v1h-1zM6 2h1v1h-1zM15 2h1v1h-1zM1 3h1v1h-1zM3 3h2v1h-2zM6 3h1v1h-1zM8 3h6v1h-6zM15 3h1v1h-1zM1 4h1v1h-1zM3 4h2v1h-2zM6 4h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM1 6h1v1h-1zM6 6h1v1h-1zM8 6h6v1h-6zM15 6h1v1h-1zM1 7h6v1h-6zM15 7h1v1h-1zM1 8h1v1h-1zM6 8h1v1h-1zM8 8h2v1h-2zM11 8h2v1h-2zM15 8h1v1h-1zM1 9h1v1h-1zM3 9h2v1h-2zM6 9h1v1h-1zM15 9h1v1h-1zM1 10h1v1h-1zM6 10h1v1h-1zM8 10h6v1h-6zM15 10h1v1h-1zM1 11h1v1h-1zM6 11h1v1h-1zM15 11h1v1h-1zM1 12h15v1h-15z"/></svg>
+        <h3 data-i18n="idx.f5t">18 editions, German names</h3>
+        <p data-i18n="idx.f5">From Red/Blue to Sword/Shield, with forms and randomizer generations. “Glumanda” and “Charmander” lead to the same Pokémon.</p>
+      </article>
+      <article class="card feature scan"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 2h6v1h-6zM3 3h2v1h-2zM11 3h2v1h-2zM2 4h1v1h-1zM13 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM11 5h2v1h-2zM14 5h1v1h-1zM1 6h1v1h-1zM10 6h2v1h-2zM14 6h1v1h-1zM0 7h1v1h-1zM9 7h2v1h-2zM15 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM8 8h2v1h-2zM12 8h2v1h-2zM15 8h1v1h-1zM0 9h1v1h-1zM7 9h4v1h-4zM15 9h1v1h-1zM0 10h1v1h-1zM7 10h4v1h-4zM15 10h1v1h-1zM0 11h16v1h-16z"/></svg>
+        <h3 data-i18n="idx.f6t">Kanto Night & Kanto Day</h3>
+        <p data-i18n="idx.f6">A calm look with pixel icons, built for the second screen next to your emulator: dark by default, light at the push of a button.</p>
+      </article>
+      <article class="card feature scan"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M9 1h4v1h-4zM8 2h4v1h-4zM7 3h4v1h-4zM6 4h4v1h-4zM5 5h4v1h-4zM4 6h10v1h-10zM3 7h10v1h-10zM7 8h4v1h-4zM6 9h4v1h-4zM5 10h4v1h-4zM4 11h3v1h-3zM4 12h2v1h-2zM4 13h1v1h-1z"/></svg>
+        <h3 data-i18n="idx.f7t">Shortcuts</h3>
+        <p data-i18n="idx.f7">N adds a new route, ? shows all shortcuts. From inside your game, Ctrl+Alt+N brings the tracker to the front.</p>
+      </article>
+      <article class="card feature scan"><svg class="px-ic" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h12v1h-12zM2 2h1v1h-1zM13 2h1v1h-1zM2 3h1v1h-1zM4 3h8v1h-8zM13 3h1v1h-1zM2 4h1v1h-1zM4 4h8v1h-8zM13 4h1v1h-1zM2 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM13 6h1v1h-1zM2 7h1v1h-1zM4 7h2v1h-2zM7 7h2v1h-2zM10 7h2v1h-2zM13 7h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM4 9h2v1h-2zM7 9h2v1h-2zM10 9h2v1h-2zM13 9h1v1h-1zM2 10h1v1h-1zM4 10h2v1h-2zM7 10h2v1h-2zM10 10h2v1h-2zM13 10h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1zM2 12h12v1h-12z"/></svg>
+        <h3 data-i18n="idx.f8t">Catch calculator, types & Pokédex</h3>
+        <p data-i18n="idx.f8">Catch chance, type chart and Pokédex are built in – no switching to the browser mid-battle.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ansehen" aria-labelledby="showTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 3h6v1h-6zM3 4h2v1h-2zM11 4h2v1h-2zM2 5h1v1h-1zM7 5h2v1h-2zM13 5h1v1h-1zM1 6h1v1h-1zM6 6h4v1h-4zM14 6h1v1h-1zM0 7h1v1h-1zM6 7h4v1h-4zM15 7h1v1h-1zM1 8h1v1h-1zM6 8h4v1h-4zM14 8h1v1h-1zM2 9h1v1h-1zM7 9h2v1h-2zM13 9h1v1h-1zM3 10h2v1h-2zM11 10h2v1h-2zM5 11h6v1h-6z"/></svg><span data-i18n="idx.showEyebrow">HOW IT LOOKS</span></span>
+      <h2 id="showTitle" data-i18n="idx.showTitle">Screenshots & video</h2>
+      <p data-i18n="idx.showLead">Real pictures from the app (demo room) – click for the large view. The video follows with the release.</p>
+    </div>
+    <div class="shots" id="shotGrid" data-base=""></div>
+    <noscript><p data-i18n="idx.showNoscript">The gallery needs JavaScript.</p></noscript>
+    <p style="margin-top:24px"><a class="more" href="videos.html" data-i18n="idx.showMore">All videos</a></p>
+  </div>
+</section>
+
+<section class="section" id="soullink" aria-labelledby="howTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><svg class="px-ic" width="12" height="12" viewBox="0 0 12 12" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h4v1h-4zM6 2h2v1h-2zM10 2h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM5 4h4v1h-4zM10 4h1v1h-1zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h1v1h-1zM2 6h1v1h-1zM4 6h4v1h-4zM2 7h1v1h-1zM6 7h1v1h-1zM2 8h1v1h-1zM5 8h2v1h-2zM2 9h4v1h-4z"/></svg><span data-i18n="idx.howEyebrow">HOW SOULLINK WORKS</span></span>
+      <h2 id="howTitle" data-i18n="idx.howTitle">Two games. One soul per route.</h2>
+      <p data-i18n="idx.howLead">Soullink is a Nuzlocke for two. The tracker turns the rules into something you can see.</p>
+    </div>
+    <ol class="steps">
+      <li class="card step"><span class="num" aria-hidden="true">1</span>
+        <h3 data-i18n="idx.s1t">Create a room</h3>
+        <div class="chain-demo" aria-hidden="true"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM6 2h4v1h-4zM5 3h6v1h-6zM4 4h3v1h-3zM9 4h3v1h-3zM3 5h3v1h-3zM10 5h3v1h-3zM2 6h3v1h-3zM11 6h3v1h-3zM1 7h4v1h-4zM11 7h4v1h-4zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h2v1h-2zM6 9h4v1h-4zM11 9h2v1h-2zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM3 12h2v1h-2zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM3 13h11v1h-11z"/></svg><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M9 3h1v1h-1zM9 4h2v1h-2zM9 5h3v1h-3zM1 6h12v1h-12zM1 7h13v1h-13zM1 8h12v1h-12zM9 9h3v1h-3zM9 10h2v1h-2zM9 11h1v1h-1z"/></svg><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M4 1h3v1h-3zM3 2h5v1h-5zM11 2h3v1h-3zM3 3h5v1h-5zM10 3h5v1h-5zM3 4h5v1h-5zM10 4h5v1h-5zM4 5h3v1h-3zM10 5h5v1h-5zM11 6h3v1h-3zM1 7h9v1h-9zM0 8h11v1h-11zM12 8h3v1h-3zM0 9h11v1h-11zM12 9h4v1h-4zM0 10h11v1h-11zM12 10h4v1h-4zM0 11h11v1h-11zM12 11h4v1h-4z"/></svg></div>
+        <p data-i18n="idx.s1">One of you creates a room in the app and sends the room code to the partner. From now on you share one save – live.</p>
+      </li>
+      <li class="card step"><span class="num" aria-hidden="true">2</span>
+        <h3 data-i18n="idx.s2t">One pair per route</h3>
+        <div class="chain-demo" aria-hidden="true"><i class="ball p1"></i><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M9 2h5v1h-5zM8 3h2v1h-2zM13 3h2v1h-2zM7 4h2v1h-2zM14 4h1v1h-1zM7 5h1v1h-1zM14 5h1v1h-1zM6 6h4v1h-4zM13 6h2v1h-2zM5 7h2v1h-2zM9 7h5v1h-5zM2 8h5v1h-5zM9 8h2v1h-2zM1 9h2v1h-2zM6 9h4v1h-4zM1 10h1v1h-1zM8 10h1v1h-1zM1 11h1v1h-1zM7 11h2v1h-2zM1 12h2v1h-2zM6 12h2v1h-2zM2 13h5v1h-5z"/></svg><i class="ball p2"></i></div>
+        <p data-i18n="idx.s2">The first Pokémon each of you meets on a route belong together. Both caught? The chain locks into place.</p>
+      </li>
+      <li class="card step"><span class="num" aria-hidden="true">3</span>
+        <h3 data-i18n="idx.s3t">One falls, both fall</h3>
+        <div class="chain-demo broken" aria-hidden="true"><i class="ball p1"></i><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M4 1h8v1h-8zM2 2h12v1h-12zM1 3h14v1h-14zM1 4h14v1h-14zM1 5h3v1h-3zM7 5h2v1h-2zM12 5h3v1h-3zM1 6h2v1h-2zM7 6h2v1h-2zM13 6h2v1h-2zM1 7h2v1h-2zM7 7h2v1h-2zM13 7h2v1h-2zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM2 9h5v1h-5zM9 9h5v1h-5zM3 10h4v1h-4zM9 10h4v1h-4zM4 11h8v1h-8zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h1v1h-1zM4 13h8v1h-8z"/></svg><i class="ball p2"></i></div>
+        <p data-i18n="idx.s3">If a Pokémon faints, its partner joins it in the graveyard. The tracker shows both of you right away.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="anforderungen" aria-labelledby="reqTitle">
+  <div class="wrap split">
+    <div class="frame">
+      <h2 id="reqTitle" data-i18n="idx.reqTitle">System requirements</h2>
+      <ul class="req">
+        <li><b data-i18n="idx.req1k">SYSTEM</b><span data-i18n="idx.req1">Windows 10 or Windows 11, 64-bit</span></li>
+        <li><b data-i18n="idx.req2k">INTERNET</b><span data-i18n="idx.req2">for live sync with your partner and the Pokémon sprites</span></li>
+        <li><b data-i18n="idx.req3k">STORAGE</b><span data-i18n="idx.req3">about 500 MB of free disk space</span></li>
+        <li><b data-i18n="idx.req4k">AUTO-TRACKING</b><span data-i18n="idx.req4">optional: mGBA 0.10+ for FireRed/LeafGreen (English) or BizHawk 2.9+ for Gen 4/5 DS games (beta)</span></li>
+        <li><b data-i18n="idx.req5k">STREAMING</b><span data-i18n="idx.req5">optional: OBS Studio or Streamlabs with a browser source</span></li>
+        <li><b data-i18n="idx.req6k">MAC / LINUX</b><span data-i18n="idx.req6">not yet – maybe later</span></li>
+      </ul>
+    </div>
+    <div class="frame" id="fragen">
+      <h2 data-i18n="idx.faqTitle">Frequently asked questions</h2>
+      <details class="faq"><summary data-i18n="idx.q1">Why does Windows warn me during installation?</summary><div class="faq-body"><p data-i18n-html="idx.a1">Because the installer is not signed with a paid certificate – the tracker is a free hobby project. Click “More info” and then “Run anyway” to continue. <a href="download.html#smartscreen">Explained step by step here</a>. The source code is open: <a href="https://github.com/Jonix5/jonix-soullink-tracker" target="_blank" rel="noopener">GitHub</a>.</p></div></details>
+      <details class="faq"><summary data-i18n="idx.q2">Which games does auto-tracking recognize?</summary><div class="faq-body"><p data-i18n-html="idx.a2">With mGBA the English FireRed/LeafGreen. With BizHawk (beta) Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2 and White 2. You enter all other editions by hand. <a href="help/ds-auto-tracking.html">Details on languages and limits</a>.</p></div></details>
+      <details class="faq"><summary data-i18n="idx.q3">Does my partner need the app too?</summary><div class="faq-body"><p data-i18n-html="idx.a3">Yes. You both install the app and enter the same room code.</p></div></details>
+      <details class="faq"><summary data-i18n="idx.q4">Does the tracker cost anything?</summary><div class="faq-body"><p data-i18n-html="idx.a4">No. No subscription, no account, no ads. If you like it, buy me a coffee.</p></div></details>
+      <p><a class="more" href="help/faq.html" data-i18n="idx.faqMore">All questions in the help center</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ctaTitle">
+  <div class="wrap">
+    <div class="frame cta-band">
+      <h2 id="ctaTitle" data-i18n="idx.ctaTitle">Ready for your next run?</h2>
+      <p data-i18n="idx.ctaLead">Install, share the room code, start playing. The tracker does the rest.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg" data-download href="download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-dl-label>Download for Windows</span></a>
+        <a class="btn btn-lg" href="help/index.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h11v1h-11zM2 2h2v1h-2zM12 2h1v1h-1zM2 3h2v1h-2zM5 3h6v1h-6zM12 3h1v1h-1zM2 4h2v1h-2zM12 4h1v1h-1zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h1v1h-1zM2 6h2v1h-2zM12 6h1v1h-1zM2 7h2v1h-2zM5 7h4v1h-4zM12 7h1v1h-1zM2 8h2v1h-2zM12 8h1v1h-1zM2 9h2v1h-2zM12 9h1v1h-1zM2 10h11v1h-11zM2 11h2v1h-2zM13 11h1v1h-1zM3 12h11v1h-11z"/></svg><span data-i18n="idx.ctaHelp">Open the help center</span></a>
+      </div>
+      <p class="dl-meta" data-dl-meta>Version 2.0.0-beta.4 · Windows 10/11 (64-bit)</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+          <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+          <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+        </a>
+        <p data-i18n="foot.tagline">Free Soullink and Nuzlocke tracker for Windows. Made by a fan, for duos, streamers and everyone who does not let their Pokémon go that easily.</p>
+        <div class="foot-cta">
+          <a class="btn btn-primary btn-sm bmc" href="https://buymeacoffee.com/jonixsoullinktracker" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h4v1h-4zM10 2h4v1h-4zM1 3h6v1h-6zM9 3h6v1h-6zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h16v1h-16zM1 7h14v1h-14zM2 8h12v1h-12zM3 9h10v1h-10zM4 10h8v1h-8zM5 11h6v1h-6zM6 12h4v1h-4zM7 13h2v1h-2z"/></svg><span data-i18n="foot.coffee">Buy me a coffee</span></a>
+          <a class="btn btn-ghost btn-sm foot-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="foot.discord">Join the Discord</span></a>
+        </div>
+      </div>
+      <div>
+        <h2 data-i18n="foot.app">App</h2>
+        <ul>
+          <li><a href="download.html" data-i18n="foot.download">Download</a></li>
+          <li><a href="download.html#installieren" data-i18n="foot.install">Installation</a></li>
+          <li><a href="index.html#anforderungen" data-i18n="foot.req">System requirements</a></li>
+          <li><a href="changelog.html" data-i18n="foot.changelog">Changelog</a></li>
+          <li><a href="https://github.com/Jonix5/jonix-soullink-tracker" target="_blank" rel="noopener" data-i18n="foot.source">Source code (GitHub)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.help">Help</h2>
+        <ul>
+          <li><a href="help/index.html" data-i18n="foot.helpCenter">Help center</a></li>
+          <li><a href="help/faq.html" data-i18n="foot.faq">FAQ</a></li>
+          <li><a href="help/troubleshooting.html" data-i18n="foot.trouble">Troubleshooting</a></li>
+          <li><a href="videos.html" data-i18n="foot.videos">Videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.legal">Legal</h2>
+        <ul>
+          <li><a href="legal.html#impressum" data-i18n="foot.imprint">Imprint</a></li>
+          <li><a href="legal.html#datenschutz" data-i18n="foot.privacySite">Privacy (website)</a></li>
+          <li><a href="help/privacy.html" data-i18n="foot.privacyApp">Privacy (app)</a></li>
+          <li><a href="legal.html#fan-projekt" data-i18n="foot.fan">Fan project notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-legal"><span data-i18n="foot.disclaimer">Unofficial, non-commercial fan project. Pokémon and all related names are trademarks of Nintendo, Game Freak and The Pokémon Company. No affiliation with or endorsement by these rights holders.</span> © <span id="year">2026</span> Jonix</p>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="assets/site.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f633adc09846418798ad3b5c93a68918"}'></script>
+</body>
+</html>

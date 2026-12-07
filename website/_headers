@@ -1,0 +1,29 @@
+# Cloudflare Pages Header (https://developers.cloudflare.com/pages/configuration/headers/)
+# CSP: nur eigene Dateien (auch die Schriften liegen lokal unter /assets/fonts/), Cloudflare-Beacon;
+# YouTube-Frames erst nach Klick (youtube-nocookie.com). Keine Google Fonts.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self'; frame-ancestors 'self'
+
+# Test-Adressen von Cloudflare Pages nicht in Suchmaschinen (nur die eigene Domain soll gefunden werden)
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+/assets/*
+  Cache-Control: public, max-age=3600
+
+/img/*
+  Cache-Control: public, max-age=86400
+
+/config.js
+  Cache-Control: public, max-age=300
+
+# Übersetzungen ändern sich mit neuen Texten – kurz cachen, sonst sehen Wiederkehrer bis zu 4 h alte Texte
+/i18n.js
+  Cache-Control: public, max-age=300

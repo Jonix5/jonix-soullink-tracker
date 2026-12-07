@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.hObs.title">Setting up the OBS overlay & alerts – Jonix Soullink Tracker</title>
+<meta name="description" content="Set up the stream overlay for OBS or Streamlabs: fullscreen layouts with holes for games and cams (1920×1080), elements with fixed sizes, a run timer and alerts for deaths, catches and badges." data-i18n-attr="content:meta.hObs.desc">
+<link rel="canonical" href="https://jonix-soullinktracker.com/help/obs-overlay">
+<meta name="theme-color" content="#0f0e1a">
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jonix Soullink Tracker">
+<meta property="og:title" content="Setting up the OBS overlay & alerts – Jonix Soullink Tracker">
+<meta property="og:description" content="Set up the stream overlay for OBS or Streamlabs: fullscreen layouts with holes for games and cams (1920×1080), elements with fixed sizes, a run timer and alerts for deaths, catches and badges.">
+<meta property="og:url" content="https://jonix-soullinktracker.com/help/obs-overlay">
+<meta property="og:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jonix Soullink Tracker – desktop app for Windows">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Setting up the OBS overlay & alerts – Jonix Soullink Tracker">
+<meta name="twitter:description" content="Set up the stream overlay for OBS or Streamlabs: fullscreen layouts with holes for games and cams (1920×1080), elements with fixed sizes, a run timer and alerts for deaths, catches and badges.">
+<meta name="twitter:image" content="https://jonix-soullinktracker.com/img/og-image.png?v=2">
+<link rel="preload" href="../assets/fonts/pixelify-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/boot.js"></script>
+
+</head>
+<body data-category="stream">
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+      <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+      <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+    </a>
+    <nav class="nav" id="siteNav" data-i18n-attr="aria-label:nav.aria" aria-label="Main menu">
+      <a href="../index.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM6 2h4v1h-4zM5 3h6v1h-6zM4 4h3v1h-3zM9 4h3v1h-3zM3 5h3v1h-3zM10 5h3v1h-3zM2 6h3v1h-3zM11 6h3v1h-3zM1 7h4v1h-4zM11 7h4v1h-4zM3 8h2v1h-2zM11 8h2v1h-2zM3 9h2v1h-2zM6 9h4v1h-4zM11 9h2v1h-2zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM3 12h2v1h-2zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h2v1h-2zM3 13h11v1h-11z"/></svg><span data-i18n="nav.home">Home</span></a>
+      <a href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+      <a href="../help/index.html" aria-current="page"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 1h11v1h-11zM2 2h2v1h-2zM12 2h1v1h-1zM2 3h2v1h-2zM5 3h6v1h-6zM12 3h1v1h-1zM2 4h2v1h-2zM12 4h1v1h-1zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h1v1h-1zM2 6h2v1h-2zM12 6h1v1h-1zM2 7h2v1h-2zM5 7h4v1h-4zM12 7h1v1h-1zM2 8h2v1h-2zM12 8h1v1h-1zM2 9h2v1h-2zM12 9h1v1h-1zM2 10h11v1h-11zM2 11h2v1h-2zM13 11h1v1h-1zM3 12h11v1h-11z"/></svg><span data-i18n="nav.help">Help</span></a>
+      <a href="../videos.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 1h2v1h-2zM3 2h4v1h-4zM3 3h6v1h-6zM3 4h8v1h-8zM3 5h10v1h-10zM3 6h11v1h-11zM3 7h11v1h-11zM3 8h10v1h-10zM3 9h8v1h-8zM3 10h6v1h-6zM3 11h4v1h-4zM3 12h2v1h-2z"/></svg><span data-i18n="nav.videos">Videos</span></a>
+    <a class="nav-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="nav.discord">Discord</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="seg" role="group" aria-label="Sprache / Language"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h2v1h-2zM7 2h2v1h-2zM11 2h2v1h-2zM2 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM1 5h14v1h-14zM1 6h1v1h-1zM5 6h1v1h-1zM10 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM1 8h14v1h-14zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM3 11h2v1h-2zM7 11h2v1h-2zM11 11h2v1h-2zM5 12h6v1h-6z"/></svg><button type="button" data-set-lang="de" aria-pressed="false" lang="de">DE</button><button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button></div>
+      <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-pressed="false" aria-label="Light theme (Kanto Day)" title="Light theme (Kanto Day)"><svg class="px-ic ico-sun" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM2 2h1v1h-1zM7 2h2v1h-2zM13 2h1v1h-1zM3 3h1v1h-1zM12 3h1v1h-1zM6 4h4v1h-4zM5 5h6v1h-6zM4 6h8v1h-8zM1 7h2v1h-2zM4 7h8v1h-8zM13 7h2v1h-2zM1 8h2v1h-2zM4 8h8v1h-8zM13 8h2v1h-2zM4 9h8v1h-8zM5 10h6v1h-6zM6 11h4v1h-4zM3 12h1v1h-1zM12 12h1v1h-1zM2 13h1v1h-1zM7 13h2v1h-2zM13 13h1v1h-1zM7 14h2v1h-2z"/></svg><svg class="px-ic ico-moon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M6 1h4v1h-4zM4 2h3v1h-3zM3 3h3v1h-3zM2 4h3v1h-3zM2 5h3v1h-3zM1 6h3v1h-3zM1 7h3v1h-3zM1 8h3v1h-3zM1 9h3v1h-3zM13 9h1v1h-1zM2 10h3v1h-3zM12 10h2v1h-2zM2 11h5v1h-5zM10 11h3v1h-3zM3 12h9v1h-9zM5 13h6v1h-6z"/></svg></button>
+      <button type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 3h12v1h-12zM2 4h12v1h-12zM2 7h12v1h-12zM2 8h12v1h-12zM2 11h12v1h-12zM2 12h12v1h-12z"/></svg></button>
+      <a class="btn btn-primary btn-sm header-dl" href="../download.html"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M7 1h2v1h-2zM7 2h2v1h-2zM7 3h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM5 7h6v1h-6zM6 8h4v1h-4zM7 9h2v1h-2zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h2v1h-2zM12 11h2v1h-2zM2 12h12v1h-12z"/></svg><span data-i18n="nav.download">Download</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" data-i18n-attr="aria-label:common.crumbs" aria-label="Breadcrumbs">
+      <a href="../index.html" data-i18n="nav.home">Home</a><span aria-hidden="true">›</span>
+      <a href="../help/index.html"><span data-lang="de">Hilfezentrum</span><span data-lang="en" lang="en">Help center</span></a><span aria-hidden="true">›</span>
+      <span aria-current="page"><span data-lang="de">OBS-Overlay & Alerts einrichten</span><span data-lang="en" lang="en">Setting up the OBS overlay & alerts</span></span>
+    </nav>
+    <h1><span data-lang="de">OBS-Overlay & Alerts einrichten</span><span data-lang="en" lang="en">Setting up the OBS overlay & alerts</span></h1>
+    <p class="lead"><span data-lang="de">Dein Team live im Stream – aktualisiert sich von selbst, sobald ihr im Tracker etwas ändert.</span><span data-lang="en" lang="en">Your team live on stream – it updates by itself as soon as you change something in the tracker.</span></p>
+    
+  </div>
+</div>
+<div class="wrap layout">
+  <aside class="toc" data-i18n-attr="aria-label:help.tocAria" aria-label="Contents of this page">
+    <details open>
+      <summary class="toc-title" data-i18n="help.toc">CONTENTS</summary>
+      <ol id="tocList">
+        <li><a href="#vorbereitung"><span data-lang="de">In der App: der Streaming-Tab</span><span data-lang="en" lang="en">In the app: the Streaming tab</span></a></li>
+        <li><a href="#browser-quelle"><span data-lang="de">In OBS: Browser-Quelle anlegen</span><span data-lang="en" lang="en">In OBS: add a browser source</span></a></li>
+        <li><a href="#bausteine"><span data-lang="de">Einzelne Bausteine für eigene Layouts</span><span data-lang="en" lang="en">Single elements for your own layout</span></a></li>
+        <li><a href="#run-timer"><span data-lang="de">Run-Timer & Tode</span><span data-lang="en" lang="en">Run timer & deaths</span></a></li>
+        <li><a href="#alerts"><span data-lang="de">Alerts: Tod, Fang, Orden & mehr</span><span data-lang="en" lang="en">Alerts: death, catch, badge & more</span></a></li>
+        <li><a href="#sicherheit"><span data-lang="de">Raumcode nicht zeigen</span><span data-lang="en" lang="en">Don’t show your room code</span></a></li>
+        <li><a href="#alte-url"><span data-lang="de">Alte Overlay-Adressen</span><span data-lang="en" lang="en">Old overlay addresses</span></a></li>
+      </ol>
+    </details>
+  </aside>
+  <article class="frame prose" data-article="hObs">
+<!-- Abschnitt "Streaming-Tab" (Branch feat/stream-tab): beschreibt nur die Bedienung im Tab. Darstellung, Bausteine
+     und Alerts selbst stehen in den folgenden Abschnitten (Overlay 2.0). -->
+<section id="vorbereitung" data-keywords="Streaming Stream-Overlay Tab Komplett-Layout Baukasten Alerts Run-Timer Vorschau preview Layout Duo Solo Leiste Stil Clean Dark GBA-Pixel Minimal Farbe Kanto Hoenn Johto Neon Sprites Bildschirme URL kopieren copy In OBS ziehen drag 127.0.0.1 7788 OBS Größe size">
+<h2><span data-lang="de">In der App: der Streaming-Tab</span><span data-lang="en" lang="en">In the app: the Streaming tab</span></h2>
+<div data-lang="de">
+<p>Den Tab <b>Streaming</b> findest du in der Seitenleiste unter <b>VERBINDEN</b> (Seite <b>Stream</b>). Oben stehen vier Reiter: <b>Komplett-Layout</b>, <b>Baukasten</b>, <b>Alerts</b> und <b>Run-Timer</b>. In der App zeigt ein grüner Chip oben rechts, dass der Overlay-Server läuft (<code>127.0.0.1:7788</code>). Alle Einstellungen gelten nur für diesen PC und stecken in der kopierten URL – nach einer Änderung die URL in OBS neu einfügen.</p>
+<ol class="steps-list"><li><b>Komplett-Layout</b>: Links siehst du die <b>Live-Vorschau</b> in Originalgröße 1920×1080, verkleinert (der Maßstab steht oben links). Darunter wählst du den Hintergrund der Vorschau (Demo-Spiel, Grün, Transparent), spielst mit <b>Test-Alert abspielen</b> ein Beispiel ab oder öffnest die Vorschau im <b>Vollbild</b>.</li><li>Rechts wählst du das <b>Layout</b>: <b>Duo · 2 Cams</b> (beide Spiele, beide Cams, Links in der Mitte), <b>Solo · 1 Cam</b> (ein großes Spiel, für Nuzlocke oder die Sicht eines Partners), <b>Duo · DS</b> (je zwei DS-Bildschirme) oder <b>Nur Leiste</b> (Team und Run-Infos als Streifen unten, darüber durchsichtig). Dazu den <b>Stil</b>: <b>Clean Dark</b> (Standard, am besten lesbar), <b>GBA-Pixel</b> (Pixel-Schrift, Pixel-Ecken) oder <b>Minimal</b> (keine Flächen, nur Schrift mit Kontur – für eigene Hintergründe). Außerdem die <b>Farben</b> (Kanto, Hoenn, Johto, Neon oder „Eigene …“ mit drei Farbwählern für Spieler 1, Spieler 2 und Akzent), die <b>Sprites</b> (wie im Spiel, modern oder animiert) und die <b>Bildschirme</b> (GBA oder DS). Im Nuzlocke-Modus gibt es nur Solo und Nur Leiste.</li><li>Unter <b>OBS-Browserquelle</b> steht die fertige Adresse mit der Größe (1920 × 1080). <b>URL kopieren</b> legt sie in die Zwischenablage. Alternativ: Rechtsklick auf das Symbol im Infobereich › <b>Overlay-URL kopieren</b> (dieselbe Adresse).</li><li><b>Baukasten</b>: Jede Karte ist ein einzelner Baustein für eigene Szenen – mit Vorschau auf Grün, Größenangabe (z. B. 1272 × 168), kurzen Optionen (z. B. Spieler 1/2) und eigenen Knöpfen <b>URL</b> und <b>In OBS ziehen</b>. Die Zeile rechts unten (<code>element=…</code>) zeigt, was in der Adresse steckt.</li><li><b>Alerts</b>: welche Alerts erscheinen, Position von Fang/Shiny (über dem Spiel des Spielers oder Mitte), Dauer, Sound, Test-Knöpfe und die eigene Alerts-Quelle (1920 × 1080).</li><li><b>Run-Timer</b>: Zeit starten, pausieren und zurücksetzen – der Timer läuft im Raum für euch beide. Dazu die Schalter „Beim neuen Versuch automatisch neu starten“ und „Beim Sieg gegen den Champ anhalten“ und ob der Timer-Baustein nur die Tode dieses Versuchs oder auch alle Tode zeigt.</li></ol>
+<h3>In OBS ziehen</h3>
+<p>Statt zu kopieren kannst du den Knopf <b>In OBS ziehen</b> mit gedrückter Maustaste auf die Vorschau in OBS ziehen. OBS fragt einmal „URL hinzufügen?“ und legt nach „Ja“ eine Browser-Quelle an – mit passendem Namen, Breite und Höhe. Ein einfacher Klick auf den Knopf tut nichts außer einem Hinweis. Klappt das Ziehen nicht (z. B. mit Streamlabs Desktop), nimm <b>URL kopieren</b> und trag die Größe von der Karte ein.</p>
+<div class="note danger"><span class="note-t">WICHTIG</span><p><b>Die App muss laufen</b>, solange du streamst – das Overlay kommt direkt von ihr. Achtung: Standardmäßig <b>beendet das X die App</b> – und damit auch das Overlay. Damit sie nach dem X im Infobereich weiterläuft, schalte unter <b>Einstellungen › Desktop-App</b> „Beim Schließen in den Tray minimieren“ ein (<a href="settings.html#desktop-app">mehr dazu</a>). Minimieren reicht immer.</p></div>
+</div>
+<div data-lang="en" lang="en">
+<p>You find the <b>Streaming</b> tab in the sidebar under <b>CONNECT</b> (page <b>Stream</b>). At the top there are four sections: <b>Full layout</b>, <b>Building blocks</b>, <b>Alerts</b> and <b>Run timer</b>. In the app a green chip in the top right shows that the overlay server is running (<code>127.0.0.1:7788</code>). All settings only apply to this PC and are part of the copied URL – after a change, paste the URL into OBS again.</p>
+<ol class="steps-list"><li><b>Full layout</b>: on the left you see the <b>live preview</b> at its real size of 1920×1080, scaled down (the scale is shown in the top left). Below it you pick the preview background (demo game, green, transparent), play an example with <b>Play test alert</b> or open the preview in <b>fullscreen</b>.</li><li>On the right you choose the <b>layout</b>: <b>Duo · 2 cams</b> (both games, both cams, links in the middle), <b>Solo · 1 cam</b> (one big game, for Nuzlocke or one partner’s view), <b>Duo · DS</b> (two DS screens each) or <b>Bar only</b> (team and run info as a strip at the bottom, transparent above). Then the <b>style</b>: <b>Clean Dark</b> (default, easiest to read), <b>GBA pixel</b> (pixel font, pixel corners) or <b>Minimal</b> (no panels, only outlined text – for your own backgrounds). Plus the <b>colors</b> (Kanto, Hoenn, Johto, Neon or “Custom …” with three color pickers for player 1, player 2 and accent), the <b>sprites</b> (like the game, modern or animated) and the <b>screens</b> (GBA or DS). In Nuzlocke mode only Solo and Bar only are offered.</li><li>Under <b>OBS browser source</b> you find the finished address with its size (1920 × 1080). <b>Copy URL</b> puts it on the clipboard. Alternatively: right-click the notification area icon › <b>Copy overlay URL</b> (the same address).</li><li><b>Building blocks</b>: every card is a single block for your own scenes – with a preview on green, its size (e.g. 1272 × 168), short options (e.g. player 1/2) and its own <b>URL</b> and <b>Drag into OBS</b> buttons. The line in the bottom right (<code>element=…</code>) shows what is in the address.</li><li><b>Alerts</b>: which alerts appear, position of catch/shiny (above the player’s game or center), duration, sound, test buttons and the separate alerts source (1920 × 1080).</li><li><b>Run timer</b>: start, pause and reset the time – the timer runs in the room for both of you. Plus the switches “Restart automatically on a new attempt” and “Stop after beating the Champion” and whether the timer block shows only the deaths of this attempt or all deaths.</li></ol>
+<h3>Drag into OBS</h3>
+<p>Instead of copying you can hold the mouse button on <b>Drag into OBS</b> and drop it onto the preview in OBS. OBS asks “Add URL?” once and, after “Yes”, creates a browser source – with a fitting name, width and height. A simple click on the button only shows a hint. If dragging does not work (e.g. with Streamlabs Desktop), use <b>Copy URL</b> and enter the size from the card.</p>
+<div class="note danger"><span class="note-t">IMPORTANT</span><p><b>The app has to run</b> while you stream – the overlay comes straight from it. Careful: by default <b>the X quits the app</b> – and the overlay with it. To keep it running in the notification area after the X, turn on “Minimize to tray on close” under <b>Settings › Desktop app</b> (<a href="settings.html#desktop-app">more</a>). Minimizing always works.</p></div>
+</div>
+</section>
+<!-- Ende Abschnitt "Streaming-Tab" -->
+
+<section id="browser-quelle" data-keywords="OBS Browser-Quelle browser source Streamlabs 1920 1080 transparent URL einfügen paste Loch hole Spiel game capture Cam Reihenfolge order Skalierung Punkt point scaling pixelgenau 720 480 1200 800">
+<h2><span data-lang="de">In OBS: Browser-Quelle anlegen</span><span data-lang="en" lang="en">In OBS: add a browser source</span></h2>
+<div data-lang="de">
+<ol class="steps-list"><li>In OBS unter <b>Quellen</b> auf <b>+</b> klicken › <b>Browser</b> › Namen vergeben, z. B. „Soullink-Overlay“.</li><li>Bei <b>URL</b> die kopierte Adresse einfügen. Der Haken „Lokale Datei“ bleibt aus.</li><li><b>Breite 1920</b>, <b>Höhe 1080</b> eintragen und mit OK bestätigen.</li><li>Das Overlay hat <b>Löcher</b> für Spiel und Cams. Lege deine Spiel-Aufnahme und die Cams in der Quellenliste <b>unter</b> das Overlay und zieh sie in die Löcher. Die Rahmen liegen außen herum, nichts verdeckt das Spielbild.</li><li>Für ein scharfes Spielbild: Rechtsklick auf die Spiel-Aufnahme › <b>Skalierungsfilter › Punkt</b>.</li></ol>
+<figure class="help-shot"><a class="shot" href="../img/shots/app-stream-de-night-1600.webp" data-lightbox="help" data-caption="Der Stream-Tab: links die Vorschau, rechts Einstellungen und OBS-Adresse."><img data-shot src="../img/shots/app-stream-de-night-800.webp" srcset="../img/shots/app-stream-de-night-800.webp 800w, ../img/shots/app-stream-de-night-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="500" loading="lazy" decoding="async" alt="Stream-Tab: Live-Vorschau des Duo-Overlays, rechts Layout, Stil, Farben, Sprites und die OBS-Adresse mit den Knöpfen URL kopieren und In OBS ziehen"></a><figcaption>Der Stream-Tab: links die Vorschau, rechts Einstellungen und OBS-Adresse.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Layout</th><th>Loch für das Spiel</th><th>Loch für die Cam</th></tr></thead><tbody>
+<tr><td>Duo · 2 Cams</td><td>720 × 480 (GBA 3×), links bei x 24 / rechts bei x 1176, y 24</td><td>720 × 405 (16:9), y 580</td></tr>
+<tr><td>Solo · 1 Cam</td><td>1200 × 800 (GBA 5×) bei x 24, y 24</td><td>660 × 371 bei x 1236, y 24</td></tr>
+<tr><td>Duo · DS</td><td>je 2 × 512 × 384 (DS 2×) übereinander</td><td>427 × 240 unter den Bildschirmen</td></tr>
+<tr><td>Nur Leiste</td><td colspan="2">keine Löcher – der Streifen liegt unten (ab y 876), darüber ist alles durchsichtig</td></tr>
+</tbody></table></div>
+<p><b>Streamlabs Desktop</b>: genauso über „Quelle hinzufügen“ › „Browserquelle“.</p>
+<div class="note tip"><span class="note-t">OVERLAY ZEIGT ALTEN STAND?</span><p>Rechtsklick auf die Quelle › <b>Aktualisieren</b> (bzw. in den Eigenschaften „Cache der aktuellen Seite aktualisieren“).</p></div>
+</div>
+<div data-lang="en" lang="en">
+<ol class="steps-list"><li>In OBS click <b>+</b> under <b>Sources</b> › <b>Browser</b> › give it a name, e.g. “Soullink overlay”.</li><li>Paste the copied address into <b>URL</b>. Leave “Local file” unticked.</li><li>Enter <b>width 1920</b> and <b>height 1080</b> and confirm with OK.</li><li>The overlay has <b>holes</b> for the games and cams. Put your game capture and cams <b>below</b> the overlay in the source list and drag them into the holes. The frames sit around them, nothing covers the game.</li><li>For a crisp game picture: right-click the game capture › <b>Scale filtering › Point</b>.</li></ol>
+<figure class="help-shot"><a class="shot" href="../img/shots/app-stream-en-night-1600.webp" data-lightbox="help" data-caption="The Stream tab: preview on the left, settings and OBS address on the right."><img data-shot src="../img/shots/app-stream-en-night-800.webp" srcset="../img/shots/app-stream-en-night-800.webp 800w, ../img/shots/app-stream-en-night-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="500" loading="lazy" decoding="async" alt="Stream tab: live preview of the duo overlay, on the right layout, style, colours, sprites and the OBS address with the buttons Copy URL and Drag into OBS"></a><figcaption>The Stream tab: preview on the left, settings and OBS address on the right.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Layout</th><th>Hole for the game</th><th>Hole for the cam</th></tr></thead><tbody>
+<tr><td>Duo · 2 cams</td><td>720 × 480 (GBA 3×), left at x 24 / right at x 1176, y 24</td><td>720 × 405 (16:9), y 580</td></tr>
+<tr><td>Solo · 1 cam</td><td>1200 × 800 (GBA 5×) at x 24, y 24</td><td>660 × 371 at x 1236, y 24</td></tr>
+<tr><td>Duo · DS</td><td>2 × 512 × 384 each (DS 2×), stacked</td><td>427 × 240 below the screens</td></tr>
+<tr><td>Bar only</td><td colspan="2">no holes – the strip sits at the bottom (from y 876), everything above is transparent</td></tr>
+</tbody></table></div>
+<p><b>Streamlabs Desktop</b>: same thing via “Add source” › “Browser Source”.</p>
+<div class="note tip"><span class="note-t">OVERLAY SHOWS AN OLD STATE?</span><p>Right-click the source › <b>Refresh</b> (or “Refresh cache of current page” in its properties).</p></div>
+</div>
+</section>
+
+<section id="bausteine" data-keywords="Bausteine elements Team-Links Links-Säule Nächster Kampf next battle Cap Run-Timer HUD Friedhof graveyard Orden badges Namensschild name plate Run-Info Momente moments Rahmen frame Größe size eigenes Layout">
+<h2><span data-lang="de">Einzelne Bausteine für eigene Layouts</span><span data-lang="en" lang="en">Single elements for your own layout</span></h2>
+<div data-lang="de">
+<p>Für eigene Szenen gibt es Bausteine mit festen Maßen. Jeder hat eine eigene URL: pro Baustein eine Browser-Quelle in genau der angegebenen Größe anlegen und frei platzieren. Der Hintergrund ist durchsichtig.</p>
+<div class="table-wrap"><table><thead><tr><th>Baustein</th><th>Größe</th><th>Inhalt</th></tr></thead><tbody>
+<tr><td>Team-Links</td><td>1272 × 168 (hochkant 408 × 644)</td><td>die 6 Links im Team: eigenes Pokémon groß, Partner klein, Spitzname und Level</td></tr>
+<tr><td>Nächster Kampf</td><td>512 × 228 (ohne Orden 512 × 156, hochkant 256 × 288)</td><td>Trainerbild, Name, Ort, Gegner-Level, Level-Cap, Orden</td></tr>
+<tr><td>Run-Timer + Tode</td><td>512 × 112 (mit Versuch 660 × 112)</td><td>Laufzeit, Tode dieses Versuchs und über alle Versuche</td></tr>
+<tr><td>HUD hochkant</td><td>256 × 288</td><td>Run-Zeit, Versuch, Tode, Rekord</td></tr>
+<tr><td>Friedhof</td><td>296 × 220 (quer 320 × 64)</td><td>Zähler und die letzten gefallenen Links</td></tr>
+<tr><td>Orden</td><td>520 × 64</td><td>die echten Orden der Edition, der nächste pulsiert</td></tr>
+<tr><td>Namensschild</td><td>540 × 56</td><td>Name, Fänge, verschuldete Tode (Spieler 1 oder 2, auch gespiegelt)</td></tr>
+<tr><td>Run-Info</td><td>720 × 72 (mit Rekord 900 × 72)</td><td>SOULLINK/NUZLOCKE, Versuch, Edition</td></tr>
+<tr><td>Momente</td><td>1000 × 64</td><td>die letzten drei Ereignisse</td></tr>
+<tr><td>Rahmen</td><td>frei</td><td>nur der Rahmen in Spielerfarbe um einen eigenen Ausschnitt</td></tr>
+</tbody></table></div>
+<p>Im Nuzlocke-Modus fehlen die Teile für Spieler 2.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>For your own scenes there are elements with fixed sizes. Each has its own URL: add one browser source per element in exactly the given size and place it freely. The background is transparent.</p>
+<div class="table-wrap"><table><thead><tr><th>Element</th><th>Size</th><th>Content</th></tr></thead><tbody>
+<tr><td>Team links</td><td>1272 × 168 (tall 408 × 644)</td><td>the 6 links in the team: own Pokémon big, partner small, nickname and level</td></tr>
+<tr><td>Next battle</td><td>512 × 228 (without badges 512 × 156, tall 256 × 288)</td><td>trainer picture, name, place, enemy levels, level cap, badges</td></tr>
+<tr><td>Run timer + deaths</td><td>512 × 112 (with attempt 660 × 112)</td><td>run time, deaths this attempt and across all attempts</td></tr>
+<tr><td>HUD (tall)</td><td>256 × 288</td><td>run time, attempt, deaths, record</td></tr>
+<tr><td>Graveyard</td><td>296 × 220 (wide 320 × 64)</td><td>counter and the latest fallen links</td></tr>
+<tr><td>Badges</td><td>520 × 64</td><td>the real badges of the edition, the next one pulses</td></tr>
+<tr><td>Name plate</td><td>540 × 56</td><td>name, catches, deaths caused (player 1 or 2, also mirrored)</td></tr>
+<tr><td>Run info</td><td>720 × 72 (with record 900 × 72)</td><td>SOULLINK/NUZLOCKE, attempt, edition</td></tr>
+<tr><td>Moments</td><td>1000 × 64</td><td>the last three events</td></tr>
+<tr><td>Frame</td><td>free</td><td>only the frame in the player color around your own crop</td></tr>
+</tbody></table></div>
+<p>In Nuzlocke mode the player 2 parts are left out.</p>
+</div>
+</section>
+
+<section id="run-timer" data-keywords="Run-Timer Timer Laufzeit run time Pause Weiter resume Reset Strg+Alt+P Ctrl+Alt+P Tode deaths gesamt total Versuch attempt Champ">
+<h2><span data-lang="de">Run-Timer & Tode</span><span data-lang="en" lang="en">Run timer & deaths</span></h2>
+<div data-lang="de">
+<p>Der <b>Run-Timer</b> gehört zum Raum: Beide Spieler sehen dieselbe Zeit, im Tracker und im Overlay. Neben der Zeit stehen die Tode dieses Versuchs und über alle Versuche.</p>
+<ul><li><b>Pause/Weiter</b> und <b>Zurücksetzen</b> im Streaming-Tab. In der Desktop-App geht Pause/Weiter auch mit dem globalen Kürzel <kbd>Strg</kbd>+<kbd>Alt</kbd>+<kbd>P</kbd>, während du spielst (änderbar unter <a href="settings.html#desktop-app">Einstellungen › Desktop-App</a>).</li><li>Beim <b>neuen Versuch</b> startet der Timer automatisch von vorn, beim <b>Sieg gegen den Champ</b> hält er an. Beides lässt sich abschalten.</li><li>Drücken beide gleichzeitig, gilt die zuletzt gedrückte Aktion.</li><li>Wurde der Timer noch nie benutzt, schätzt das Overlay die Zeit ab dem Start des Versuchs und schreibt „ca.“ davor.</li></ul>
+</div>
+<div data-lang="en" lang="en">
+<p>The <b>run timer</b> belongs to the room: both players see the same time, in the tracker and in the overlay. Next to the time you see the deaths of this attempt and across all attempts.</p>
+<ul><li><b>Pause/resume</b> and <b>reset</b> in the Streaming tab. In the desktop app pause/resume also works with the global shortcut <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>P</kbd> while you play (change it under <a href="settings.html#desktop-app">Settings › Desktop app</a>).</li><li>On a <b>new attempt</b> the timer starts over by itself, on the <b>win against the champion</b> it stops. Both can be turned off.</li><li>If both of you press at the same time, the last action wins.</li><li>If the timer was never used, the overlay estimates the time from the start of the attempt and puts “approx.” in front.</li></ul>
+</div>
+</section>
+
+<section id="alerts" data-keywords="Alerts Einblendung Fang catch Tod death Orden badge Shiny Entwicklung evolution Run-Ende run over Kleinkram Test element=alerts Sound Dauer duration Vorschau preview Position">
+<h2><span data-lang="de">Alerts: Tod, Fang, Orden & mehr</span><span data-lang="en" lang="en">Alerts: death, catch, badge & more</span></h2>
+<div data-lang="de">
+<p>Der Baustein <b>Alerts</b> spielt jedes neue Ereignis eures Raums ab – egal welcher Spieler es ausgelöst hat. Die Alerts decken das Spiel nur so weit wie nötig ab:</p>
+<figure class="help-shot"><a class="shot r169" href="../img/shots/ov-alert-death-de-1600.webp" data-lightbox="help" data-caption="So sieht der Tod-Alert im Duo-Layout (Clean Dark) aus."><img data-shot src="../img/shots/ov-alert-death-de-800.webp" srcset="../img/shots/ov-alert-death-de-800.webp 800w, ../img/shots/ov-alert-death-de-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="450" loading="lazy" decoding="async" alt="Tod-Alert im Overlay: schwarze Balken oben und unten, dunkles Bild, in der Mitte die Karte „Link gefallen · Tod #4“ mit beiden Pokémon in Grau und der Ursache Volltreffer"></a><figcaption>So sieht der Tod-Alert im Duo-Layout (Clean Dark) aus.</figcaption></figure>
+<ul><li><b>Tod</b>: ein kurzer Kino-Moment – schwarze Balken oben und unten, das Bild wird dunkler, in der Mitte eine Karte mit beiden Pokémon (sie werden grau), Route, Ursache und Gegner.</li><li><b>Fang</b> und <b>Shiny</b>: eine Karte unten <b>über dem Spiel des Spielers</b>, der gefangen hat, mit Art, Route und dem verlinkten Partner. Shinys bekommen eine Gold-Kante und Funkeln.</li><li><b>Orden</b>: oben mittig mit dem echten Orden, Zähler (z. B. 3/8), besiegtem Gegner und neuem Level-Cap. Bei Rivalen und Top Vier heißt es „Sieg“.</li><li><b>Entwicklung</b>, <b>Run-Ende</b> und <b>Kleinkram</b> (Run-Start, Wiederbelebung, Notizen) im selben Kartenstil.</li></ul>
+<ol class="steps-list"><li>Im Streaming-Tab einstellen, welche Alerts erscheinen, wie lange und ob mit Ton, und die <b>Alerts-URL</b> kopieren (enthält <code>element=alerts</code>). Die Einstellungen stecken in der URL – nach einer Änderung neu kopieren.</li><li>In OBS eine eigene Browser-Quelle in 1920×1080 anlegen und <b>ganz oben</b> in der Quellenliste platzieren.</li><li>Mit den <b>Test</b>-Knöpfen einen Beispiel-Alert mit Pokémon aus eurem Raum auslösen und die Position prüfen. Im Raum wird dabei nichts gespeichert.</li></ol>
+<p>Kommen mehrere Ereignisse auf einmal, laufen sie nacheinander. Ein versehentlich ab- und wieder angehakter Fang erscheint nicht doppelt.</p>
+<div class="note tip"><span class="note-t">TON IN OBS</span><p>Hast du den Ton eingeschaltet, aktiviere in den Eigenschaften der Browser-Quelle „Audio über OBS steuern“, damit du die Lautstärke im Mixer regeln kannst. Andere Töne der App (z. B. Dialog- und Klick-Töne) landen nie im Stream.</p></div>
+</div>
+<div data-lang="en" lang="en">
+<p>The <b>Alerts</b> element plays every new event of your room – no matter which player triggered it. The alerts only cover as much of the game as needed:</p>
+<figure class="help-shot"><a class="shot r169" href="../img/shots/ov-alert-death-en-1600.webp" data-lightbox="help" data-caption="This is the death alert in the duo layout (Clean Dark)."><img data-shot src="../img/shots/ov-alert-death-en-800.webp" srcset="../img/shots/ov-alert-death-en-800.webp 800w, ../img/shots/ov-alert-death-en-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="800" height="450" loading="lazy" decoding="async" alt="Death alert in the overlay: black bars at the top and bottom, darkened picture, in the middle the card “Link fallen · Death #4” with both Pokémon in grey and the cause critical hit"></a><figcaption>This is the death alert in the duo layout (Clean Dark).</figcaption></figure>
+<ul><li><b>Death</b>: a short cinema moment – black bars top and bottom, the picture darkens, a card in the middle with both Pokémon (they turn grey), route, cause and opponent.</li><li><b>Catch</b> and <b>shiny</b>: a card at the bottom <b>above the game of the player</b> who caught it, with species, route and the linked partner. Shinies get a gold edge and sparkles.</li><li><b>Badge</b>: at the top centre with the real badge, a counter (e.g. 3/8), the defeated opponent and the new level cap. For rivals and the Elite Four it says “Victory”.</li><li><b>Evolution</b>, <b>run over</b> and <b>small stuff</b> (run start, revives, notes) in the same card style.</li></ul>
+<ol class="steps-list"><li>In the Streaming tab choose which alerts appear, how long and whether with sound, and copy the <b>alerts URL</b> (it contains <code>element=alerts</code>). The settings are part of the URL – copy it again after a change.</li><li>Add a separate 1920×1080 browser source in OBS and put it <b>at the very top</b> of the source list.</li><li>Use the <b>test</b> buttons to trigger a sample alert with Pokémon from your room and check the position. Nothing is saved to the room.</li></ol>
+<p>If several events arrive at once, they play one after another. A catch that is accidentally unticked and ticked again does not show up twice.</p>
+<div class="note tip"><span class="note-t">SOUND IN OBS</span><p>If you turned on sound, enable “Control audio via OBS” in the browser source properties so you can set the volume in the mixer. Other app sounds (e.g. a buzz from your partner) never end up on stream.</p></div>
+</div>
+</section>
+
+<section id="sicherheit" data-keywords="Sicherheit security Raumcode room code geheim secret">
+<h2><span data-lang="de">Raumcode nicht zeigen</span><span data-lang="en" lang="en">Don’t show your room code</span></h2>
+<div data-lang="de">
+<p>Die Overlay-Adresse enthält euren Raumcode. Blende die OBS-Eigenschaften nicht im Stream ein und poste die Adresse nirgends öffentlich – wer den Code kennt, kann euren Raum öffnen.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>The overlay address contains your room code. Don’t show the OBS properties on stream and don’t post the address publicly – anyone who knows the code can open your room.</p>
+</div>
+</section>
+
+<section id="alte-url" data-keywords="alte URL old address Browser-Version Umstieg zweiter PC second PC fullscreen gba modern compact sidebar">
+<h2><span data-lang="de">Alte Overlay-Adressen</span><span data-lang="en" lang="en">Old overlay addresses</span></h2>
+<div data-lang="de">
+<p>Overlay-Adressen aus früheren App-Versionen (z. B. mit <code>layout=fullscreen</code> oder <code>style=gba</code>) laufen weiter und bekommen automatisch das neue Aussehen: Vollbild wird zu Duo, Kompakt/Leiste/Seitenleiste zu Nur Leiste, OG Gameboy zu GBA-Pixel, Modern zu Clean Dark, Nackt zu Minimal. Wer die neuen Löcher für Spiel und Cam nutzen will, kopiert die URL einfach neu.</p>
+<p>Adressen aus der alten Browser-Version (<code>https://jonix-soullinktracker.com/…?overlay=1…</code>) funktionieren nicht mehr. Die Quelle bleibt dann durchsichtig und zeigt unten links nur den kleinen Hinweis „OVERLAY-ADRESSE VERALTET“. Ersetze die Adresse in OBS einfach durch die neue aus der App. Mehrere OBS-PCs? Das Overlay ist nur auf dem PC erreichbar, auf dem die App läuft.</p>
+</div>
+<div data-lang="en" lang="en">
+<p>Overlay addresses from earlier app versions (e.g. with <code>layout=fullscreen</code> or <code>style=gba</code>) keep working and get the new look automatically: fullscreen becomes Duo, compact/bar/sidebar become Bar only, OG Gameboy becomes GBA pixel, Modern becomes Clean Dark, Bare becomes Minimal. To use the new holes for game and cam, simply copy the URL again.</p>
+<p>Addresses from the old browser version (<code>https://jonix-soullinktracker.com/…?overlay=1…</code>) no longer work. The source then stays transparent and only shows the small notice “OVERLAY ADDRESS OUTDATED” in the bottom left corner. Simply replace the address in OBS with the new one from the app. Streaming from a second PC? The overlay can only be reached on the PC where the app runs.</p>
+</div>
+</section>
+
+    <div class="helpful" data-helpful="hObs">
+      <span class="q" data-i18n="help.helpful">Was this helpful?</span>
+      <button type="button" class="btn btn-sm" data-vote="yes" aria-pressed="false" data-i18n="help.yes">Yes</button>
+      <button type="button" class="btn btn-sm btn-ghost" data-vote="no" aria-pressed="false" data-i18n="help.no">No</button>
+      <span class="thanks" hidden aria-live="polite"></span>
+    </div>
+
+    <nav class="related" data-i18n-attr="aria-label:help.relatedAria" aria-label="Related articles">
+      <h2 class="h-related" data-i18n="help.related">Related articles</h2>
+      <ul>
+        <li><a href="auto-tracking-mgba.html"><span data-lang="de">Auto-Tracking mit mGBA</span><span data-lang="en" lang="en">Auto-tracking with mGBA</span></a></li>
+        <li><a href="troubleshooting.html#overlay-leer"><span data-lang="de">Overlay bleibt leer</span><span data-lang="en" lang="en">Overlay stays empty</span></a></li>
+        <li><a href="privacy.html"><span data-lang="de">Datenschutz & Raumcode</span><span data-lang="en" lang="en">Privacy & room code</span></a></li>
+      </ul>
+    </nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html" data-i18n-attr="aria-label:common.homeAria" aria-label="Jonix Soullink Tracker – home">
+          <svg class="px-ic brand-ball" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M5 1h6v1h-6zM3 2h10v1h-10zM2 3h12v1h-12zM2 4h12v1h-12zM1 5h6v1h-6zM9 5h6v1h-6zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h2v1h-2zM6 7h1v1h-1zM9 7h1v1h-1zM13 7h2v1h-2zM1 8h1v1h-1zM7 8h2v1h-2zM14 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM2 11h2v1h-2zM12 11h2v1h-2zM3 12h3v1h-3zM10 12h3v1h-3zM5 13h6v1h-6z"/></svg>
+          <span class="brand-text"><b>SOULLINK</b><span>TRACKER · BY JONIX</span></span>
+        </a>
+        <p data-i18n="foot.tagline">Free Soullink and Nuzlocke tracker for Windows. Made by a fan, for duos, streamers and everyone who does not let their Pokémon go that easily.</p>
+        <div class="foot-cta">
+          <a class="btn btn-primary btn-sm bmc" href="https://buymeacoffee.com/jonixsoullinktracker" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M2 2h4v1h-4zM10 2h4v1h-4zM1 3h6v1h-6zM9 3h6v1h-6zM0 4h16v1h-16zM0 5h16v1h-16zM0 6h16v1h-16zM1 7h14v1h-14zM2 8h12v1h-12zM3 9h10v1h-10zM4 10h8v1h-8zM5 11h6v1h-6zM6 12h4v1h-4zM7 13h2v1h-2z"/></svg><span data-i18n="foot.coffee">Buy me a coffee</span></a>
+          <a class="btn btn-ghost btn-sm foot-discord" href="https://discord.gg/UNgnDh2gf7" target="_blank" rel="noopener"><svg class="px-ic" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false" aria-hidden="true"><path fill="currentColor" d="M3 3h3v1h-3zM10 3h3v1h-3zM2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h3v1h-3zM6 7h4v1h-4zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h5v1h-5zM11 12h5v1h-5zM1 13h3v1h-3zM12 13h3v1h-3z"/></svg><span data-i18n="foot.discord">Join the Discord</span></a>
+        </div>
+      </div>
+      <div>
+        <h2 data-i18n="foot.app">App</h2>
+        <ul>
+          <li><a href="../download.html" data-i18n="foot.download">Download</a></li>
+          <li><a href="../download.html#installieren" data-i18n="foot.install">Installation</a></li>
+          <li><a href="../index.html#anforderungen" data-i18n="foot.req">System requirements</a></li>
+          <li><a href="../changelog.html" data-i18n="foot.changelog">Changelog</a></li>
+          <li><a href="https://github.com/Jonix5/jonix-soullink-tracker" target="_blank" rel="noopener" data-i18n="foot.source">Source code (GitHub)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.help">Help</h2>
+        <ul>
+          <li><a href="../help/index.html" data-i18n="foot.helpCenter">Help center</a></li>
+          <li><a href="../help/faq.html" data-i18n="foot.faq">FAQ</a></li>
+          <li><a href="../help/troubleshooting.html" data-i18n="foot.trouble">Troubleshooting</a></li>
+          <li><a href="../videos.html" data-i18n="foot.videos">Videos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="foot.legal">Legal</h2>
+        <ul>
+          <li><a href="../legal.html#impressum" data-i18n="foot.imprint">Imprint</a></li>
+          <li><a href="../legal.html#datenschutz" data-i18n="foot.privacySite">Privacy (website)</a></li>
+          <li><a href="../help/privacy.html" data-i18n="foot.privacyApp">Privacy (app)</a></li>
+          <li><a href="../legal.html#fan-projekt" data-i18n="foot.fan">Fan project notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-legal"><span data-i18n="foot.disclaimer">Unofficial, non-commercial fan project. Pokémon and all related names are trademarks of Nintendo, Game Freak and The Pokémon Company. No affiliation with or endorsement by these rights holders.</span> © <span id="year">2026</span> Jonix</p>
+  </div>
+</footer>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/help.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f633adc09846418798ad3b5c93a68918"}'></script>
+</body>
+</html>
